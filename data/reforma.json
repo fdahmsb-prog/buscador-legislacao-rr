@@ -1,0 +1,1097 @@
+{
+ "atualizado_em": "2026-11-26",
+ "aviso": "Acervo de consulta rápida. Os resumos são interpretativos e não substituem o texto oficial. Confira sempre a redação vigente.",
+ "agenda": [
+  [
+   "2026-01-01",
+   "Ano-teste: CBS 0,9% e IBS 0,1% destacados nos documentos fiscais (Ato Conjunto RFB/CGIBS nº 1/2025 trata das obrigações de 2026)."
+  ],
+  [
+   "2026-12-15",
+   "Prazo para o Senado fixar, por resolução, a alíquota de referência da CBS (TCU recomendou 11,3%)."
+  ],
+  [
+   "2026-12-15",
+   "DeRE – primeira entrega dos eventos periódicos mensais da 2ª fase (competência novembro), conforme Ato Conjunto RFB/CGIBS nº 7/2026."
+  ],
+  [
+   "2027-01-01",
+   "CBS em vigor com alíquota plena; extinção do PIS/Cofins; IPI zerado (exceto produtos com industrialização incentivada na ZFM); DeRE 3ª fase; efeitos da Resolução CGSN nº 196/2026 para IBS/CBS no Simples."
+  ],
+  [
+   "2027-02-02",
+   "Início previsto da cobrança do Imposto Seletivo, com alíquotas de 2027 fixadas pela MP nº 1.399/2026."
+  ],
+  [
+   "2029-01-01",
+   "Início da transição do ICMS e do ISS: redução de 10% em 2029, 20% em 2030, 30% em 2031 e 40% em 2032, com aumento proporcional do IBS."
+  ],
+  [
+   "2033-01-01",
+   "Extinção do ICMS e do ISS; IBS e CBS plenamente em vigor."
+  ]
+ ],
+ "itens": [
+  {
+   "c": "normas",
+   "s": "Emenda Constitucional",
+   "t": "Emenda Constitucional nº 132/2023",
+   "d": "2023-12-20",
+   "e": "Reforma Tributária do Consumo: cria IBS, CBS e Imposto Seletivo; regras de transição no ADCT (arts. 125 a 133) e manutenção do diferencial da ZFM e das ALC (art. 92-B).",
+   "u": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm",
+   "tags": [
+    "IBS",
+    "CBS",
+    "Imposto Seletivo",
+    "transição",
+    "ZFM",
+    "ALC"
+   ],
+   "base": "ec132-2023"
+  },
+  {
+   "c": "normas",
+   "s": "Lei Complementar",
+   "t": "Lei Complementar nº 214/2025",
+   "d": "2025-01-16",
+   "e": "Institui o IBS, a CBS e o Imposto Seletivo: fato gerador, base, alíquotas, não cumulatividade, split payment, cashback, Cesta Básica, regimes diferenciados e específicos, ZFM e ALC, transição.",
+   "u": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+   "u2": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp214compilado.htm",
+   "tags": [
+    "IBS",
+    "CBS",
+    "Imposto Seletivo",
+    "split payment",
+    "cashback",
+    "cesta básica",
+    "regimes específicos"
+   ],
+   "base": "lc214-2025",
+   "obs": "Fonte alternativa: texto compilado (com as alterações da LC 227/2026)."
+  },
+  {
+   "c": "normas",
+   "s": "Lei Complementar",
+   "t": "Lei Complementar nº 227/2026 (ex-PLP 108/2024)",
+   "d": "2026-01-13",
+   "e": "Institui o Comitê Gestor do IBS (CGIBS), o processo administrativo tributário do IBS, a distribuição do produto da arrecadação, regras do ITCMD e altera a LC 214/2025. Sancionada com vetos.",
+   "u": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+   "u2": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.pdf",
+   "tags": [
+    "CGIBS",
+    "Comitê Gestor",
+    "processo administrativo",
+    "ITCMD",
+    "distribuição"
+   ]
+  },
+  {
+   "c": "normas",
+   "s": "Medida Provisória",
+   "t": "Medida Provisória nº 1.399/2026",
+   "d": "2026-11-04",
+   "e": "Fixa as alíquotas do Imposto Seletivo para 2027 e regras da implantação inicial, com tratamento transitório para veículos, aeronaves, embarcações, fumígenos e bebidas. Em tramitação no Congresso.",
+   "u": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/176208",
+   "u2": "https://legis.senado.leg.br/norma/44331919",
+   "tags": [
+    "Imposto Seletivo",
+    "bebidas",
+    "fumígenos",
+    "veículos"
+   ]
+  },
+  {
+   "c": "regulamentos",
+   "s": "Decreto",
+   "t": "Decreto nº 12.955/2026 – Regulamento da CBS",
+   "d": "2026-04-29",
+   "e": "Regulamenta a Contribuição Social sobre Bens e Serviços (CBS) instituída pela LC 214/2025.",
+   "u": "https://www.in.gov.br/en/web/dou/-/decreto-n-12.955-de-29-de-abril-de-2026-702415229",
+   "tags": [
+    "CBS",
+    "regulamento"
+   ]
+  },
+  {
+   "c": "regulamentos",
+   "s": "Resolução CGIBS",
+   "t": "Resolução CGIBS nº 6/2026 – Regulamento do IBS",
+   "d": "2026-04-30",
+   "e": "Regulamenta o Imposto sobre Bens e Serviços (IBS).",
+   "u": "https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf",
+   "tags": [
+    "IBS",
+    "regulamento",
+    "CGIBS"
+   ]
+  },
+  {
+   "c": "regulamentos",
+   "s": "Resolução CGIBS",
+   "t": "Resolução CGIBS nº 13/2026",
+   "d": "2026-07-22",
+   "e": "Altera o Regulamento do IBS.",
+   "u": "https://cgibs.gov.br/upload/arquivos/202607/22121010-resolucao-cgibs-n-13-de-22-de-julho-de-2026.pdf",
+   "tags": [
+    "IBS",
+    "regulamento",
+    "alteração"
+   ]
+  },
+  {
+   "c": "regulamentos",
+   "s": "Portaria Conjunta",
+   "t": "Portaria Conjunta MF/CGIBS nº 7/2026",
+   "d": "2026-04-30",
+   "e": "Reconhece as disposições comuns à CBS e ao IBS constantes dos respectivos regulamentos.",
+   "u": "https://cgibs.gov.br/upload/arquivos/202604/30094136-sei-mgi-60959979-portaria-conjunta.pdf",
+   "tags": [
+    "CBS",
+    "IBS",
+    "disposições comuns"
+   ]
+  },
+  {
+   "c": "regulamentos",
+   "s": "Ato Conjunto RFB/CGIBS",
+   "t": "Ato Conjunto RFB/CGIBS nº 1/2025",
+   "d": "2025-12-22",
+   "e": "Obrigações acessórias para fornecimento de informações sobre IBS e CBS em 2026 (ano-teste).",
+   "u": "https://cgibs.gov.br/upload/arquivos/202609/09104120-ato-conjunto-rfb-cgibs-n-1-de-22-de-dezembro-de-2025.pdf",
+   "tags": [
+    "obrigações acessórias",
+    "2026",
+    "ano-teste"
+   ]
+  },
+  {
+   "c": "regulamentos",
+   "s": "Ato Conjunto RFB/CGIBS",
+   "t": "Ato Conjunto RFB/CGIBS nº 2/2026",
+   "d": "2026-05-27",
+   "e": "Autoriza a publicação do Manual de Integração e do Swagger da Plataforma Pública do Split Payment.",
+   "u": "https://cgibs.gov.br/upload/arquivos/202606/03111600-ato-conjunto-rfb-e-cibs-2827-05-29-assinado.pdf",
+   "tags": [
+    "split payment",
+    "API"
+   ]
+  },
+  {
+   "c": "regulamentos",
+   "s": "Ato Conjunto RFB/CGIBS",
+   "t": "Ato Conjunto RFB/CGIBS nº 3/2026",
+   "d": "2026-06-19",
+   "e": "Autoriza a publicação da documentação técnica da Declaração de Regimes Específicos (DeRE).",
+   "u": "https://cgibs.gov.br/upload/arquivos/202606/22083423-ato-conjunto-nro-3-dere.pdf",
+   "tags": [
+    "DeRE",
+    "regimes específicos"
+   ]
+  },
+  {
+   "c": "regulamentos",
+   "s": "Ato Conjunto RFB/CGIBS",
+   "t": "Ato Conjunto RFB/CGIBS nº 4/2026",
+   "d": "2026-07-30",
+   "e": "Datas de início da obrigatoriedade de emissão dos documentos fiscais eletrônicos do art. 112 dos regulamentos do IBS e da CBS.",
+   "u": "https://cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf",
+   "tags": [
+    "documentos fiscais",
+    "NF-e",
+    "cronograma"
+   ]
+  },
+  {
+   "c": "regulamentos",
+   "s": "Ato Conjunto RFB/CGIBS",
+   "t": "Ato Conjunto RFB/CGIBS nº 5/2026",
+   "d": "2026-08-12",
+   "e": "Regulamenta o Programa Nacional de Conformidade Tributária em 2026.",
+   "u": "https://cgibs.gov.br/upload/arquivos/202608/13065932-ato-conjunto-rfb-cgibs-n-c2-ba-5-2026-regulamenta-o-programa-nacional-de-conformidade-tributaria-docx-assinado.pdf",
+   "tags": [
+    "conformidade"
+   ]
+  },
+  {
+   "c": "regulamentos",
+   "s": "Ato Conjunto RFB/CGIBS",
+   "t": "Ato Conjunto RFB/CGIBS nº 6/2026",
+   "d": "2026-08-28",
+   "e": "Dispensa a inscrição com identificação única via CNPJ e a emissão de documentos fiscais nos casos que especifica.",
+   "u": "https://cgibs.gov.br/upload/arquivos/202608/28193542-ade-rfb-cgibs-n-6-28-8-2026-com-paragrafo-unico-assinado.pdf",
+   "tags": [
+    "CNPJ",
+    "dispensa"
+   ]
+  },
+  {
+   "c": "regulamentos",
+   "s": "Ato Conjunto RFB/CGIBS",
+   "t": "Ato Conjunto RFB/CGIBS nº 7/2026",
+   "d": "2026-11-11",
+   "e": "Altera o Ato Conjunto nº 4 (início da emissão de documentos fiscais eletrônicos) e prorroga a primeira entrega da DeRE (2ª fase) para 15/12/2026.",
+   "u": "https://cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf",
+   "tags": [
+    "DeRE",
+    "documentos fiscais",
+    "prorrogação"
+   ]
+  },
+  {
+   "c": "regulamentos",
+   "s": "Ato Conjunto RFB/CGIBS",
+   "t": "Ato Conjunto RFB/CGIBS nº 8/2026",
+   "d": "2026-11-13",
+   "e": "Dispensa temporariamente (2027–2028) a inscrição no CNPJ de produtor rural pessoa física e transportador autônomo de carga não contribuintes do IBS e da CBS.",
+   "u": "https://cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf",
+   "tags": [
+    "produtor rural",
+    "TAC",
+    "CNPJ"
+   ]
+  },
+  {
+   "c": "regulamentos",
+   "s": "Resolução CGSN",
+   "t": "Resolução CGSN nº 196/2026",
+   "d": "2026-11-16",
+   "e": "Adapta o Simples Nacional à CBS e ao IBS (reconhecimento de receitas, repartição, receitas de órgãos públicos e regime de caixa em 2026). Efeitos de IBS/CBS a partir de 1º/1/2027.",
+   "u": "http://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+   "tags": [
+    "Simples Nacional",
+    "CGSN",
+    "PGDAS-D"
+   ],
+   "obs": "Pesquise “Resolução CGSN 196” no Sijut."
+  },
+  {
+   "c": "regulamentos",
+   "s": "Resolução CGIBS",
+   "t": "Resoluções do CGIBS (nº 1 a 20/2026)",
+   "d": "2026-11-17",
+   "e": "Lista oficial: comissões, regimento, eleição, orçamento, regulamento do IBS e atos formais do Comitê Gestor.",
+   "u": "https://cgibs.gov.br/resolucoes",
+   "tags": [
+    "CGIBS"
+   ]
+  },
+  {
+   "c": "tecnicos",
+   "s": "Nota Técnica",
+   "t": "NT 2025.002 – RTC (NF-e/NFC-e: IBS, CBS e IS) – v1.53",
+   "d": "2026-10-30",
+   "e": "Leiaute dos documentos fiscais para a Reforma Tributária do Consumo: grupos de IBS/CBS/IS, cClassTrib, CST IBS/CBS e regras de validação (Ajustes SINIEF 49/25 e 8/26).",
+   "u": "https://www.nfe.fazenda.gov.br/portal/principal.aspx",
+   "tags": [
+    "NF-e",
+    "NFC-e",
+    "cClassTrib",
+    "CST IBS/CBS",
+    "leiaute"
+   ],
+   "obs": "No Portal da NF-e: Documentos → Notas Técnicas."
+  },
+  {
+   "c": "tecnicos",
+   "s": "Documentação técnica",
+   "t": "Documentos técnicos do CGIBS (DeRE, split payment, APIs)",
+   "d": "2026-11-18",
+   "e": "Manuais, leiautes e Swagger das plataformas do Comitê Gestor.",
+   "u": "https://cgibs.gov.br/documentos-tecnicos",
+   "tags": [
+    "DeRE",
+    "split payment",
+    "API"
+   ]
+  },
+  {
+   "c": "tecnicos",
+   "s": "Documentação técnica",
+   "t": "Atos Técnicos Conjuntos RFB/CGIBS",
+   "d": "2026-11-18",
+   "e": "Atos técnicos operacionais sobre sistemas e plataformas digitais.",
+   "u": "https://cgibs.gov.br/atos-tecnicos-conjuntos",
+   "tags": [
+    "sistemas",
+    "API"
+   ]
+  },
+  {
+   "c": "tecnicos",
+   "s": "Ferramenta oficial",
+   "t": "Calculadora de Tributos (CBS/IBS/IS) – Receita Federal",
+   "d": "2026-11-16",
+   "e": "Calculadora oficial on-line e código aberto no GitHub (Portaria Cotec nº 342/2026): regime regular, Simples Nacional e gerador de DANFSe.",
+   "u": "https://piloto-cbs.tributos.gov.br/servico/calculadora-consumo/calculadora",
+   "u2": "https://github.com/ReceitaFederal",
+   "tags": [
+    "calculadora",
+    "código aberto",
+    "GitHub"
+   ]
+  },
+  {
+   "c": "tecnicos",
+   "s": "Notícia oficial",
+   "t": "APIs de apuração da CBS v2.0 e API do RAD",
+   "d": "2026-11-17",
+   "e": "Orientações da RFB sobre as APIs de débitos e créditos da CBS (v2.0) e documentação do Recolhimento como Adquirente (RAD).",
+   "u": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-libera-acesso-as-novas-apis-de-apuracao-da-cbs",
+   "u2": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/virando-a-chave-para-a-reforma-tributaria-api-para-emissao-do-rad-ja-esta-disponivel/",
+   "tags": [
+    "API",
+    "RAD",
+    "apuração"
+   ]
+  },
+  {
+   "c": "tecnicos",
+   "s": "Estudo oficial",
+   "t": "TCU – alíquota de referência da CBS para 2027 (11,3%)",
+   "d": "2026-11-10",
+   "e": "Estudo técnico enviado ao Senado, que deve fixar a alíquota de referência por resolução.",
+   "u": "https://sites.tcu.gov.br/reforma-tributaria/visao-cbs-2027.html",
+   "u2": "https://www12.senado.leg.br/noticias/materias/2026/11/10/senado-recebe-acordao-do-tcu-que-propoe-aliquota-de-11-3-para-a-cbs",
+   "tags": [
+    "alíquota de referência",
+    "CBS",
+    "TCU",
+    "Senado"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Portal federal",
+   "t": "Receita Federal – Reforma Tributária",
+   "u": "https://www.gov.br/receitafederal/pt-br/assuntos/reforma-tributaria",
+   "e": "Página central da RFB sobre a reforma: notícias, piloto, documentos e formulários.",
+   "tags": [
+    "RFB"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Portal federal",
+   "t": "Receita Federal – Reforma Tributária do Consumo (programa)",
+   "u": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
+   "e": "Programa, cronograma e materiais da RFB.",
+   "tags": [
+    "RFB",
+    "cronograma"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Portal federal",
+   "t": "Perguntas frequentes – Piloto da Reforma Tributária do Consumo",
+   "u": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/piloto-da-reforma-tributaria-do-consumo",
+   "e": "Perguntas e respostas da RFB sobre o piloto da CBS.",
+   "tags": [
+    "FAQ",
+    "piloto"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Portal federal",
+   "t": "Ministério da Fazenda – Reforma Tributária",
+   "u": "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria",
+   "e": "Textos legais, tramitação, apresentações e notícias do Ministério da Fazenda.",
+   "tags": [
+    "Fazenda"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Comitê Gestor",
+   "t": "Comitê Gestor do IBS (CGIBS)",
+   "u": "https://cgibs.gov.br",
+   "e": "Resoluções, regulamentos, atos conjuntos, guias, documentos técnicos e comunicados do Comitê Gestor.",
+   "tags": [
+    "CGIBS",
+    "IBS"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Comitê Gestor",
+   "t": "CGIBS – Regulamentos",
+   "u": "https://cgibs.gov.br/regulamentos",
+   "e": "Regulamento do IBS e alterações.",
+   "tags": [
+    "regulamento"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Comitê Gestor",
+   "t": "CGIBS – Guias",
+   "u": "https://cgibs.gov.br/guias",
+   "e": "Guias práticos publicados pelo Comitê Gestor.",
+   "tags": [
+    "guias"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Estados",
+   "t": "Comsefaz – Comitê Nacional de Secretários de Fazenda",
+   "u": "https://comsefaz.org.br",
+   "e": "Posicionamentos e notícias dos Estados sobre a reforma.",
+   "tags": [
+    "Estados",
+    "Comsefaz"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Estados",
+   "t": "SEFIN-RO – Portal da Reforma Tributária",
+   "u": "https://reformatributaria.sefin.ro.gov.br",
+   "e": "Portal estadual com legislação sumarizada, notícias e íntegras (exemplo de portal de SEFAZ).",
+   "tags": [
+    "Estados",
+    "Rondônia"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Estados",
+   "t": "CONFAZ",
+   "u": "https://www.confaz.fazenda.gov.br",
+   "e": "Ajustes SINIEF que adaptam NF-e/NFC-e e demais documentos à reforma.",
+   "tags": [
+    "Ajuste SINIEF",
+    "CONFAZ"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Documentos fiscais",
+   "t": "Portal Nacional da NF-e",
+   "u": "https://www.nfe.fazenda.gov.br/portal/principal.aspx",
+   "e": "Notas técnicas, informes técnicos e esquemas XML.",
+   "tags": [
+    "NF-e",
+    "NT"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Legislativo",
+   "t": "Senado – PLP 108/2024 (Comitê Gestor) – tramitação",
+   "u": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166095",
+   "e": "Tramitação, pareceres e textos aprovados.",
+   "tags": [
+    "Senado",
+    "PLP 108"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Legislativo",
+   "t": "Agência Senado – Reforma Tributária",
+   "u": "https://www12.senado.leg.br/noticias",
+   "e": "Notícias do Senado (alíquota de referência, MPs, audiências).",
+   "tags": [
+    "Senado"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Legislativo",
+   "t": "Câmara dos Deputados – Notícias",
+   "u": "https://www.camara.leg.br/noticias",
+   "e": "Notícias e tramitação na Câmara.",
+   "tags": [
+    "Câmara"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Controle",
+   "t": "TCU – Reforma Tributária",
+   "u": "https://sites.tcu.gov.br/reforma-tributaria/",
+   "e": "Acompanhamento do TCU, cálculo da alíquota de referência e painéis.",
+   "tags": [
+    "TCU"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Legislação",
+   "t": "Sijut – Normas da Receita Federal",
+   "u": "http://normas.receita.fazenda.gov.br/",
+   "e": "Consulta a INs, Atos Declaratórios, Resoluções CGSN e Soluções de Consulta.",
+   "tags": [
+    "RFB",
+    "IN",
+    "solução de consulta"
+   ]
+  },
+  {
+   "c": "oficiais",
+   "s": "Legislação",
+   "t": "Diário Oficial da União – busca",
+   "u": "https://www.in.gov.br/consulta",
+   "e": "Pesquisa de atos publicados no DOU.",
+   "tags": [
+    "DOU"
+   ]
+  },
+  {
+   "c": "institutos",
+   "s": "Centro de estudos",
+   "t": "CCiF – Centro de Cidadania Fiscal",
+   "u": "https://ccif.com.br",
+   "e": "Think tank que formulou a base da proposta do IVA (PEC 45); estudos e notas técnicas.",
+   "tags": [
+    "IVA",
+    "estudos"
+   ]
+  },
+  {
+   "c": "institutos",
+   "s": "Instituto",
+   "t": "IBDT – Instituto Brasileiro de Direito Tributário",
+   "u": "https://ibdt.org.br",
+   "e": "Revista Direito Tributário Atual, mesas de debates e cursos.",
+   "tags": [
+    "doutrina",
+    "revista"
+   ]
+  },
+  {
+   "c": "institutos",
+   "s": "Instituto",
+   "t": "IBET – Instituto Brasileiro de Estudos Tributários",
+   "u": "https://www.ibet.com.br",
+   "e": "Congressos, cursos e Revista de Direito Tributário Contemporâneo.",
+   "tags": [
+    "doutrina",
+    "congresso"
+   ]
+  },
+  {
+   "c": "institutos",
+   "s": "Instituto",
+   "t": "ABRADT – Associação Brasileira de Direito Tributário",
+   "u": "https://abradt.org.br",
+   "e": "Congressos e revista, com forte produção acadêmica de Minas Gerais.",
+   "tags": [
+    "doutrina"
+   ]
+  },
+  {
+   "c": "institutos",
+   "s": "Pesquisa",
+   "t": "Ipea – estudos sobre tributação",
+   "u": "https://www.ipea.gov.br",
+   "e": "Estudos de impacto distributivo, alíquotas e federalismo fiscal.",
+   "tags": [
+    "estudos",
+    "economia"
+   ]
+  },
+  {
+   "c": "institutos",
+   "s": "Pesquisa",
+   "t": "Google Acadêmico – artigos sobre IBS e CBS",
+   "u": "https://scholar.google.com.br/scholar?q=%22reforma+tribut%C3%A1ria%22+IBS+CBS&as_ylo=2024",
+   "e": "Artigos acadêmicos desde 2024.",
+   "tags": [
+    "artigos"
+   ]
+  },
+  {
+   "c": "institutos",
+   "s": "Pesquisa",
+   "t": "SciELO – artigos sobre reforma tributária",
+   "u": "https://search.scielo.org/?q=reforma+tribut%C3%A1ria&lang=pt",
+   "e": "Periódicos científicos de acesso aberto.",
+   "tags": [
+    "artigos"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Conselho / entidade",
+   "t": "CFC – Conselho Federal de Contabilidade",
+   "u": "https://cfc.org.br",
+   "e": "Notícias, cartilhas e eventos para contadores.",
+   "tags": [
+    "contadores"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Conselho / entidade",
+   "t": "Fenacon",
+   "u": "https://fenacon.org.br",
+   "e": "Federação das empresas de serviços contábeis: notícias e orientações.",
+   "tags": [
+    "contadores",
+    "Simples"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Conselho / entidade",
+   "t": "CRC-SP – Notícias",
+   "u": "https://online.crcsp.org.br/portal/noticias/",
+   "e": "Notícias técnicas (regulamentos, NF-e, prazos).",
+   "tags": [
+    "contadores"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Conselho / entidade",
+   "t": "Sebrae – Reforma Tributária para pequenos negócios",
+   "u": "https://sebrae.com.br/sites/PortalSebrae",
+   "e": "Conteúdos para MEI e Simples Nacional.",
+   "tags": [
+    "Simples",
+    "MEI"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Consultoria / informação",
+   "t": "IOB Notícias – Reforma: cronograma de adequações",
+   "u": "https://noticias.iob.com.br/reforma-cronograma-de-adequacoes/",
+   "e": "Cronograma de adequações e notícias verificadas pela IOB.",
+   "tags": [
+    "cronograma"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Consultoria / informação",
+   "t": "Cenofisco – Reforma Tributária",
+   "u": "https://www.cenofisco.com.br/Integracao/ReformaTributaria",
+   "e": "Material de consultoria sobre a reforma.",
+   "tags": [
+    "consultoria"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Consultoria / informação",
+   "t": "Senior – Portal de Exigências Legais",
+   "u": "https://documentacao.senior.com.br/exigenciaslegais/",
+   "e": "Resumos de cada ato publicado (decretos, resoluções, NTs).",
+   "tags": [
+    "ERP",
+    "resumos"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Consultoria / informação",
+   "t": "LegisWeb – Notícias",
+   "u": "https://www.legisweb.com.br/noticias/",
+   "e": "Notícias e legislação tributária consolidada.",
+   "tags": [
+    "legislação"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Consultoria / informação",
+   "t": "Radar da Reforma Tributária",
+   "u": "https://radardareformatributaria.com",
+   "e": "Balanços mensais das novidades normativas e operacionais.",
+   "tags": [
+    "resumo mensal"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Consultoria / informação",
+   "t": "Contábeis – Reforma Tributária",
+   "u": "https://www.contabeis.com.br/noticias/",
+   "e": "Portal de notícias e artigos para profissionais contábeis.",
+   "tags": [
+    "contadores"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Consultoria / informação",
+   "t": "TOTVS – Blog fiscal",
+   "u": "https://www.totvs.com/blog/fiscal-clientes/",
+   "e": "Artigos sobre impactos nos sistemas e na emissão de documentos.",
+   "tags": [
+    "ERP"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Big Four (busca)",
+   "t": "PwC Brasil – Tax Intelligence",
+   "u": "https://www.google.com/search?q=reforma+tribut%C3%A1ria+site%3Apwc.com.br",
+   "e": "Boletins Tax Intelligence sobre os regulamentos de IBS e CBS.",
+   "tags": [
+    "Big Four"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Big Four (busca)",
+   "t": "EY Brasil – Série Reforma Tributária",
+   "u": "https://www.google.com/search?q=reforma+tribut%C3%A1ria+site%3Aey.com%2Fpt_br+OR+site%3Aey.com%2Fcontent%2Fdam%2Fey-unified-site%2Fey-com%2Fpt-br",
+   "e": "Alertas e série sobre a reforma.",
+   "tags": [
+    "Big Four"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Big Four (busca)",
+   "t": "Deloitte Brasil – Reforma Tributária",
+   "u": "https://www.google.com/search?q=reforma+tribut%C3%A1ria+site%3Adeloitte.com%2Fbr",
+   "e": "Estudos e webinars da Deloitte.",
+   "tags": [
+    "Big Four"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Big Four (busca)",
+   "t": "KPMG Brasil – Reforma Tributária",
+   "u": "https://www.google.com/search?q=reforma+tribut%C3%A1ria+site%3Akpmg.com%2Fbr",
+   "e": "Publicações da KPMG.",
+   "tags": [
+    "Big Four"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Escritórios (busca)",
+   "t": "Escritórios de advocacia tributária",
+   "u": "https://www.google.com/search?q=%22reforma+tribut%C3%A1ria%22+regulamento+IBS+CBS+site%3Amattosfilho.com.br+OR+site%3Apinheironeto.com.br+OR+site%3Amachadomeyer.com.br+OR+site%3Atozzinifreire.com.br+OR+site%3Ademarest.com.br",
+   "e": "Mattos Filho, Pinheiro Neto, Machado Meyer, TozziniFreire e Demarest.",
+   "tags": [
+    "advocacia"
+   ]
+  },
+  {
+   "c": "contabil",
+   "s": "Indústria",
+   "t": "FIEMG / CNI – notas da reforma",
+   "u": "https://www.google.com/search?q=reforma+tribut%C3%A1ria+site%3Afiemg.com.br+OR+site%3Aportaldaindustria.com.br",
+   "e": "Informes técnicos (ex.: IE 32 – Regulamentos IBS e CBS).",
+   "tags": [
+    "indústria"
+   ]
+  },
+  {
+   "c": "imprensa",
+   "s": "Jurídica",
+   "t": "JOTA – Tributos",
+   "u": "https://www.jota.info/tributos",
+   "e": "Cobertura diária de tributação e da reforma.",
+   "tags": [
+    "imprensa"
+   ]
+  },
+  {
+   "c": "imprensa",
+   "s": "Jurídica",
+   "t": "ConJur – Consultor Jurídico",
+   "u": "https://www.conjur.com.br",
+   "e": "Notícias e colunas tributárias (ex.: “Contas à Vista”, “Consultor Tributário”).",
+   "tags": [
+    "imprensa",
+    "colunas"
+   ]
+  },
+  {
+   "c": "imprensa",
+   "s": "Jurídica",
+   "t": "Migalhas",
+   "u": "https://www.migalhas.com.br",
+   "e": "Notícias, íntegras de leis e artigos de advogados.",
+   "tags": [
+    "imprensa"
+   ]
+  },
+  {
+   "c": "imprensa",
+   "s": "Especializada",
+   "t": "ReformaTributaria.com",
+   "u": "https://www.reformatributaria.com",
+   "e": "Portal dedicado à reforma, com íntegras de atos e NTs.",
+   "tags": [
+    "íntegras"
+   ]
+  },
+  {
+   "c": "imprensa",
+   "s": "Econômica",
+   "t": "Valor – Legislação",
+   "u": "https://valor.globo.com/legislacao/",
+   "e": "Cobertura econômica e jurídica.",
+   "tags": [
+    "imprensa"
+   ]
+  },
+  {
+   "c": "imprensa",
+   "s": "Econômica",
+   "t": "InfoMoney – Guia da Reforma Tributária",
+   "u": "https://www.infomoney.com.br/guias/reforma-tributaria-guia-completo-sobre-ibs-cbs-e-o-que-muda/",
+   "e": "Guia didático sobre IBS, CBS e a transição 2026–2033.",
+   "tags": [
+    "guia"
+   ]
+  },
+  {
+   "c": "imprensa",
+   "s": "Oficial",
+   "t": "Agência Gov",
+   "u": "https://agenciagov.ebc.com.br",
+   "e": "Notícias oficiais do Governo Federal.",
+   "tags": [
+    "governo"
+   ]
+  },
+  {
+   "c": "fiscal",
+   "s": "Fiscalização",
+   "t": "Como será feita a fiscalização do IBS",
+   "e": "Artigo sobre a fiscalização do IBS pelos fiscos estaduais e municipais sob a coordenação do Comitê Gestor (LC 227/2026).",
+   "u": "https://www.migalhas.com.br/depeso/455440/como-sera-feita-a-fiscalizacao-do-ibs",
+   "tags": [
+    "fiscalização",
+    "CGIBS",
+    "LC 227"
+   ]
+  },
+  {
+   "c": "fiscal",
+   "s": "Fiscalização",
+   "t": "Reforma tributária: 34 desafios à fiscalização",
+   "e": "Artigo com os desafios práticos da fiscalização no novo modelo IBS/CBS.",
+   "u": "https://www.migalhas.com.br/depeso/434395/reforma-tributaria-34-desafios-a-fiscalizacao",
+   "tags": [
+    "fiscalização"
+   ]
+  },
+  {
+   "c": "fiscal",
+   "s": "Fiscalização",
+   "t": "ENAT – A administração tributária e a fiscalização",
+   "e": "Apresentação no XVII ENAT (Encontro Nacional de Administradores Tributários) sobre o papel das administrações tributárias no IBS.",
+   "u": "https://gestao.enat.receita.economia.gov.br/pt-br/area_nacional/eventos/xvii-enat/apresentacoes/a-administracao-tributaria-e-a-fiscalizacao-cleber-stefani/at_download/file",
+   "tags": [
+    "fiscalização",
+    "ENAT",
+    "administração tributária"
+   ]
+  },
+  {
+   "c": "fiscal",
+   "s": "Fiscalização",
+   "t": "Câmara – GT Comitê Gestor e distribuição da receita do IBS (relatório final)",
+   "e": "Relatório do grupo de trabalho que analisou o PLP 108/2024: fiscalização, cobrança, contencioso e distribuição.",
+   "u": "https://www2.camara.leg.br/atividade-legislativa/comissoes/grupos-de-trabalho/57a-legislatura/gt-comite-gestor-e-distribuicao-da-receita-do-ibs/relatorio-final/view",
+   "tags": [
+    "CGIBS",
+    "contencioso",
+    "fiscalização"
+   ]
+  },
+  {
+   "c": "fiscal",
+   "s": "Fiscalização",
+   "t": "Comsefaz – apresentação ao GT do Comitê Gestor",
+   "e": "Visão dos Estados sobre a governança e a fiscalização do IBS.",
+   "u": "https://www2.camara.leg.br/atividade-legislativa/comissoes/grupos-de-trabalho/57a-legislatura/gt-comite-gestor-e-distribuicao-da-receita-do-ibs/apresentacoes-em-eventos/2024.06.13RicardoOliveiraComsefaz.pdf",
+   "tags": [
+    "Estados",
+    "Comsefaz"
+   ]
+  },
+  {
+   "c": "fiscal",
+   "s": "Controle externo",
+   "t": "TCE-PB – Atuação do controle externo no Comitê Gestor do IBS",
+   "e": "Estudo sobre o papel dos Tribunais de Contas no CGIBS.",
+   "u": "https://tce.pb.gov.br/wp-content/uploads/2026/04/Atuacao-dos-ACE-no-Comite-Gestor-IBS.pdf",
+   "tags": [
+    "controle externo",
+    "CGIBS"
+   ]
+  },
+  {
+   "c": "fiscal",
+   "s": "Controle externo",
+   "t": "TCU – Diálogo Público: Reforma Tributária",
+   "e": "Apresentação do TCU sobre acompanhamento e riscos da implantação.",
+   "u": "https://dialogopublico.tcu.gov.br/wp-content/uploads/sites/20/2026/05/Reforma_Tributaria_TCU.pdf",
+   "tags": [
+    "TCU",
+    "riscos"
+   ]
+  },
+  {
+   "c": "fiscal",
+   "s": "ZFM e ALC (Roraima)",
+   "t": "Suframa – Nota Técnica nº 14/2025: novo marco regulatório da ZFM e das ALC",
+   "e": "Impactos da reforma na Zona Franca de Manaus e nas Áreas de Livre Comércio (Boa Vista e Bonfim incluídas).",
+   "u": "https://www.gov.br/suframa/pt-br/centrais-de-conteudo/estudos/nota-tecnica-no-14-2025-novo-marco-regulatorio-da-zona-franca-de-manaus-e-areas-de-livre-comercio-com-a-reforma-tributaria",
+   "tags": [
+    "ALC",
+    "ZFM",
+    "Roraima",
+    "Suframa"
+   ]
+  },
+  {
+   "c": "fiscal",
+   "s": "ZFM e ALC (Roraima)",
+   "t": "Suframa – Novo marco regulatório das Áreas de Livre Comércio",
+   "e": "Publicação da Suframa sobre o regime das ALC após a reforma.",
+   "u": "https://www.gov.br/suframa/pt-br/centrais-de-conteudo/marco/publicacao_novo_marco_regulatorio_alcs_capa_aprovada.pdf",
+   "u2": "https://www.gov.br/suframa/pt-br/centrais-de-conteudo/estudos/minuta-do-marco-regulatorio-das-areas-de-livre-comercio",
+   "tags": [
+    "ALC",
+    "Roraima",
+    "Suframa"
+   ]
+  },
+  {
+   "c": "fiscal",
+   "s": "ZFM e ALC (Roraima)",
+   "t": "Normas Legais – IBS e CBS nas Áreas de Livre Comércio",
+   "e": "Resumo prático das regras de IBS/CBS nas ALC (redução a zero, crédito presumido, condições).",
+   "u": "https://www.normaslegais.com.br/tributario/ibs-cbs-areas-livre-comercio.htm",
+   "tags": [
+    "ALC",
+    "crédito presumido",
+    "Roraima"
+   ]
+  },
+  {
+   "c": "fiscal",
+   "s": "Capacitação",
+   "t": "Curso Reforma Tributária do Consumo – Receita Federal e CFC (material)",
+   "e": "Material de apoio do curso gratuito RFB/CFC (módulo 1).",
+   "u": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-tributaria-do-consumo/curso/material-de-apoio/curso-cfc-rfb-modulo-1-mombelli_maio-2026-final.pdf",
+   "u2": "https://cfc.org.br/wp-content/uploads/2026/05/Modulo_01_Fernando_Mombelli_SLIDE-01.pdf",
+   "tags": [
+    "curso",
+    "capacitação"
+   ]
+  },
+  {
+   "c": "fiscal",
+   "s": "Manuais",
+   "t": "Manual da Plataforma CBS (RFB)",
+   "e": "Manual de uso da plataforma de apuração da CBS.",
+   "u": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo/manual-plataforma-cbs-21-maio-2026-07h40.pdf/@@download/file",
+   "tags": [
+    "apuração",
+    "CBS",
+    "manual"
+   ]
+  },
+  {
+   "c": "fiscal",
+   "s": "Manuais",
+   "t": "Manual de Serviços RTC (RFB)",
+   "e": "Serviços e APIs da Reforma Tributária do Consumo.",
+   "u": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo/manual-servicos-rtc.pdf",
+   "tags": [
+    "API",
+    "manual"
+   ]
+  },
+  {
+   "c": "fiscal",
+   "s": "Manuais",
+   "t": "Manuais da Reforma Tributária do Consumo (lista RFB)",
+   "e": "Todos os manuais publicados pela Receita (plataforma, ambiente beta, serviços).",
+   "u": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo",
+   "tags": [
+    "manual"
+   ]
+  }
+ ],
+ "pessoas": [
+  [
+   "Bernard Appy",
+   "Economista; ex-secretário extraordinário da Reforma Tributária (MF); cofundador do CCiF"
+  ],
+  [
+   "Eurico Marcos Diniz de Santi",
+   "Professor da FGV Direito SP; NEF; CCiF"
+  ],
+  [
+   "Melina Rocha",
+   "Especialista em IVA; ex-integrante da Secretaria Extraordinária da Reforma Tributária"
+  ],
+  [
+   "Heleno Taveira Torres",
+   "Professor titular de Direito Financeiro da USP"
+  ],
+  [
+   "Luís Eduardo Schoueri",
+   "Professor titular de Direito Tributário da USP; IBDT"
+  ],
+  [
+   "Paulo de Barros Carvalho",
+   "Professor emérito da PUC-SP e da USP; IBET"
+  ],
+  [
+   "Humberto Ávila",
+   "Professor titular de Direito Tributário da USP"
+  ],
+  [
+   "Misabel Derzi",
+   "Professora titular da UFMG; ABRADT"
+  ],
+  [
+   "Fernando Facury Scaff",
+   "Professor titular da USP; coluna “Contas à Vista” no ConJur"
+  ],
+  [
+   "Tathiane Piscitelli",
+   "Professora da FGV Direito SP"
+  ],
+  [
+   "Breno Vasconcelos",
+   "Professor do Insper; pesquisador de tributação do consumo"
+  ],
+  [
+   "Hugo de Brito Machado Segundo",
+   "Professor da UFC"
+  ],
+  [
+   "Betina Treiger Grupenmacher",
+   "Professora titular da UFPR"
+  ],
+  [
+   "Roque Antonio Carrazza",
+   "Professor titular da PUC-SP"
+  ],
+  [
+   "Isaías Coelho",
+   "Pesquisador do NEF/FGV; ex-FMI"
+  ],
+  [
+   "Rodrigo Orair",
+   "Economista do Ipea"
+  ],
+  [
+   "Sérgio Gobetti",
+   "Economista do Ipea"
+  ],
+  [
+   "Leandro Paulsen",
+   "Desembargador do TRF4; autor de obras de Direito Tributário"
+  ]
+ ]
+}

@@ -5,6 +5,7 @@ Aplicativo web instalável (PWA) com:
 - **Legislação** – 51 normas resumidas (ICMS, ST, CONFAZ, Roraima, tributos federais, Reforma Tributária), busca por número, assunto ou trecho, e atalhos de pesquisa nas fontes oficiais.
 - **Tabelas e códigos** – CFOP, CST/CSOSN, CEST, NCM/TIPI, CST IPI e PIS/Cofins, CST IBS/CBS, cClassTrib, NBS, LC 116 e campos da NF-e/EFD.
 - **Ferramentas do auditor** – ICMS-ST/MVA ajustada, DIFAL, alíquota interestadual, chave de acesso, CNPJ/CPF, decadência, cálculo “por dentro”, consulta de atos do CONFAZ.
+- **Reforma Tributária** – acervo de normas (EC 132, LC 214, LC 227, MP 1.399), regulamentos (Decreto 12.955, Res. CGIBS 6, Atos Conjuntos), documentos técnicos, portais, institutos, contabilidades, imprensa e especialistas; agenda da transição; **notícias ao vivo** (função `api/rt-noticias.js` no Vercel) e atalhos de busca em portais oficiais, jurisprudência, academia e redes sociais. O acervo fica em `data/reforma.json`.
 - **Guia de referência** e **Fontes oficiais** (federal, CONFAZ, Roraima, Boa Vista, 27 SEFAZ).
 
 Funciona **offline** depois do primeiro acesso e pode ser **instalado** no celular ou no computador.
