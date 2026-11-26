@@ -13,13 +13,13 @@ function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clea
 async function copy(t,msg){ try{ await navigator.clipboard.writeText(t); toast(msg||"Copiado");}catch(e){ toast("Não foi possível copiar"); } }
 
 /* ===================== ROTEAMENTO ===================== */
-const VIEWS=["legislacao","tabelas","ferramentas","guia"];
+const VIEWS=["legislacao","tabelas","ferramentas","simulador","guia"];
 let built={};
 function route(){
   let v=(location.hash||"#legislacao").slice(1); if(!VIEWS.includes(v)) v="legislacao";
   VIEWS.forEach(x=>{ const el=$("#view-"+x); if(el) el.hidden = x!==v; });
   document.querySelectorAll(".tab").forEach(a=>a.classList.toggle("on",a.dataset.view===v));
-  if(!built[v]){ built[v]=true; if(v==="tabelas") buildTabelas(); if(v==="ferramentas") buildFerramentas(); if(v==="guia") buildGuia(); }
+  if(!built[v]){ built[v]=true; if(v==="tabelas") buildTabelas(); if(v==="ferramentas") buildFerramentas(); if(v==="guia") buildGuia(); if(v==="simulador" && window.__buildSimulador) window.__buildSimulador(); }
 }
 addEventListener("hashchange",route);
 
