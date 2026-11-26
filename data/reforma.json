@@ -1018,6 +1018,156 @@
    "tags": [
     "manual"
    ]
+  },
+  {
+   "c": "videos",
+   "s": "Curso completo (YouTube)",
+   "t": "Curso Reforma Tributária do Consumo – Receita Federal, CFC e Fenacon (18 módulos)",
+   "e": "Curso gratuito em videoaulas: normas gerais, cadastro, obrigações acessórias, apuração assistida, Simples, regimes específicos, ZFM e ALC (módulo 15), combustíveis e energia, Imposto Seletivo e casos práticos.",
+   "u": "https://www.youtube.com/watch?v=94Y7E74L96g&list=PLw2ZKoI7RG_csmR4mhKQ840wwG_QEL4gn",
+   "yt": "PLw2ZKoI7RG_csmR4mhKQ840wwG_QEL4gn",
+   "u2": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-tributaria-do-consumo/curso/material-de-apoio/modulos-do-curso",
+   "obs": "Fonte alternativa: slides e material de apoio de cada módulo no site da Receita.",
+   "tags": [
+    "videoaula",
+    "curso",
+    "ALC",
+    "combustíveis",
+    "Imposto Seletivo"
+   ]
+  },
+  {
+   "c": "videos",
+   "s": "Série (YouTube)",
+   "t": "Programa Diálogos – Entendendo a Reforma Tributária (Receita Federal)",
+   "d": "2025-10-29",
+   "e": "Série de 17 programas da Receita Federal que explica a reforma tema a tema.",
+   "u": "https://www.youtube.com/watch?v=doRL2krvTkE&list=PL7zsee2Wcyb4NShpfArt0soZ1_jprxT6g",
+   "yt": "PL7zsee2Wcyb4NShpfArt0soZ1_jprxT6g",
+   "tags": [
+    "videoaula",
+    "RFB"
+   ]
+  },
+  {
+   "c": "videos",
+   "s": "Curso on-line (Enap)",
+   "t": "Reforma Tributária do Consumo – Escola Virtual de Governo (Enap, Comsefaz, FNP, Sefaz-CE)",
+   "d": "2025-12-09",
+   "e": "Curso a distância voltado a servidores e gestores dos fiscos, com certificado.",
+   "u": "https://www.escolavirtual.gov.br/curso/1425",
+   "tags": [
+    "curso",
+    "certificado",
+    "servidores"
+   ]
+  },
+  {
+   "c": "videos",
+   "s": "Série (TCU)",
+   "t": "TCU – série em 8 capítulos sobre o novo sistema de tributação do consumo",
+   "d": "2026-08-19",
+   "e": "Vídeos curtos apresentados por auditores do TCU que simplificam pontos complexos da reforma.",
+   "u": "https://sites.tcu.gov.br/reforma-tributaria/",
+   "u2": "https://www.youtube.com/user/TCUoficial",
+   "obs": "Fonte alternativa: canal do TCU no YouTube.",
+   "tags": [
+    "videoaula",
+    "TCU"
+   ]
+  },
+  {
+   "c": "videos",
+   "s": "Lives (CGIBS)",
+   "t": "Comitê Gestor do IBS – vídeos e lives do piloto do IBS",
+   "d": "2026-02-06",
+   "e": "Lives sobre o piloto do IBS: ciclo de apuração, regras de precedência, créditos, portal de serviços e cartilha de documentos fiscais.",
+   "u": "https://cgibs.gov.br/videos",
+   "u2": "https://www.youtube.com/@comsefaz",
+   "obs": "Fonte alternativa: canal do Comsefaz no YouTube.",
+   "tags": [
+    "videoaula",
+    "IBS",
+    "piloto",
+    "apuração"
+   ]
+  },
+  {
+   "c": "videos",
+   "s": "Canal (YouTube)",
+   "t": "Canal do CFC no YouTube",
+   "e": "Gravações do curso, lives e eventos do Conselho Federal de Contabilidade.",
+   "u": "https://www.youtube.com/cfcbsb",
+   "tags": [
+    "canal"
+   ]
+  },
+  {
+   "c": "videos",
+   "s": "Busca no YouTube",
+   "t": "Videoaulas: reforma tributária IBS e CBS",
+   "e": "Busca por aulas e cursos completos no YouTube.",
+   "u": "https://www.youtube.com/results?search_query=aula%20reforma%20tribut%C3%A1ria%20IBS%20CBS%20curso%20completo",
+   "tags": [
+    "videoaula"
+   ]
+  },
+  {
+   "c": "videos",
+   "s": "Busca no YouTube",
+   "t": "LC 214/2025 comentada (aulas)",
+   "e": "Aulas artigo por artigo sobre a lei geral do IBS e da CBS.",
+   "u": "https://www.youtube.com/results?search_query=LC%20214/2025%20comentada%20aula",
+   "tags": [
+    "videoaula",
+    "LC 214"
+   ]
+  },
+  {
+   "c": "videos",
+   "s": "Busca no YouTube",
+   "t": "Reforma tributária para concursos de auditor fiscal",
+   "e": "Aulas de cursinhos voltadas a concursos de fisco.",
+   "u": "https://www.youtube.com/results?search_query=reforma%20tribut%C3%A1ria%20IBS%20CBS%20aula%20concurso%20auditor%20fiscal",
+   "tags": [
+    "videoaula",
+    "concurso"
+   ]
+  },
+  {
+   "c": "videos",
+   "s": "Busca no YouTube",
+   "t": "Split payment, DeRE e apuração assistida (aulas)",
+   "e": "Vídeos sobre os novos sistemas de recolhimento e declaração.",
+   "u": "https://www.youtube.com/results?search_query=split%20payment%20DeRE%20apura%C3%A7%C3%A3o%20assistida%20reforma%20tribut%C3%A1ria",
+   "tags": [
+    "videoaula",
+    "split payment",
+    "DeRE"
+   ]
+  },
+  {
+   "c": "videos",
+   "s": "Busca no YouTube",
+   "t": "ZFM e Áreas de Livre Comércio na reforma (aulas)",
+   "e": "Vídeos sobre o tratamento da Zona Franca e das ALC, como Boa Vista e Bonfim.",
+   "u": "https://www.youtube.com/results?search_query=reforma%20tribut%C3%A1ria%20zona%20franca%20%C3%A1reas%20de%20livre%20com%C3%A9rcio%20IBS%20CBS",
+   "tags": [
+    "videoaula",
+    "ALC",
+    "Roraima"
+   ]
+  },
+  {
+   "c": "videos",
+   "s": "Busca no YouTube",
+   "t": "TV Senado e TV Câmara – audiências sobre a reforma",
+   "e": "Audiências públicas e debates no Congresso.",
+   "u": "https://www.youtube.com/results?search_query=TV%20Senado%20audi%C3%AAncia%20reforma%20tribut%C3%A1ria%20CBS%202026",
+   "tags": [
+    "audiência",
+    "Senado"
+   ]
   }
  ],
  "pessoas": [

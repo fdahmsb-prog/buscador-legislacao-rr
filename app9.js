@@ -13,6 +13,7 @@ const fmtD = d => { if(!d) return ""; const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(d)
 let D = null, carregando = null, built = false;
 
 const CATS = [
+  ["videos","Videoaulas e cursos"],
   ["normas","Constituição, leis e MPs"],
   ["regulamentos","Regulamentos e atos"],
   ["fiscal","Para o fiscal: fiscalização, ALC e capacitação"],
@@ -65,7 +66,7 @@ const BUSCAS = [
   ["Redes sociais","Reddit", q=>"https://www.reddit.com/search/?q="+enc(q)+"&sort=new"],
   ["Redes sociais","Spotify (podcasts)", q=>"https://open.spotify.com/search/"+enc(q)+"/podcasts"]
 ];
-const TEMAS = ["IBS","CBS","Imposto Seletivo","split payment","cashback","Comitê Gestor do IBS","regulamento do IBS","regulamento da CBS","DeRE","cClassTrib","NT 2025.002","alíquota de referência","Área de Livre Comércio","Zona Franca de Manaus","fiscalização do IBS","processo administrativo do IBS","Simples Nacional","crédito presumido","regimes específicos","transição ICMS ISS","combustíveis monofásico","Roraima"];
+const TEMAS = ["videoaula","IBS","CBS","Imposto Seletivo","split payment","cashback","Comitê Gestor do IBS","regulamento do IBS","regulamento da CBS","DeRE","cClassTrib","NT 2025.002","alíquota de referência","Área de Livre Comércio","Zona Franca de Manaus","fiscalização do IBS","processo administrativo do IBS","Simples Nacional","crédito presumido","regimes específicos","transição ICMS ISS","combustíveis monofásico","Roraima"];
 
 function carregar(){
   if(D) return Promise.resolve(D);
@@ -87,7 +88,7 @@ function itemHtml(it){
     <a class="rtTit" href="${esc(it.u)}" target="_blank" rel="noopener">${esc(it.t)} ↗</a>
     ${it.e?`<div class="rtEm">${esc(it.e)}</div>`:""}
     ${it.obs?`<div class="note" style="margin:2px 0 0">${esc(it.obs)}</div>`:""}
-    <div class="rtAct">${it.u2?`<a class="btn" href="${esc(it.u2)}" target="_blank" rel="noopener">Fonte alternativa ↗</a>`:""}${base}${(it.tags||[]).map(t=>`<button class="rtTag" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>
+    <div class="rtAct">${it.yt?`<button class="btn gold rtPlay" data-yt="${esc(it.yt)}">▶ Assistir aqui</button>`:""}${it.u2?`<a class="btn" href="${esc(it.u2)}" target="_blank" rel="noopener">Fonte alternativa ↗</a>`:""}${base}${(it.tags||[]).map(t=>`<button class="rtTag" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>
   </div>`;
 }
 function renderAcervo(){
@@ -120,6 +121,7 @@ function renderAcervo(){
   $("#rtAcervo").innerHTML = html || `<div class="card empty">Nada no acervo para “${esc(fq)}”. Use a busca ao vivo acima para procurar na internet.</div>`;
   $("#rtCount").textContent = total+" "+(total===1?"item":"itens");
   $("#rtAcervo").querySelectorAll(".rtTag").forEach(b=>b.onclick=()=>{ setQ(b.dataset.t); });
+  $("#rtAcervo").querySelectorAll(".rtPlay").forEach(b=>b.onclick=()=>{ const box=b.closest(".rtItem"); const ex=box.querySelector(".rtVid"); if(ex){ ex.remove(); b.textContent="▶ Assistir aqui"; return; } box.insertAdjacentHTML("beforeend",`<div class="rtVid"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${enc(b.dataset.yt)}" title="Vídeo" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>`); b.textContent="Fechar vídeo"; });
   $("#rtAcervo").querySelectorAll(".rtBase").forEach(b=>b.onclick=()=>{ const id=b.dataset.id; location.hash="#legislacao"; setTimeout(()=>{ try{ window.select && window.select(id); }catch(e){} },80); });
 }
 
@@ -206,6 +208,8 @@ const CSS = `
 #view-reforma .rtTit{display:block;font-weight:600;margin:2px 0;text-decoration:none}
 #view-reforma .rtEm{font-size:13.5px;color:var(--ink2)}
 #view-reforma .rtAct{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;align-items:center}
+#view-reforma .rtVid{position:relative;padding-top:56.25%;margin-top:8px;border-radius:8px;overflow:hidden;background:#000}
+#view-reforma .rtVid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 #view-reforma .rtAviso{font-size:12.5px;color:var(--ink3);margin:0 0 20px}
 `;
 function build(){
