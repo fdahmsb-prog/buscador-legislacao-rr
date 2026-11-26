@@ -154,5 +154,40 @@ if(qEl) qEl.addEventListener("input",()=>setTimeout(()=>{
   if(d && d.n && TIPOS[d.tipo].url) ofl.insertAdjacentHTML("afterbegin",`<a id="cfzChip" class="ofa" style="border-color:var(--gold);background:var(--gold-bg)" href="${esc(TIPOS[d.tipo].url(d.n,d.a))}" target="_blank" rel="noopener"><span class="ofi" style="background:var(--gold)">CF</span>CONFAZ – texto oficial</a>`);
 },200));
 
+/* --------- Plano B: quando o site do CONFAZ estiver fora do ar ---------
+   Ao lado de cada link do CONFAZ, oferece a pesquisa do mesmo ato no
+   Diário Oficial da União (onde convênios, protocolos e ajustes são publicados)
+   e uma busca em outras fontes. */
+const SIG = { CV:"Convênio ICMS", PT:"Protocolo ICMS", AJ:"Ajuste SINIEF", DP:"Despacho CONFAZ", AD:"Ato Declaratório CONFAZ" };
+const SECAO = { convenios:"Convênio ICMS", protocolos:"Protocolo ICMS", ajustes:"Ajuste SINIEF", atos:"Ato COTEPE/ICMS", despacho:"Despacho CONFAZ", "atos-declaratorios":"Ato Declaratório CONFAZ" };
+const DOU = q => "https://www.in.gov.br/consulta/-/buscar/dou?q=" + encodeURIComponent(q) + "&s=todos&exactDate=all&sortType=0";
+function termoAto(a){
+  const p = a.pathname || "";
+  let m = p.match(/\/(CV|pt|AJ|dp|ad)0*(\d{1,4})_(\d{2})\b/i);
+  if(m){ const yy2 = +m[3], ano = yy2 > 60 ? 1900 + yy2 : 2000 + yy2; return { nome:`${SIG[m[1].toUpperCase()]} ${m[2]}/${m[3]}`, dou:`${SIG[m[1].toUpperCase()]} ${m[2]} ${ano}`, exato:true }; }
+  m = p.match(/\/legislacao\/(convenios|protocolos|ajustes|atos|despacho|atos-declaratorios)\/(\d{4})/);
+  if(m) return { nome:`${SECAO[m[1]]} ${m[2]}`, dou:`${SECAO[m[1]]} ${m[2]}` };
+  let t = (a.textContent||"").replace(/[↗]/g,"").replace(/\(.*?\)/g,"").trim();
+  if(!t || /página inicial|^legisla/i.test(t)) t = "CONFAZ Convênio ICMS";
+  return { nome:t, dou:t };
+}
+function planoB(){
+  document.querySelectorAll('a[href*="confaz.fazenda.gov.br"]:not([data-pb])').forEach(a => {
+    a.dataset.pb = 1;
+    let host = ""; try{ host = new URL(a.href).hostname; }catch(e){ return; }
+    if(!/confaz\.fazenda\.gov\.br$/.test(host) || a.closest(".pbx")) return;
+    const t = termoAto(a);
+    const g = G(`${t.exato ? `"${t.nome}"` : t.nome} -site:confaz.fazenda.gov.br`);
+    const tip = "Se o site do CONFAZ estiver fora do ar (ex.: Proxy Error)";
+    if(a.classList.contains("ofa")){
+      a.insertAdjacentHTML("afterend", `<a class="ofa pbx" data-pb="1" href="${esc(DOU(t.dou))}" target="_blank" rel="noopener" title="${tip}: pesquisa no Diário Oficial da União"><span class="ofi">DO</span>Plano B – DOU</a>`);
+    } else {
+      a.insertAdjacentHTML("afterend", `<span class="pbx" style="font-size:11.5px;white-space:nowrap;margin-left:6px" title="${tip}">Plano B: <a data-pb="1" href="${esc(DOU(t.dou))}" target="_blank" rel="noopener">DOU ↗</a> · <a data-pb="1" href="${esc(g)}" target="_blank" rel="noopener">outras fontes ↗</a></span>`);
+    }
+  });
+}
+new MutationObserver(() => { clearTimeout(planoB._t); planoB._t = setTimeout(planoB, 120); }).observe(document.body, { childList:true, subtree:true });
+setTimeout(planoB, 300);
+
 try{ run(); }catch(e){}
 })();
