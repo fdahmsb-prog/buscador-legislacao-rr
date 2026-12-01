@@ -1,9 +1,9 @@
 {
  "tabelas_atualizadas_em": "2026-11-18",
- "verificado_em": "2026-11-27",
+ "verificado_em": "2026-12-01",
  "fonte": "OCA l10n-brazil (l10n_br_fiscal/data) + tabela CEST CONFAZ (thiagovalim/sis-referencias)",
- "fonte_commit": "afed4c22327c93e274d3f546744b4ca1837221be",
- "fonte_commit_data": "2026-11-26T22:48:07Z",
+ "fonte_commit": "01ce6dabd701c79b3e1d5084c07e018ed5f9ef7a",
+ "fonte_commit_data": "2026-11-30T15:10:37Z",
  "sha256": {
   "tabelas.json": "edc2628360b7efd4759eb1481fc5ddee15c3b4c5c23998d5013f8780f4ac01d5",
   "ncm.json": "2848983b6d3104a57094e1416b06d1d48a700d84d64f5a557117030d39371eaf"
