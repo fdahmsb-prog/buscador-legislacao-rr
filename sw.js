@@ -1,8 +1,8 @@
 /* Service worker – Buscador de Legislação Tributária (SEFAZ-RR)
    Altere VERSAO a cada publicação para os usuários receberem a atualização. */
-const VERSAO = "2026-12-04-1";
+const VERSAO = "2026-12-04-2";
 const CACHE = "buscador-" + VERSAO;
-const SHELL = ["./","./index.html","./app2.js","./app3.js","./app4.js","./app5.js","./app6.js","./app7.js","./calc_rtc.js","./app8.js","./app9.js","./app10.js","./app11.js","./app12.js","./cte/index.html","./cte/cte.json","./pwa.js","./supa.js","./config.js","./lib/supabase.min.js","./lib/pdf.min.js","./lib/pdf.worker.min.js","./manifest.webmanifest",
+const SHELL = ["./","./index.html","./app2.js","./app3.js","./app4.js","./app5.js","./app6.js","./app7.js","./calc_rtc.js","./app8.js","./app9.js","./app10.js","./app11.js","./app12.js","./cte/index.html","./cte/cte.json","./ricms/index.html","./ricms/ricms.json","./pwa.js","./supa.js","./config.js","./lib/supabase.min.js","./lib/pdf.min.js","./lib/pdf.worker.min.js","./manifest.webmanifest",
   "./icons/icon-192.png","./icons/icon-512.png","./icons/favicon-32.png",
   "./data/tabelas.json","./data/meta.json","./data/normas_equipe.json","./data/ajustes_normas.json","./data/ncm.json","./data/calc_rtc.json","./data/reforma.json"];
 
