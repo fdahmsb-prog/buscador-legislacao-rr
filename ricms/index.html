@@ -1,0 +1,457 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta charset="utf-8">
+<title>Regulamento do ICMS de Roraima</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: the RICMS/RR as a desk reference, calm and exact, sibling of the CTE site
+   IDEA the consolidated decree as an official codex: marginal article numbers, amendment notes in green, superseded wording in folds
+   PICTURE the "Mapa do regulamento": every título as a row of chapter tiles shaded by how many articles they hold, plus the Anexo I benefit index
+   COLOUR white ground, ink, Roraima-flag blue leading, flag green for books and notes, yellow for search marks, a thin red line
+   TYPE Public Sans for wayfinding + Source Serif 4 for the text of the law
+   LAYOUT laptop: blue masthead, sticky search, map + benefits, then sidebar tree + reading column; phone: same order, tree in a sheet */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b111d);--ink:light-dark(#141a26,#e7ebf2);--muted:light-dark(#566074,#9ba7ba);--line:light-dark(#e2e6ee,#222c40);
+--soft:light-dark(#f3f6fb,#121a2a);--blue:light-dark(#0d3b85,#0b2a60);--link:light-dark(#0d3b85,#9dbcff);--green:light-dark(#0b7447,#46c287);
+--red:#d62f2f;--mark:light-dark(#ffe070,#6f5a0c);--note:light-dark(#0b7447,#6fd3a1);--hist:light-dark(#f6f7f9,#111827)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+input[type=search]::-webkit-search-cancel-button{display:none}
+html{scroll-padding-top:76px;scrollbar-color:color-mix(in srgb,var(--muted) 50%,transparent) transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip;accent-color:var(--link)}
+::selection{background:var(--mark);color:var(--ink)}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.mast{background:var(--blue);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.6rem);padding-bottom:2.2rem;border-bottom:7px solid var(--green);box-shadow:0 2px 0 var(--red)}
+.mast .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 40px;align-items:end}
+.mast p{margin:0;color:#d5e1f6;max-width:62ch}
+.mast .law{font-weight:600;color:#fff;margin-bottom:.6rem}
+.mast h1{font-size:clamp(32px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 .9rem;font-weight:800;max-width:15ch;text-wrap:balance}
+.figs{display:grid;grid-template-columns:repeat(2,auto);gap:10px 28px;margin:0}
+.figs div{display:flex;flex-direction:column}
+.figs dt{order:2;font-size:13px;color:#d5e1f6}
+.figs dd{margin:0;font:800 30px/1 "Public Sans",sans-serif;font-variant-numeric:tabular-nums;color:#fff}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:21}
+.bar .wrap{display:flex;gap:6px 10px;align-items:center;padding-block:10px 8px;flex-wrap:wrap}
+.search{flex:1 1 220px;position:relative}
+.search svg{position:absolute;left:14px;top:50%;translate:0 -50%;width:20px;height:20px;stroke:var(--muted);fill:none;stroke-width:2}
+#q{width:100%;font:500 16px "Public Sans",sans-serif;padding:12px 40px 12px 44px;border:1.5px solid var(--line);border-radius:10px;background:var(--soft);color:var(--ink)}
+#q:focus{border-color:var(--link);background:var(--bg);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--link) 22%,transparent)}
+#q::placeholder{color:var(--muted)}
+#clear{position:absolute;right:6px;top:50%;translate:0 -50%;border:0;background:none;color:var(--muted);width:34px;height:34px;border-radius:8px;cursor:pointer;display:grid;place-items:center}
+#clear svg{position:static;translate:none;width:16px;height:16px;stroke:currentColor}
+#clear:hover{background:var(--line)}
+.btn{font:600 14px "Public Sans",sans-serif;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:10px 14px;cursor:pointer;display:inline-flex;gap:8px;align-items:center;min-height:44px;white-space:nowrap;text-decoration:none}
+.btn:hover{border-color:var(--link);color:var(--link)}
+.btn[aria-pressed=true]{background:var(--soft);border-color:var(--link);color:var(--link)}
+#tocBtn{display:none}
+.hint{width:100%;font-size:13px;color:var(--muted);margin:0}
+section.map{padding-block:clamp(28px,4vw,52px) 8px}
+h2.sec{font-size:clamp(24px,3vw,32px);line-height:1.1;letter-spacing:-.02em;margin:0 0 .35rem}
+.lede{color:var(--muted);margin:0 0 1.2rem;max-width:70ch}
+.scroll{overflow-x:auto}
+.book{border-top:2px solid var(--ink);padding-top:10px;margin-top:22px}
+.book>h3{margin:0 0 4px;font-size:15px;color:var(--green)}
+.tit{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 18px;padding:10px 0;border-bottom:1px solid var(--line)}
+.tit>a{font-weight:700;font-size:14px;color:var(--ink);text-decoration:none;line-height:1.3}
+.tit>a:hover{color:var(--link)}
+.tit>a small{display:block;color:var(--muted);font-weight:600;font-size:13px;margin-top:2px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:4px}
+.tiles a{display:flex;flex-direction:column;justify-content:space-between;gap:4px;min-height:60px;padding:7px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:13px;line-height:1.25;background:color-mix(in srgb,var(--link) var(--w),var(--soft));transition:transform .15s,box-shadow .15s}
+.tiles a.hot{color:#fff}
+.tiles a:hover{transform:translateY(-1px);box-shadow:0 4px 12px -4px color-mix(in srgb,var(--link) 60%,transparent)}
+.tiles a b{font-variant-numeric:tabular-nums;font-weight:700;font-size:12px;white-space:nowrap;opacity:.85}
+.tiles a.revoked{background:repeating-linear-gradient(135deg,var(--soft) 0 6px,var(--bg) 6px 12px);color:var(--muted)}
+.ben{padding-block:clamp(28px,4vw,48px) 8px}
+.benbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.seg{display:inline-flex;border:1.5px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{font:600 14px "Public Sans",sans-serif;border:0;background:var(--bg);color:var(--ink);padding:9px 14px;min-height:42px;cursor:pointer}
+.seg button+button{border-left:1.5px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--blue);color:#fff}
+#bf{font:500 16px "Public Sans",sans-serif;padding:9px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--soft);color:var(--ink);flex:1 1 200px;max-width:360px}
+#bf:focus{border-color:var(--link);outline:none;background:var(--bg)}
+.bgrp{margin:0 0 14px}
+.bgrp h3{font-size:14px;margin:0 0 6px;color:var(--green)}
+.blist{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 24px}
+.blist a{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:8px;padding:6px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:14px;line-height:1.3}
+.blist a:hover span{color:var(--link);text-decoration:underline}
+.blist a i{font-style:normal;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.blist a.rv span{color:var(--muted);text-decoration:line-through}
+.bcount{font-size:13px;color:var(--muted)}
+.reader{display:grid;grid-template-columns:280px minmax(0,1fr);gap:clamp(24px,4vw,56px);padding-block:32px 64px}
+.toc{position:sticky;top:76px;align-self:start;max-height:calc(100svh - 92px);overflow:auto;font-size:14px;padding-right:8px;overscroll-behavior:contain}
+.toc h3{font-size:13px;margin:0 0 8px;color:var(--muted)}
+.toc ul{list-style:none;margin:0;padding:0}
+.toc ul ul{padding-left:12px;border-left:1px solid var(--line);margin:2px 0 6px 6px}
+.toc a{display:block;padding:4px 8px;border-radius:6px;text-decoration:none;color:var(--ink);line-height:1.3}
+.toc a:hover{background:var(--soft)}
+.toc a.on{background:color-mix(in srgb,var(--link) 14%,transparent);color:var(--link);font-weight:600}
+.toc .lv0>a{font-weight:800;color:var(--green);margin-top:10px}
+.toc .lv1>a{font-weight:700}
+.toc .r{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+#law,#results{max-width:780px}
+.lv{scroll-margin-top:80px}
+h2.lv0{font-size:clamp(28px,3.4vw,40px);line-height:1.08;letter-spacing:-.02em;margin:56px 0 6px;color:var(--green)}
+h3.lv1{font-size:clamp(22px,2.6vw,28px);line-height:1.15;letter-spacing:-.015em;margin:48px 0 6px}
+h4.lv2{font-size:19px;margin:36px 0 4px}
+h5.lv3{font-size:16px;margin:26px 0 2px;color:var(--muted)}
+h6.lv4{font-size:15px;margin:20px 0 2px;color:var(--muted);font-weight:600}
+.lv .k{display:block;font-size:13px;font-weight:700;color:var(--muted);margin-bottom:2px}
+.hnote{font:500 12.5px/1.4 "Public Sans",sans-serif;color:var(--note);margin:0 0 6px}
+.revtag{display:inline-block;font:700 12px "Public Sans",sans-serif;color:var(--red);border:1.5px solid currentColor;border-radius:999px;padding:1px 8px;vertical-align:middle;margin-left:6px}
+.art{display:grid;grid-template-columns:88px minmax(0,1fr);gap:0 16px;padding:18px 0;border-top:1px solid var(--line);scroll-margin-top:80px}
+.art .num{font:800 15px "Public Sans",sans-serif;text-decoration:none;color:var(--link);padding-top:3px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.art .num:hover{text-decoration:underline}
+.art.target{animation:flash 1.6s ease-out}
+@keyframes flash{from{background:color-mix(in srgb,var(--mark) 70%,transparent)}to{background:transparent}}
+.txt{font:17px/1.65 "Source Serif 4",Georgia,serif;max-width:68ch}
+.txt p{margin:0 0 .4em}
+.txt p.inc{padding-left:1.4em}
+.txt p.ali{padding-left:2.8em}
+.txt p.itm{padding-left:4.2em;text-indent:-1.4em}
+.txt p.par b,.txt p.top b{font-weight:600}
+.txt p.top b{font-family:"Public Sans",sans-serif;font-size:15px;font-weight:700;letter-spacing:.01em}
+.note{font:500 12.5px/1.4 "Public Sans",sans-serif;color:var(--note)}
+.art.revoked .txt{color:var(--muted)}
+details.hist{margin:.2em 0 .8em;font-size:15px}
+details.hist summary{cursor:pointer;font:600 13px "Public Sans",sans-serif;color:var(--muted);list-style:none;display:inline-flex;gap:6px;align-items:center;padding:3px 10px;border:1px solid var(--line);border-radius:999px}
+details.hist summary::-webkit-details-marker{display:none}
+details.hist summary::before{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;rotate:-45deg;transition:rotate .2s}
+details.hist[open] summary::before{rotate:45deg}
+details.hist summary:hover{color:var(--link);border-color:var(--link)}
+details.hist div{background:var(--hist);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-top:6px;white-space:pre-line;color:var(--muted);font-size:15px;line-height:1.55;max-height:70vh;overflow:auto}
+body.nohist details.hist{display:none}
+mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
+#results h2{font-size:22px;margin:0 0 4px}
+#results .meta{color:var(--muted);margin:0 0 18px;font-size:14px}
+.res{display:block;padding:14px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.res:hover .rn{text-decoration:underline}
+.rn{font-weight:800;color:var(--link)}
+.rp{font-size:13px;color:var(--muted);margin-left:8px}
+.rs{display:block;font:16px/1.55 "Source Serif 4",Georgia,serif;margin-top:4px}
+.rh{font:600 12px "Public Sans",sans-serif;color:var(--note);margin-left:8px}
+.empty-state{padding:28px 0;border-top:1px solid var(--line);color:var(--muted)}
+.empty-state b{color:var(--ink)}
+.annex table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:10px}
+.annex td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.annex td.c{white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums;width:1%}
+.annex td.v{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600;width:1%}
+.annex tr.g td{font-weight:700;padding-top:14px}
+.annex th{text-align:left;font-size:13px;color:var(--muted);border-bottom:2px solid var(--ink);padding:6px 8px}
+.annex .anote{font-size:13px;color:var(--note);margin:4px 0 0}
+footer{border-top:1px solid var(--line);padding-block:28px 48px;color:var(--muted);font-size:14px}
+footer h2{font-size:16px;color:var(--ink);margin:0 0 6px}
+footer ul.lim{padding-left:18px;max-width:80ch}
+footer details{margin-top:10px}
+footer ul.alts{columns:2 300px;padding-left:18px}
+#loading{padding:40px 0;color:var(--muted)}
+.backtop{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:15}
+@media(max-width:900px){
+.reader{grid-template-columns:minmax(0,1fr)}
+#tocBtn{display:inline-flex}
+.toc{position:fixed;inset:auto 0 0 0;top:auto;max-height:78svh;background:var(--bg);border-top:1px solid var(--line);border-radius:16px 16px 0 0;padding:16px max(5vw,16px) calc(20px + env(safe-area-inset-bottom,0px));box-shadow:0 -12px 40px -12px rgba(0,0,0,.35);z-index:30;translate:0 105%;transition:translate .28s cubic-bezier(.2,.8,.2,1)}
+.toc.open{translate:0 0}
+.tit{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:700px){.mast .wrap{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(4,auto);justify-content:start}.figs dd{font-size:24px}}
+@media(max-width:600px){
+.art{grid-template-columns:minmax(0,1fr)}
+.art .num{padding:0 0 4px}
+.txt{font-size:16.5px}
+.btn .lbl{display:none}
+.hint:not(.show){display:none}
+.search{flex-basis:160px}
+.figs{grid-template-columns:repeat(2,auto)}
+.tiles{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.annex table{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<header class="mast">
+  <div class="wrap">
+    <div>
+      <p class="law">Decreto nº 4.335-E, de 3 de agosto de 2001</p>
+      <h1>Regulamento do ICMS de Roraima</h1>
+      <p id="mastNote">Texto consolidado até o Decreto nº 41.572-E, de 1º de outubro de 2026, com as redações anteriores de cada dispositivo.</p>
+    </div>
+    <dl class="figs" id="figs"></dl>
+  </div>
+</header>
+
+<div class="bar"><div class="wrap">
+  <form class="search" id="sf" role="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" autocomplete="off" placeholder="Artigo ou palavra: 46, 704-AA, diferimento, NCM 3002…" aria-label="Buscar no regulamento">
+    <button type="button" id="clear" aria-label="Limpar busca" hidden><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </form>
+  <button class="btn" id="histBtn" aria-pressed="true" title="Mostrar ou ocultar redações anteriores"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg><span class="lbl">Redações anteriores</span></button>
+  <button class="btn" id="tocBtn" aria-expanded="false" aria-controls="toc" aria-label="Sumário"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="lbl">Sumário</span></button>
+  <p class="hint" id="hint">Digite um número para ir direto ao artigo, ou palavras para buscar no regulamento, nos benefícios do Anexo I e nas tabelas de produtos. Atalho: tecla /</p>
+</div></div>
+
+<section class="map wrap" id="mapa">
+  <h2 class="sec">Mapa do regulamento</h2>
+  <p class="lede">Os três livros, título por título. Cada bloco é um capítulo (ou uma seção, na substituição tributária); quanto mais escuro, mais artigos ele reúne.</p>
+  <div id="books"><p id="loading">Carregando o texto do regulamento…</p></div>
+</section>
+
+<section class="ben wrap" id="beneficios">
+  <h2 class="sec">Benefícios fiscais do Anexo I</h2>
+  <p class="lede">Isenções (art. 1º) e reduções de base de cálculo (art. 2º), pelo nome que o próprio anexo dá a cada inciso. Os riscados estão revogados ou com prazo encerrado no texto.</p>
+  <div class="benbar">
+    <div class="seg" role="group" aria-label="Tipo de benefício"><button data-k="" aria-pressed="true">Todos</button><button data-k="isen" aria-pressed="false">Isenção</button><button data-k="red" aria-pressed="false">Redução de base</button></div>
+    <input id="bf" type="search" placeholder="Filtrar: medicamentos, gado, órgãos…" aria-label="Filtrar benefícios">
+    <span class="bcount" id="bcount"></span>
+  </div>
+  <div id="blist"></div>
+</section>
+
+<div class="wrap reader">
+  <nav class="toc" id="toc" aria-label="Sumário"><h3>Sumário</h3><div id="tocList"></div></nav>
+  <main>
+    <div id="results" hidden></div>
+    <div id="law"></div>
+  </main>
+</div>
+
+<footer class="wrap" id="rodape">
+  <h2>Sobre esta consulta</h2>
+  <p>Consulta não oficial, montada automaticamente a partir do texto do PDF consolidado do RICMS/RR. Em caso de dúvida, vale o texto publicado no Diário Oficial do Estado.</p>
+  <ul class="lim">
+    <li>A separação entre texto vigente e redações anteriores foi feita por regras automáticas. Em trechos onde o PDF guarda capítulos inteiros revogados (como o antigo capítulo do ECF), parte do texto antigo pode aparecer fora da dobra, ou o contrário.</li>
+    <li>As tabelas dos apêndices (produtos e NCM) foram reconstruídas linha a linha; alguma descrição pode ter ficado colada ao item vizinho.</li>
+    <li>O arquivo de origem traz só o Anexo I e seus apêndices. Os demais anexos citados no texto (CFOP, CNAE e outros) não estão incluídos.</li>
+  </ul>
+  <details><summary id="altSum">Decretos que alteraram o regulamento</summary><ul class="alts" id="alts"></ul></details>
+</footer>
+<a href="#" class="btn backtop" id="backtop" hidden aria-label="Voltar ao topo"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Topo</a>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fold=s=>{let o='';for(const ch of s){const n=ch.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();o+=n.length===1?n:ch.toLowerCase().slice(0,1)||' '}return o};
+const LVL={'LIVRO':0,'TÍTULO':1,'CAPÍTULO':2,'SEÇÃO':3,'SUBSEÇÃO':4};
+const ACR=/\b(icms|cgf|gnre|danfe|dacte|ecf|pdv|efd|gim|dva|conab|cipe|sin|uferr|caer|embrapa|embratel|sebrae|senai|senac|apae|prosub|codesaima|uca|ncm|aids|pnae|befiex|rr|cnae|cfop|gi|gidec|aimr|mdf|ct|nf|nfcom|pgpm|ipi|cv|h1n1|lc|sefaz|zfm|nff|eólica)\b/gi;
+const ACRMAP={eólica:'eólica',nfcom:'NFCom'};
+const tcase=s=>s.toLowerCase().replace(/(^|[\s(“"/])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()).replace(/\b(Da|Das|De|Do|Dos|E|A|O|Ao|Aos|Em|Ou|Sobre|Para|Por|Com|Que|Às|À|No|Na|Nos|Nas|Pelo|Pela|Até)\b/g,w=>w.toLowerCase()).replace(/^(\p{L})/u,c=>c.toUpperCase()).replace(ACR,w=>ACRMAP[w.toLowerCase()]||w.toUpperCase()).replace(/(Título|Capítulo|Seção|Subseção|Livro|Anexo|Apêndice)\s+([ivxlc]+(?:-[a-z])?)(?![\p{L}])/giu,(m,a,b)=>a+' '+b.toUpperCase());
+const ROMRE=/^([IVXLC]+(?:\s*-\s*[A-Z]{1,2})?)(?:\s*[-–.])+\s*/;
+let D,A=[],H=[],idx=[],BEN=[];
+
+const artLabel=a=>{if(a.x){return a.ben?(a.k==='isen'?'Isenção ':'Redução ')+a.ben:'Anexo I, art. '+a.n+'º'}const m=a.n.match(/^(\d+)(.*)$/);return 'Art. '+m[1]+(+m[1]<10&&!m[2]?'º':'')+m[2]};
+const shortLabel=a=>a.x?(a.ben||'Art. '+a.n+'º'):artLabel(a);
+const NOTE=/\((?:[^()]|\([^()]*\))*?\b(?:Lei|LC|Decreto|Dec\.|revogad|acrescentad|alterad|redação|incluíd|Conv[êe]nio|Conv\.|efeitos)[^()]*(?:\([^()]*\)[^()]*)*\)\.?/gi;
+function fmtPara(t,first,a){
+  let s=t,cls='';
+  if(first&&!a.x) s=s.replace(/^[“"]?Art\.\s*\d+\s*(?:º|°|o)?\s*(?:[-–]\s*[A-Z]{1,3})?\s*[.\-–]?\s*/,'');
+  if(first&&a.x&&!a.ben) s=s.replace(/^Art\.\s*\d+\s*º?\.?\s*/,'');
+  if(first&&a.ben){s=s.replace(ROMRE,'');const tt=a.t;let h=esc(s);if(s.startsWith(tt)){h='<b>'+esc(tt)+'</b>'+esc(s.slice(tt.length))}return '<p class="top">'+h.replace(NOTE,m=>'<span class="note">'+m+'</span>')+'</p>'}
+  if(/^(§|Parágrafo único)/.test(s)) cls='par';
+  else if(/^[IVXL]+(?:-[A-Z])?\s*[-–—.]/.test(s)) cls='inc';
+  else if(/^[a-z]\)\s/.test(s)) cls='ali';
+  else if(/^\d{1,2}(\.\d+)?\s*[-–—).]\s/.test(s)) cls='itm';
+  let h=esc(s).replace(NOTE,m=>'<span class="note">'+m+'</span>');
+  if(cls==='par') h=h.replace(/^(§\s*\d+\s*[ºo°]?(?:-[A-Z])?\.?|Parágrafo único\.?)/,'<b>$1</b>');
+  return '<p class="'+cls+'">'+h+'</p>';
+}
+function isRevoked(a){let s=a.paras[0];s=a.ben?s.replace(ROMRE,'').slice(a.t.length):s.replace(/^[“"]?Art\.\s*[\d\w\-–º°.\s]{1,10}?[.\-–]\s*/,'');return /^[\s.–-]*\(?\s*(revogad|suprimid|exclu[ií]d)/i.test(s)&&a.paras.join(' ').length<400}
+
+function build(){
+  const nb=D.arts.length;
+  A=D.arts.map(a=>Object.assign(a,{id:'art-'+a.n}));
+  H=D.heads.map(h=>Object.assign(h,{lv:LVL[h.kind]??2}));
+  H.push({kind:'ANEXO',label:'Anexo I',name:'Dos benefícios fiscais',at:nb,lv:0,note:'(art. 5º do regulamento)',ax:1});
+  D.anx.heads.forEach(h=>H.push(Object.assign(h,{at:h.at+nb,lv:h.kind==='SEÇÃO'?1:2,ax:1})));
+  D.anx.arts.forEach(a=>{a.x=1;a.id='ax-'+a.n;if(a.ben){a.k=a.n.split('-')[0]}A.push(a)});
+  H.forEach((h,i)=>{h.i=i;h.id='h-'+i});
+  H.forEach((h,i)=>{let e=A.length;for(let j=i+1;j<H.length;j++){if(H[j].lv<=h.lv){e=H[j].at;break}}h.end=e;h.range=h.at<e?[A[h.at],A[e-1]]:null});
+  function pathOf(k){const out=[];let lv=99;for(let j=H.length-1;j>=0;j--){if(H[j].at<=k&&H[j].lv<lv){out.unshift(H[j]);lv=H[j].lv;if(lv===0)break}}return out}
+  const byAt={};H.forEach(h=>{(byAt[h.at]=byAt[h.at]||[]).push(h)});
+  let html='';
+  A.forEach((a,k)=>{
+    a.path=pathOf(k);
+    (byAt[k]||[]).forEach(h=>html+=headHtml(h));
+    a.revoked=isRevoked(a);
+    let body='';a.paras.forEach((p,i)=>{body+=fmtPara(p,i===0,a);a.hist.filter(x=>x.after===i).forEach(x=>body+=histHtml(x))});
+    a.hist.filter(x=>x.after<0||x.after>=a.paras.length).forEach(x=>body+=histHtml(x));
+    html+='<article class="art'+(a.revoked?' revoked':'')+'" id="'+a.id+'"><a class="num" href="#'+a.id+'">'+esc(shortLabel(a))+'</a><div class="txt">'+body+'</div></article>';
+  });
+  html+=appHtml();
+  $('#law').innerHTML=html;
+  idx=A.map(a=>({a,t:fold(a.paras.join(' ')),h:fold(a.hist.map(x=>x.text).join(' ')),p:fold(a.path.map(h=>h.name).join(' ')+' '+(a.t||''))}));
+  D.apps.forEach(x=>x.rows.forEach(r=>r.f=fold(r.d+' '+(r.ncm||''))));
+  BEN=A.filter(a=>a.ben);
+  figs();toc();books();benefits();footer();
+}
+function headHtml(h){
+  const tag=['h2','h3','h4','h5','h6'][Math.min(h.lv,4)];
+  return '<'+tag+' class="lv lv'+h.lv+'" id="'+h.id+'"><span class="k">'+esc(tcase(h.label))+'</span>'+esc(tcase(h.name))+'</'+tag+'>'+(h.note?'<p class="hnote">'+esc(h.note)+'</p>':'');
+}
+function histHtml(x){return '<details class="hist"><summary>'+esc(x.label.length>60?x.label.slice(0,60)+'…':x.label)+'</summary><div>'+esc(x.text).replace(NOTE,m=>'<span class="note">'+m+'</span>')+'</div></details>'}
+function appHtml(){
+  let s='<h2 class="lv lv0" id="apendices"><span class="k">Apêndices do Anexo I</span>Listas de produtos</h2><p class="lede">Relações de mercadorias a que se referem os incisos do Anexo I, com a classificação NCM/SH quando o texto a informa.</p>';
+  D.apps.forEach(x=>{
+    const t=x.title.replace(/^AP[ÊE]NDICE\s+[IVX]+\s*/,'').replace(/^[-–\s]+/,'');
+    s+='<section class="annex"><h3 class="lv lv1" id="ap-'+x.n+'"><span class="k">Apêndice '+x.n+'</span>'+esc(tcase(t||x.notes.filter(n=>/^\(/.test(n)).join(' ')||'Lista de produtos'))+'</h3>'+x.notes.filter(n=>/^\(/.test(n)).map(n=>'<p class="anote">'+esc(n)+'</p>').join('')+'<div class="scroll"><table><thead><tr><th>Item</th><th>Descrição</th><th>NCM/SH</th></tr></thead><tbody>';
+    x.rows.forEach(r=>{s+='<tr class="'+(r.g?'g':'')+'"><td class="c">'+esc(r.c)+'</td><td class="d">'+esc(r.d)+'</td><td class="v">'+esc(r.ncm||'')+'</td></tr>'});
+    s+='</tbody></table></div>'+x.old.map(o=>histHtml({label:o.label,text:o.text})).join('')+'</section>';
+  });
+  return s;
+}
+const rng=h=>h.range?(h.range[0]===h.range[1]?shortLabel(h.range[0]):shortLabel(h.range[0])+'–'+(h.range[1].x?shortLabel(h.range[1]).replace(/^(Isenção|Redução) /,''):h.range[1].n)):'';
+function figs(){
+  const nb=D.arts.length,red=A.reduce((s,a)=>s+a.hist.length,0)+D.apps.reduce((s,x)=>s+x.old.length,0);
+  $('#figs').innerHTML=[[nb.toLocaleString('pt-BR'),'artigos'],[BEN.length,'benefícios no Anexo I'],[red.toLocaleString('pt-BR'),'redações anteriores'],[D.alteracoes.length,'decretos de alteração']].map(([v,l])=>'<div><dt>'+l+'</dt><dd>'+v+'</dd></div>').join('');
+}
+function toc(){
+  let s='<ul>';const stack=[0];
+  H.forEach((h,i)=>{
+    if(h.lv>3)return;const lv=h.lv;
+    while(stack.length-1<lv){s+='<ul>';stack.push(lv)}
+    while(stack.length-1>lv){s+='</li></ul>';stack.pop()}
+    if(s.slice(-4)!=='<ul>')s+='</li>';
+    s+='<li class="lv'+lv+'"><a href="#'+h.id+'" data-h="'+h.id+'">'+esc(h.lv===0?tcase(h.label)+' · '+tcase(h.name):tcase(h.label)+(h.name?' · '+tcase(h.name):''))+(h.lv>=2&&h.range?' <span class="r">'+esc(rng(h))+'</span>':'')+'</a>';
+  });
+  s+='</li>'+'</ul>'.repeat(stack.length);
+  s+='<ul><li class="lv0"><a href="#apendices" data-h="apendices">Apêndices do Anexo I</a><ul>'+D.apps.map(x=>'<li><a href="#ap-'+x.n+'" data-h="ap-'+x.n+'">Apêndice '+x.n+'</a></li>').join('')+'</ul></li></ul>';
+  $('#tocList').innerHTML=s;
+}
+const cnt=h=>h.end-h.at;
+function books(){
+  const max=Math.max(...H.filter(h=>h.lv===2&&!h.ax).map(cnt));
+  const tile=h=>{const n=cnt(h);const w=Math.round(8+70*Math.sqrt(Math.min(n,max)/max));const rv=/revogad/i.test(h.note||'')||(h.range&&A.slice(h.at,h.end).every(a=>a.revoked));
+    return '<a href="#'+h.id+'" class="'+(rv?'revoked':w>42?'hot':'')+'" style="--w:'+w+'%" title="'+esc(tcase(h.label)+' · '+tcase(h.name))+'"><span>'+esc(tcase(h.name).replace(/^(Das|Dos|Da|Do) (Operações|Prestações) (com|de|com a|com o|Realizadas por|Relativas)?\s*/i,(m)=>m.length>24?'':m))+'</span><b>'+esc(rng(h))+' · '+n+'</b></a>'};
+  let s='';
+  H.filter(h=>h.lv===0&&!h.ax).forEach(b=>{
+    s+='<div class="book"><h3>'+esc(tcase(b.label)+' · '+tcase(b.name))+'</h3>';
+    H.filter(t=>t.lv===1&&t.i>b.i&&t.at<b.end&&t.i<(H.find(x=>x.lv===0&&x.i>b.i)||{i:1e9}).i).forEach(t=>{
+      let kids=[];const nextT=H.find(x=>x.i>t.i&&x.lv<=1)||{i:1e9};
+      H.filter(c=>c.i>t.i&&c.i<nextT.i&&c.lv===2).forEach(c=>{
+        const subs=H.filter(x=>x.i>c.i&&x.lv===3&&x.at<c.end&&x.i<(H.find(y=>y.i>c.i&&y.lv<=2)||{i:1e9}).i);
+        if(/sujeitas ao regime/i.test(c.name)&&subs.length)kids.push(...subs);else kids.push(c)});
+      if(!kids.length)kids=[t];
+      s+='<div class="tit"><a href="#'+t.id+'">'+esc(tcase(t.name))+'<small>'+esc(tcase(t.label))+' · '+esc(rng(t))+'</small></a><div class="tiles">'+kids.map(tile).join('')+'</div></div>';
+    });
+    s+='</div>';
+  });
+  $('#books').innerHTML=s;
+}
+let bk='';
+function benefits(){
+  const f=parseQ($('#bf').value);
+  const groups=H.filter(h=>h.ax&&h.lv===2);
+  let s='',n=0;
+  groups.forEach(g=>{
+    const items=A.slice(g.at,g.end).filter(a=>a.ben&&(!bk||a.k===bk)&&(!f.length||f.every(t=>fold(a.t+' '+a.paras.join(' ')).includes(t))));
+    if(!items.length)return;n+=items.length;
+    s+='<div class="bgrp"><h3>'+esc(tcase(g.name))+'</h3><div class="blist">'+items.map(a=>'<a href="#'+a.id+'" class="'+(a.revoked?'rv':'')+'"><i>'+esc(a.ben)+'</i><span>'+esc(tcase(a.t))+'</span></a>').join('')+'</div></div>';
+  });
+  $('#blist').innerHTML=s||'<div class="empty-state"><b>Nenhum benefício com esse termo.</b> Tente outra palavra ou limpe o filtro.</div>';
+  $('#bcount').textContent=n+' de '+BEN.length;
+}
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{bk=b.dataset.k;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));benefits()});
+let btm;$('#bf').addEventListener('input',()=>{clearTimeout(btm);btm=setTimeout(benefits,150)});
+function footer(){$('#altSum').textContent='Decretos que alteraram o regulamento ('+D.alteracoes.length+')';$('#alts').innerHTML=D.alteracoes.map(x=>'<li>'+esc(x.replace(/^Alterado pelo /,''))+'</li>').join('')}
+
+// ---------- search
+let lastQ='',terms=[];
+function parseQ(q){const out=[];q.replace(/"([^"]+)"|(\S+)/g,(m,a,b)=>{let t=fold(a||b).replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu,'');if(!a&&t.length>5)t=t.replace(/(oes|aes|eis|ais|is|es|s|l|ao|a|o|e)$/,'');if(t.length>1||/\d/.test(t))out.push(t)});return out.filter(t=>!['de','da','do','das','dos','e','a','o','em','na','no','ou','art','artigo','com','para'].includes(t))}
+function search(q){
+  q=q.trim();lastQ=q;$('#clear').hidden=!q;
+  if(!q){$('#results').hidden=true;$('#law').hidden=false;$('#mapa').hidden=false;$('#beneficios').hidden=false;clearMarks();terms=[];return}
+  const m=q.match(/^(?:art(?:igo)?\.?\s*)?(\d{1,3})\s*(?:-?\s*([a-z]{1,3}))?\s*[º°o]?$/i);
+  if(m){const n=m[1]+(m[2]?'-'+m[2].toUpperCase():'');const a=A.find(x=>!x.x&&x.n===n);
+    if(a){terms=[];showResults([{a}],q,true);return}}
+  terms=parseQ(q);
+  if(!terms.length){$('#results').innerHTML='<div class="empty-state">Digite ao menos duas letras.</div>';return}
+  const res=[];
+  idx.forEach(x=>{let sc=0,inHist=false;for(const t of terms){const c=count(x.t,t);if(c){sc+=c+(x.p.includes(t)?3:0)}else if(x.h.includes(t)){inHist=true;sc+=.2}else if(x.p.includes(t)){sc+=2}else{sc=0;break}}
+    if(sc>0)res.push({a:x.a,score:sc*(x.a.revoked?.3:1),inHist})});
+  res.sort((p,q)=>q.score-p.score);
+  const an=[];D.apps.forEach(x=>x.rows.forEach(r=>{if(terms.every(t=>r.f.includes(t)))an.push({x,r})}));
+  showResults(res,q,false,an);
+}
+function count(s,t){let c=0,i=0;while((i=s.indexOf(t,i))>=0){c++;i+=t.length}return c}
+function snippet(text){
+  const f=fold(text);let best=-1;for(const t of terms){const i=f.indexOf(t);if(i>=0&&(best<0||i<best))best=i}
+  let a=Math.max(0,best-90),b=Math.min(text.length,(best<0?0:best)+170);if(best<0){a=0;b=200}
+  return hl((a>0?'…':'')+text.slice(a,b)+(b<text.length?'…':''));
+}
+function hl(s){if(!terms.length)return esc(s);const f=fold(s);const marks=[];terms.forEach(t=>{let i=0;while((i=f.indexOf(t,i))>=0){let e=i+t.length;while(e<f.length&&/[\p{L}\p{N}]/u.test(f[e]))e++;marks.push([i,e]);i=e}});
+  marks.sort((x,y)=>x[0]-y[0]);let o='',p=0;marks.forEach(([x,y])=>{if(x<p)return;o+=esc(s.slice(p,x))+'<mark>'+esc(s.slice(x,y))+'</mark>';p=y});return o+esc(s.slice(p))}
+function showResults(res,q,direct,an=[]){
+  const R=$('#results');$('#mapa').hidden=true;$('#beneficios').hidden=true;
+  const tot=res.length+an.length;
+  let s='<h2>'+(direct?'Ir para o artigo':tot+' resultado'+(tot===1?'':'s'))+'</h2><p class="meta">'+(direct?'Toque para abrir.':'Para “'+esc(q)+'”, sem diferenciar acentos. Os mais relevantes primeiro; revogados vão para o fim.')+'</p>';
+  if(!tot)s+='<div class="empty-state"><b>Nada encontrado.</b> Tente menos palavras, outra grafia, ou o número do artigo (ex.: 704-AA).</div>';
+  res.slice(0,80).forEach(r=>{const a=r.a;const full=a.paras.join(' ');
+    const p=(a.x?'Anexo I › ':'')+a.path.filter(h=>h.lv>=1).map(h=>tcase(h.name||h.label)).slice(-2).join(' › ');
+    s+='<a class="res" href="#'+a.id+'"><span class="rn">'+esc(artLabel(a))+(a.t?' · '+esc(tcase(a.t)):'')+'</span><span class="rp">'+esc(p)+'</span>'+(r.inHist&&!terms.every(t=>fold(full).includes(t))?'<span class="rh">só em redação anterior</span>':'')+(a.revoked?'<span class="revtag">Revogado</span>':'')+'<span class="rs">'+snippet(a.x?full.replace(ROMRE,''):full.replace(/^[“"]?Art\.\s*\S+\s*/,''))+'</span></a>'});
+  if(res.length>80)s+='<p class="meta">Mostrando 80 de '+res.length+' artigos. Refine a busca para ver os demais.</p>';
+  an.slice(0,40).forEach(({x,r})=>{s+='<a class="res" href="#ap-'+x.n+'"><span class="rn">Apêndice '+x.n+(r.c?', item '+esc(r.c):'')+'</span><span class="rp">Lista de produtos do Anexo I</span><span class="rs">'+hl(r.d)+(r.ncm?' · NCM <b>'+hl(r.ncm)+'</b>':'')+'</span></a>'});
+  if(an.length>40)s+='<p class="meta">Mais '+(an.length-40)+' itens de apêndice. Refine a busca para vê-los.</p>';
+  R.innerHTML=s;R.hidden=false;$('#law').hidden=true;
+}
+function clearMarks(){document.querySelectorAll('#law mark').forEach(m=>{const p=m.parentNode;m.replaceWith(m.textContent);p.normalize()})}
+function markIn(el){
+  if(!terms.length)return;
+  const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+  nodes.forEach(n=>{const s=n.nodeValue;const f=fold(s);if(!terms.some(t=>f.includes(t)))return;const span=document.createElement('span');span.innerHTML=hl(s);n.replaceWith(...span.childNodes)});
+  el.querySelectorAll('details.hist').forEach(d=>{if(d.querySelector('mark'))d.open=true});
+}
+function go(id,fromResults){
+  const el=document.getElementById(id);if(!el)return;
+  if(!$('#law').hidden||fromResults){$('#results').hidden=true;$('#law').hidden=false}
+  if(lastQ){$('#mapa').hidden=true;$('#beneficios').hidden=true}
+  clearMarks();
+  if(el.classList.contains('art')||el.classList.contains('lv1')){markIn(el.closest('.annex')||el);el.classList.remove('target');void el.offsetWidth;el.classList.add('target')}
+  el.scrollIntoView({block:'start'});
+  closeToc();
+}
+function route(){const h=decodeURIComponent(location.hash.slice(1));if(!h)return;go(h,true);if(lastQ)showBack()}
+function showBack(){$('#hint').classList.add('show');$('#hint').innerHTML='Mostrando o texto do regulamento. <a href="#" id="back">Voltar aos resultados de “'+esc(lastQ)+'”</a>';$('#back').onclick=e=>{e.preventDefault();search(lastQ);history.replaceState(null,'',location.pathname+location.search);window.scrollTo({top:$('.bar').offsetTop})}}
+const HINT=$('#hint').textContent;
+let tmr;$('#q').addEventListener('input',e=>{clearTimeout(tmr);tmr=setTimeout(()=>{$('#hint').textContent=HINT;$('#hint').classList.remove('show');search(e.target.value);const t=$('.mast').offsetHeight;if(window.scrollY>t)window.scrollTo({top:t})},200)});
+$('#sf').addEventListener('submit',e=>{e.preventDefault();const f=$('#results .res');if(f)f.click()});
+$('#clear').onclick=()=>{$('#q').value='';search('');$('#hint').textContent=HINT;$('#hint').classList.remove('show');$('#q').focus()};
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();$('#q').focus()}if(e.key==='Escape'){if($('#toc').classList.contains('open'))closeToc();else if(document.activeElement===$('#q')&&$('#q').value)$('#clear').click()}});
+$('#histBtn').onclick=e=>{const on=document.body.classList.toggle('nohist');e.currentTarget.setAttribute('aria-pressed',String(!on));try{localStorage.setItem('ricms-nohist',on?'1':'0')}catch(_){}};
+try{if(localStorage.getItem('ricms-nohist')==='1'){document.body.classList.add('nohist');$('#histBtn').setAttribute('aria-pressed','false')}}catch(_){}
+function closeToc(){$('#toc').classList.remove('open');$('#tocBtn').setAttribute('aria-expanded','false')}
+$('#tocBtn').onclick=()=>{const o=$('#toc').classList.toggle('open');$('#tocBtn').setAttribute('aria-expanded',String(o))};
+document.addEventListener('click',e=>{if($('#toc').classList.contains('open')&&!e.target.closest('#toc,#tocBtn'))closeToc();const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);if(!id){e.preventDefault();window.scrollTo({top:0});return}
+  if(location.hash==='#'+id){e.preventDefault();go(id,true);if(lastQ)showBack()}});
+window.addEventListener('hashchange',route);
+let heads=[];
+function spy(){const on=document.querySelector('.toc a.on');const y=90;let cur=null;
+  let lo=0,hi=heads.length-1;while(lo<=hi){const mid=(lo+hi)>>1;if(heads[mid].getBoundingClientRect().top<y){cur=heads[mid];lo=mid+1}else hi=mid-1}
+  const link=cur&&document.querySelector('.toc a[data-h="'+cur.id+'"]');if(link!==on){on&&on.classList.remove('on');if(link){link.classList.add('on');if(!$('#toc').classList.contains('open')){const t=$('#toc');const r=link.offsetTop-t.clientHeight/2;if(Math.abs(t.scrollTop-r)>t.clientHeight/2)t.scrollTop=r}}}
+  $('#backtop').hidden=window.scrollY<1200}
+let raf=0;window.addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;if(!$('#law').hidden)spy()})},{passive:true});
+
+fetch('ricms.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{D=j;build();heads=[...document.querySelectorAll('#law .lv')];route();spy()}).catch(err=>{$('#books').innerHTML='<div class="empty-state"><b>Não foi possível carregar o texto do regulamento.</b> Recarregue a página. ('+esc(err.message)+')</div>';console.error(err)});
+}
+</script>
+
+<style>
+body.emb .mast{padding-top:1.1rem;padding-bottom:1rem}
+body.emb .mast h1{font-size:clamp(22px,3vw,30px);margin-bottom:.4rem;max-width:none}
+body.emb .mast .law{margin-bottom:.2rem}
+body.emb .figs dd{font-size:22px}
+.voltar{display:inline-block;margin-bottom:.8rem;color:#fff;font-weight:600;text-decoration:none;border:1px solid rgba(255,255,255,.4);border-radius:8px;padding:4px 10px;font-size:14px}
+.voltar:hover{background:rgba(255,255,255,.12)}
+</style>
+<script>
+{ /* Integração com o Buscador de Legislação */
+  let dentro=false; try{ dentro = window.top !== window; }catch(e){ dentro = true; }
+  if(dentro) document.body.classList.add("emb");
+  else document.querySelector(".mast .wrap > div").insertAdjacentHTML("afterbegin",'<a class="voltar" href="../index.html#ricms">← Buscador de Legislação</a>');
+}
+</script>
+</body></html>
