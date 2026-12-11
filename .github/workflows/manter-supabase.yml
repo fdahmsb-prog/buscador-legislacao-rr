@@ -23,8 +23,8 @@ jobs:
           KEY=$(grep -oE 'anonKey:\s*"[^"]+"|key:\s*"[^"]+"' config.js | head -1 | sed -E 's/.*"([^"]+)"/\1/')
           if [ -z "$URL" ] || [ -z "$KEY" ]; then echo "config.js sem URL ou chave do Supabase"; exit 1; fi
           for i in 1 2 3; do
-            CODE=$(curl -s -o /tmp/r.json -w "%{http_code}" "$URL/rest/v1/normas_equipe?select=*&limit=1" \
-              -H "apikey: $KEY" -H "Authorization: Bearer $KEY")
+            CODE=$(curl -s -o/tmp/r.json -w "%{http_code}" "$URL/rest/v1/normas_equipe?select=*&limit=1" -H "apikey: $KEY")
+              
             echo "Tentativa $i: HTTP $CODE"
             if [ "$CODE" = "200" ]; then echo "Supabase ativo."; exit 0; fi
             sleep 20
