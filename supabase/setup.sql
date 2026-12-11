@@ -44,6 +44,14 @@ language sql stable security definer set search_path = public as $$
 $$;
 grant execute on function public.eh_editor() to anon, authenticated;
 
+-- Permissões de acesso pela API (necessárias nos projetos novos do Supabase,
+-- que não dão mais acesso automático às tabelas criadas por SQL).
+-- As políticas de RLS acima continuam valendo: anon só lê; só editores gravam.
+grant usage on schema public to anon, authenticated;
+grant select on public.normas_equipe, public.ajustes_normas, public.perfis to anon, authenticated;
+grant insert, update, delete on public.normas_equipe, public.ajustes_normas, public.perfis to authenticated;
+
+
 -- 5) Políticas
 drop policy if exists "ler normas"      on public.normas_equipe;
 drop policy if exists "editar normas"   on public.normas_equipe;
@@ -64,6 +72,8 @@ insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_typ
 values ('pdfs', 'pdfs', true, 52428800, array['application/pdf'])
 on conflict (id) do update set public = true, file_size_limit = 52428800, allowed_mime_types = array['application/pdf'];
 
+drop policy if exists "ler pdf" on storage.objects;
+create policy "ler pdf" on storage.objects for select using (bucket_id = 'pdfs');
 drop policy if exists "editores enviam pdf"  on storage.objects;
 drop policy if exists "editores alteram pdf" on storage.objects;
 drop policy if exists "editores apagam pdf"  on storage.objects;

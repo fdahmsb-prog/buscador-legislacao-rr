@@ -165,8 +165,10 @@ async function verPdf(id, nome){
   pdfNome=nome||"documento.pdf"; $("#pvrange").value=""; $("#pvttl").textContent="📄 "+pdfNome; $("#pvback").hidden=false; $("#pvpages").innerHTML=""; $("#pvfind").value="";
   const st=$("#pvst"); st.innerHTML=`<span class="spin"></span> Carregando o PDF…`;
   try{
-    const r=await fetch(window.__blobUrl ? window.__blobUrl(id) : "/_blob/"+id); if(!r.ok) throw new Error(r.status===404?"arquivo não encontrado":"HTTP "+r.status);
-    const blob=await r.blob(); if(pdfObjUrl) URL.revokeObjectURL(pdfObjUrl); pdfObjUrl=URL.createObjectURL(new Blob([blob],{type:"application/pdf"}));
+    let blob=null, falha="";
+    try{ const r=await fetch(window.__blobUrl ? window.__blobUrl(id) : "/_blob/"+id); if(r.ok) blob=await r.blob(); else falha=r.status===404?"arquivo não encontrado":"HTTP "+r.status; }catch(e){ falha=e.message||"falha de rede"; }
+    if(!blob && window.__blobFetch){ try{ blob=await window.__blobFetch(id); }catch(e){ falha=(e.message||falha)+(e.status?" ("+e.status+")":""); } }
+    if(!blob) throw new Error(falha||"arquivo não encontrado"); if(pdfObjUrl) URL.revokeObjectURL(pdfObjUrl); pdfObjUrl=URL.createObjectURL(new Blob([blob],{type:"application/pdf"}));
     const dn=$("#pvdown"); dn.href=pdfObjUrl; dn.setAttribute("download", /\.pdf$/i.test(pdfNome)?pdfNome:pdfNome+".pdf");
     const nn=NORMAS.find(x=>(x._aj&&x._aj.pdfId===id)||x._pdfId===id); const src=nn?(nn._user?nn._fonte:(nn._aj&&nn._aj.fonte)):"";
     const sa=$("#pvsrc"); sa.hidden=!src; if(src) sa.href=src;

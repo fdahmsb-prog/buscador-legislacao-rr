@@ -12,6 +12,8 @@ const sb = window.supabase.createClient(CFG.url, CFG.anonKey, { auth:{ persistSe
 window.APP_BACKEND = "supabase";
 window.__sb = sb;
 window.__blobUrl = id => sb.storage.from("pdfs").getPublicUrl(id).data.publicUrl;
+/* baixa o PDF pela API do Storage (vale também se o bucket não estiver público) */
+window.__blobFetch = async id => { const { data, error } = await sb.storage.from("pdfs").download(id); if(error) throw Object.assign(new Error(error.message||"falha no Storage"), { status:error.statusCode||error.status }); return data; };
 
 const $ = s => document.querySelector(s);
 const esc = s => (s==null?"":String(s)).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
