@@ -18,16 +18,17 @@ jobs:
 
       - name: Consultar o banco do Buscador
         run: |
-          # Lê a URL e a chave pública (publishable) do config.js do próprio app
-          URL=$(grep -oE 'url:\s*"[^"]+"' config.js | head -1 | sed -E 's/.*"([^"]+)"/\1/')
-          KEY=$(grep -oE 'anonKey:\s*"[^"]+"|key:\s*"[^"]+"' config.js | head -1 | sed -E 's/.*"([^"]+)"/\1/')
+          URL=$(grep -oE 'url:[[:space:]]*"[^"]+"' config.js | head -1 | sed -E 's/.*"([^"]+)"/\1/')
+          KEY=$(grep -oE 'anonKey:[[:space:]]*"[^"]+"' config.js | head -1 | sed -E 's/.*"([^"]+)"/\1/')
+          echo "URL: $URL"
+          echo "Chave: ${KEY:0:20}... (${#KEY} caracteres)"
           if [ -z "$URL" ] || [ -z "$KEY" ]; then echo "config.js sem URL ou chave do Supabase"; exit 1; fi
           for i in 1 2 3; do
-            CODE=$(curl -s -o/tmp/r.json -w "%{http_code}" "$URL/rest/v1/normas_equipe?select=*&limit=1" -H "apikey: $KEY")
-              
+            CODE=$(curl -s -o /tmp/r.json -w "%{http_code}" -H "apikey: $KEY" "$URL/rest/v1/normas_equipe?select=*&limit=1")
             echo "Tentativa $i: HTTP $CODE"
+            echo "Resposta: $(head -c 300 /tmp/r.json)"
             if [ "$CODE" = "200" ]; then echo "Supabase ativo."; exit 0; fi
             sleep 20
           done
-          echo "O Supabase não respondeu. Veja se o projeto está pausado em supabase.com."
+          echo "O Supabase não respondeu com sucesso."
           exit 1
