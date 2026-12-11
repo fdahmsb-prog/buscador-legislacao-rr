@@ -30,6 +30,7 @@ const FONTES = [
   ["Portal Nacional da NF-e","https://www.nfe.fazenda.gov.br/portal/principal.aspx","Manual de Orientação do Contribuinte, notas técnicas, tabelas e esquemas da NF-e e NFC-e.",["nfe.fazenda.gov.br"]],
   ["Conformidade Fácil – Assistente cClassTrib","https://dfe-portal.svrs.rs.gov.br/Cff/ClassificacaoTributaria","Ferramenta oficial (ENCAT, CGIBS, PROCERGS) para identificar o cClassTrib a partir da NCM.",["dfe-portal.svrs.rs.gov.br"]],
   ["Tabela oficial de Classificação Tributária (CST/cClassTrib)","https://dfe-portal.svrs.rs.gov.br/DFE/TabelaClassificacaoTributaria","Tabela de CST e cClassTrib do IBS/CBS publicada no Portal DF-e.",null],
+  ["Portal da DIFAL (EC 87/2015 – LC 190/2022)","https://dfe-portal.svrs.rs.gov.br/Difal/","Portal nacional do DIFAL nas operações e prestações a consumidor final não contribuinte de outra UF (Convênio ICMS 235/2021): alíquotas internas e benefícios por UF, legislação, obrigações acessórias e módulo de apuração.",["dfe-portal.svrs.rs.gov.br/difal"]],
   ["Portal Nacional do CT-e","https://www.cte.fazenda.gov.br/portal/","Conhecimento de Transporte Eletrônico: manuais e consultas.",["cte.fazenda.gov.br"]],
   ["NFS-e Nacional","https://www.nfse.gov.br/","Nota Fiscal de Serviço eletrônica padrão nacional (Emissor, documentação técnica).",["nfse.gov.br"]]]},
  {g:"Nacional – CONFAZ", items:[
