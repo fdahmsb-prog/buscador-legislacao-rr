@@ -230,7 +230,7 @@ window.__verPdf=verPdf;
 /* Intercepta qualquer link para PDF arquivado e abre no visualizador */
 document.addEventListener("click",e=>{
   const a=e.target.closest && e.target.closest('a[href^="/_blob/"]'); if(!a) return;
-  e.preventDefault(); const id=a.getAttribute("href").split("/").pop();
+  e.preventDefault(); let id=a.getAttribute("href").slice("/_blob/".length); try{ id=decodeURIComponent(id); }catch(_){}  // mantém a subpasta (ex.: 2026-12-11/arquivo.pdf)
   verPdf(id, (a.textContent||"").replace("📄","").trim());
 },true);
 
