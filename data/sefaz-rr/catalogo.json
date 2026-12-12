@@ -1,370 +1,3412 @@
 {
- "version": 1,
- "seed": true,
- "date": "2026-12-11",
+ "blocks": [
+  "00",
+  "01",
+  "04",
+  "05",
+  "0f",
+  "10",
+  "15",
+  "17",
+  "19",
+  "1a",
+  "1d",
+  "1e",
+  "22",
+  "28",
+  "29",
+  "2a",
+  "2c",
+  "35",
+  "36",
+  "39",
+  "3d",
+  "3e",
+  "3f",
+  "41",
+  "42",
+  "44",
+  "46",
+  "49",
+  "4a",
+  "53",
+  "57",
+  "59",
+  "5a",
+  "5b",
+  "5c",
+  "5d",
+  "61",
+  "62",
+  "65",
+  "68",
+  "6b",
+  "6c",
+  "6d",
+  "6f",
+  "70",
+  "71",
+  "74",
+  "76",
+  "7c",
+  "7d",
+  "7e",
+  "82",
+  "84",
+  "86",
+  "8e",
+  "93",
+  "9a",
+  "a0",
+  "a2",
+  "a7",
+  "a9",
+  "aa",
+  "ad",
+  "b2",
+  "b3",
+  "b4",
+  "b8",
+  "ba",
+  "bb",
+  "bc",
+  "be",
+  "c1",
+  "c2",
+  "cb",
+  "d0",
+  "d3",
+  "d5",
+  "db",
+  "dc",
+  "dd",
+  "e2",
+  "e5",
+  "eb",
+  "f1",
+  "f5",
+  "f8",
+  "f9",
+  "fc",
+  "ff"
+ ],
+ "date": "2026-12-12",
+ "errors": 16,
  "files": [
   {
-   "path": "03 - NORMAS RECENTES/001-25 Estabele diretrizes e procedimentos para credenciamento do credito presumido de energia eletrica 1.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/01 - CONSTITUICAO DO ESTADO DE RORAIMA/CONSTITUICAO ESTADUAL.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/003-25 Disciplina os procedimento para a concess o de incentivo fiscal dos projetos culturais e esportivos - Alterada pela IN 011_2025.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/CODIGO TRIBUTARIO ESTADUAL Lei n. 059 de 28.12.93 - Atualizado at MAIO 2025.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/004_25 Altera a Instru o Normativa n 001_2018 - Procedimentos aos pedidos de n o incid ncia isen o e redu o de al quota de IPVA.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2017/Lei n 1179-2017 Acrescenta par grafo nico ao art. 109 da Lei 059-1993.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/005_24 Altera a Instru o Normativa n 001_2018.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2018/Lei n 1240-2018 - Cria o fundo da Pol cia Civl e altera a Lei 059-93.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/007-23 INSTRU O NORMATIVA - produtor rural pessoa f sica que optar pela unifica o cadastral de unidades produtoras rurais nos termos do Decreto n 34.880-23 1.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2019/Lei Complementar n 278-19 Altera a Lei 059-93 - art. 98.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/011_25 Altera a Instru o Normativa n 003_2025 - Disciplina os procedimentos para a concess o de incentivo fiscal dos projetos culturais e esportivos.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2021/Lei 1.498-21 altera a Lei 059-93 - Art. 5 XIX.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/110-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2021/Lei 1.513-21 altera a Lei 059-93 - Art. 32 b 20 - g s liquefeito de petr leo.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/295-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais 1111.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2021/Lei 1608-21 Altera a Lei 059-93 - DIFAL.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/365-22 ALTERA A PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2022/Lei 1.640_22 - Altera a Lei n 059-_93 - Arts. 34 e 76.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/419-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2022/Lei 1.653_22 - Altera a Lei n 059-93 - Art. 32 c combust vel1111.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/554-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2022/Lei 1.653_22 - Altera a Lei n 059-93 - Art. 32 c combust vel11110.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/559-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2022/Lei 1.767_22 - Altera a Lei n 059-93 - Art. 32 I d 20 aliquota modal.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/604-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO GARROTE e NOVILHA.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2022/Lei 1.769-22 Incorpora o Convenio ICMS 199_22 e Altera a Lei 059-93 - Art. 32-A.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/626-21 Prorroga o prazo da PORTARIA N 198-21 Cria comiss o para estudos de solu o a automa o da Administra o Tribut ria.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2023/Lei 1.835_23 - Altera a Lei n 059-93 - acrescenta 3 no art. 103 desconto at 10 no IPVA.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/644-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2023/Lei 1.860_23 - Altera a Lei n 059-93 - acrescenta o art. 132-C 2 via da RG.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/654-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2023/Lei 1.864_23 - Altera a Lei n 059-93 - art. 163.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/797_22 REVOGA O ANEXO II DA PORTARIA 630-19.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2023/Lei 1.869_23 - Altera a Lei n 059-93 - IV DO art. 132.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/813-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2023/Lei n 1.894_23 Altera a Lei n 059_93 CTE - Arts. 82 e 92-A.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 29.748-20 ALTERA O O RICMS - ART 914 UFERR.pdf"
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2024/Lei 1.953_24 Altera a Lei 059-93 - Multas.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2024/Lei 1.965_24 Altera o 4 do Art. 96 da Lei 059_93.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2024/Lei 1.983_24 Altera a Lei 059_93 isen o de IPVA para autom veis el tricos h bridos h bridos plug-in e a hidrog nio..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2025/Lei n 2.192_25 Revoga a Lei n 1.187_17 Parcelamento de Tributos Estaduais.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/REGULAMENTO DE ICMS - DECRETO 4.335 DE 03.08.01 - ATUALIZADO ATE OUTUBRO 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2020/DECRETO 29.748-20 ALTERA O O RICMS - ART 914 UFERR.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2021/DECRETO N 30.363-21 Prorroga o prazo de beneficios fiscais e altera o anexo I do RICMS. SEI_22101.002678_2021.64.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2022/DECRETO 33.729_22 CREDITO OUTORGADO DE ICMS - ETANOL - ALTERADO PELO DECRETO 37.319-25.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2022/Decreto 33.788-22 Altera o Art. 124 do Regulamento do ICMS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2022/Decreto n 32.121-22 Altera o RICMS - Art. 619.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2023/DECRETO 34.699-23 ALTERA O ANEXO I DO RICMS - GADO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2023/DECRETO 34.754-23 PRORROGA BENIFICIOS FISCAIS E ALTERA O ANEXO I DO REGULAMENTO DO ICMS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2023/DECRETO 34.755-23 ALTERA O REGULAMENTO DO ICMS - ARTS. 257-B a 257-L.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2023/DECRETO 34.880-23 ALTERA O REGULAMENTO DO ICMS - ART. 140.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2024/DECRETO 35.559-24 ALTERA O REGULAMENTO DO ICMS 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2024/DECRETO 35.562-24 INCORPORA OS CONVENIO 172-23 173-23 178-23 E ALTERA O RICMS-RR 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2024/DVU2XY 7.PDF"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2025/DECRETO 37.319_2025 ALTERA O RICIMS E O DECRETO 33.729_2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2026/DECRETO 39.893-26 ALTERA O RICMS - CREDITO PRESUMIDO DISESEL E LEI 215-98.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2026/DECRETO 41.572-26 ALTERA O RICMS - Art.s 57, 60 e 62.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2026/DECRETO N 39.825-E DE 13 DE JANEIRO DE 2026 Altera o RICMS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/04 - ANEXO I DO RICMS - ISEN ES E REDU ES DE BASE DE CALCULO/Anexo I/REGULAMENTO DE ICMS - ANEXO - ATUALIZADO ATE JUNHO 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/05 - DEMAIS ANEXOS DO REGULAMENTO/01 - ANEXO II/NOTA FISCAL SIMPLIFICADA DE PRODUTOR RURAL ATUALIZADA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2009/Lei Complementar n 149 de 15.10.09.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2010/Lei Complementar n 173 de 27.12.10.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2012/Lei Complementar n 193 de 17.01.12.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2013/Lei_Complementar_n_218.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2013/Lei_Complementar_n_219.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2013/Lei_Complementar_n_220.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_221.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_222.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_223.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_224.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_225.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_226.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_227.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_228.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_230.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_231.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_232.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_233_de_09.12.15.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_234_de_28.01.15.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_236_de_11_de_fevereiro_de_2015.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_237_de_13_fevereiro_de_2015.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_238_de_16_de_abril_de_2015_Cdigo_de_Organizao_Judiciria.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_239_de_16.07.15_-_FUNDALEGIS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_complementar_n_235_de_11_de_fevereiro_de_2015.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_240_de_22.03.16_Altera_e_acresce_dispositivos_normativos_na_Lei_Complementar_n_239_de_15_de_setembro_de_2011_FUNDALEGIS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_241_de_15.01.16_Amplia_o_nmero_de_vagas_em_cargos_de_provimento_efetivo_e_comissionado_do_Poder_judicirio_do_Estado_de_Roraima.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_242_de_06.05.16_Dispe_sobre_a_reviso_dos_vencimentos_dos_servidores_do_Poder_Judicirio.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_243_de_19.05.16_Dispe_sobre_a_utilizao_da_parcela_de_depsitos_judiciais_e_administrativos_para_pagamento_de_prectorios.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_244_de_19.05.16_Dispe_sobre_a_alterao_da_Lei_Complementar_n_198_de_03_de_agosto_de_2012_Bolsa_Universitria.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_245_de_10.06.16_Cria_o_Reequipamento_do_Corpo_de_Bombeiro_FREBOM.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_246_de_30.06.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_247_de_23.11.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_248_de_01.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_249_de_15.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/1994/Lei n 072 ATUALIZADA - Disp e sobre a organiza o estrutura e compet ncia do Contencioso Administrativo Fiscal - outubro 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/1998/Lei n 215-98 ATUALIZADA AT A 1.630 DE 18.01.2022 - atualizada.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2007/Lei n 631 de 28.12.07 - Altera o padr o de refer ncia inicial dos cargos de arquiteto engenheiro geografo e geologo.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 633 de 07.01.08 - Dispoe sobre o Plano PlurianualPP para o quadrienio 2008-2011.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 635 de 14.01.08 - Estime a receita fixa a despesa do Estado para exercicio de 2008.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 640 de 11.03.08 - Cria cargos comissionados e fun es de confiaca da casa CIVIL.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 646 de 08.04.08 - Altera o anexo unico da lei n 577 de 29.12.06.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 647 de 08.04.08 - Altera os valores do cargo Analista Ambiental.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 648 de 08.04.08 - Altera o padrao inicial dos cargos Tecnico Agropecuaria Zootecnista e Medico Veterinario.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 650 de 08.04.08 - Altera o anexo II da lei n 392-03.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 665 de 17.04.08 - Altera art. 20 acresce os arts 23-a e art. 30 da lei n 508-05.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 667 de 30.04.08 - Dispoe sobre a autorizacao de concessao de ganhos adicionais do FUNDEB.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_918_de_23.07.13.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_920_de_30.07.13.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_921_de_08.08.13.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_924_de_13.09.13.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_925_de_13.09.13.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_926_de_17.09.13.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_927_de_17.09.13.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_928_de_18.09.13.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_929_de_26.09.13.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_930.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_931.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_932.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_933.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_934.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_936.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_937.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_938.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_939.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_940.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_941.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_942.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_943.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_944.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_945.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_946.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_947.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_948.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_949.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_950.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_951.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_952.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_953.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_954.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_955.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_956.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_957.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_958.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_959.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_960.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_962.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_963_Cdigo_de_tica_PM.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_964.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_965.PDF"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_966.PDF"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_967.PDF"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_968.PDF"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_969.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_970.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_971.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_972.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_973_de_09.06.14.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_974_de_10.06.14.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_975_de_11.06.14.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_976_de_14.07.14.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_977_de_04.08.14.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_978_de_08.08.14.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_979_de_15.08.14.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_980_de_10.09.14.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_981_de_10.09.14.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_982_de_20.09.14.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_983_de_26.09.14.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_984_de_19.12.14.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_985_de_30.12.14 1.PDF"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_985_de_30.12.14.PDF"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/LEI_n_994_de_14.05.15_Fixa_o_ndice_de_Reviso_Geral_exerccio_2015.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1000_de_03.06.15_Dispe_sobre_a_divulgao_da_Lei_Federal_n_13.104_de_9_de_maro_de_2015_-_Lei_do_Feminicdio.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1001_de_20.07.15_Garante_a_realizao_do_exame_de_Oximetria_de_Pulso_-_Teste_do_Coraozinho_em_todos_os_recm_-_nascidos_nos_berrios.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1002_de_20.07.15_Dispe_sobre_a_divulgao_em_todos_os_Estabelecimentos_Pblicos_de_Ensino_do_Estado_de_Roraima_da_Lei_Federal_n_13.10615.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1003_de_20.07.15_Realizao_de_eventos_denominados_rodeios_e_corridas_de_cavalos..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1004_de_20.07.15_Dispe_sobre_a_divulgao_da_Lei_Federal_n_11.340_de_7_de_agosto_de_2006_-_Lei_Maria_da_Penha.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1005_de_27.07.15_Dispe_sobre_as_Diretrizes_Orametrias_2016.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1006_de_24.09.15_Altera_as_Leis_Estaduais_n_924_e_581.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1007_de_26.08.15_Dispe_sobre_o_Hino_Cultural.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1008_de_03.09.15_Aprova_o_Plano_Estadual_de_Educao_2014.2024_-_PEE.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1009_de_08.09.15_Dispe_sobre_a_garantia_s_parturientes_de_DOULA..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1011_de_08.09.15_Institui_Carteira_de_Habilitao_Cidad..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1012_de_10.09.15_Dispe_sobre_a_extino_da_Agncia_Reguladora_de_servios_Pblicos..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1013_de_10.09.15_Intitui_o_Programa_Nota_Fiscal_Roraimense..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1014_de_17.09.15_Institui_o_dia_14_de_junho_como_o_dia_estadual_do_Doador_de_Sangue..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1015_de_16.09.15_Altera_dispositivos_normativo_da_Lei_n_490_FUNDER.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1016_de_16.09.15_Institui_o_dia_Estadual_do_Administrador_no_Estado_de_Roraima..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1017_de_21.10.15_Institui_no_calendrio_oficial_do_estado_de_Roraima_a_semana_da_pessoa_com_Deficincia.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1018_de_10.11.15_Tratamento_simplificado_s_microempresas_no_mbito_da_Administrao_Pblica.PDF"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1019_de_16.10.15_Estabelece_critrios_para_pessoas_portadoras_de_dislexia_nos_concursos.PDF"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1020_de_20.11.15_Conjunto_Arquitetnico_e_a_Encenao_da_paixo_de_cristo.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1021_de_11.12.15_Autoriza_a_Secretaria_Estadual_de_Sade_conjunto_com_a_Secretaria_de_Educao_a_Implantar_na_Escolas_examens_de_preveno_de_Verminoses.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1022_de_16.12.15_Institui_a_Semana_da_Mobilizao_da_Famlia_na_Escola_e_d_outras_providncias.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_1023_de_24.12.15_Dispe_sobre_o_Quadro_de_Pessoal_e_o_Plano_de_Cargos_Carreiras_e_Remunerao_do_Tribunal_de_Contas_do_Estado_de_Roraima.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_986_de_22.01.15_Dispe_sobre_procedimento_Mdico.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_987_de_22.01.15_PPA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_988.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_989_de_31.03.15_Reviso_geral_do_Tribunal_de_Contas.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_990_de_27.04.15__Carreiras_e_Remuneraao_do_Ministerio_Publico.PDF"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_991_de_06.05.15_Vencimentos_dos_Servidores_Ministerio_Publico.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_992_de_14.05.15_Institui_o_Dia_do_Cabura.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_993_de_14.05.15_Institui_o_Dia_do_Vendedor.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_995_de_19.05.15_Institui_a_Semana_Estadual_da_Sade_do_Corao.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_996_de_19.05.15_Semana_de_Combate_e_Preveno_ao_Alcoolismo.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_997_de_01.06.15_Institui_o_dia_do_Conselheiro_Titular.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_998_de_01.06.15_Fixa_o_ndice_da_Reviso_Geral_da_Defensoria_Pblica.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2015/Lei_n_999_de_02.06.15_D_denominao_a_Rodovia_Antonino_Menezes_da_Silva_RR-342.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1024_de_12.01.16_Autoriza_a_Procuradoria_Geral_do_Estado_de_Roraima_Utilizar_meios_alternativos_de_cobrana_de_crditos_tributrios.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1025_de_12.01.16_Dispe_sobre_crdito_no_tributrio_do_Estado_de_Roraima_e_suas_Autarquias.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1026_de_12.01.16_Altera_e_acrescenta_dispositivo_na_Lei_n_832_dispe_sobre_o_Plano_de_Cargos__Carreiras_e_Remunerao_do_IPER.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1027_de_15.01.16_Dispe_sobre_o_Plano_Plurianual_-_PPA_para_o_quadrinio_2016-2019.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1028_de_18.01.16_Dispe_sobre_Plano_de_Cargos_Carreiras_e_Remunerao_-_PCCR_dos_Servidores_das_areas_de_Infraestrutura.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1029_de_21.01.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1030_de_21.01.16_Educao_Bsica_do_Estado_de_Roraima_PCCREB.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1031_de_21.01.16_Estima_Receita_e_Fixa_Despesa_para_o_exerccio_financeiro_de_2016..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1032_de_08.01.16_Dispe_sobre_o_Plano_de_Cargos_Carreiras_e_Remuneraes_s_-_PCCR_dos_Servidores_Pblicos_do_Poder_Executivo.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1033_de_22.03.16_Instituti_o_Sistrema_Estadual_de_Cultura_do_Estado_de_roraima.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1034_de_22.03.16_Insere_apresentao_de_Bnadas_e_Fanfarras_escolares_nos_atos_ou_solenidades.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1035_de_23.03.16_Autoriza_o_Tribunal_de_Contas_do_Estado_a_doar_bens_mveis_considerados_ociosos.PDF"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1036_de_30.03.16_Institui_a_politica_Estadual_de_ateno_a_sade_do_Homem.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1037_de_30.03.16_Dispe_sobre_a_adequao_de_provas_de_concurso_pblico.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1038_Estabelece_parmetros_para_a_remisso_renegociao_e_parcelamento_de_dvidas_S.A_BANER.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1041_de_06.05.16_Dispe_sobre_a_reviso_geral_dos_vencimentos_dos_servidores_pblicos_do_Tribunal_de_Contas.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1042_de_13.05.16_A_abrir_ao_Oramento_Fiscal_da_Seguridade_Social_do_Estado_Crdito_Adicional_Suplementar_em_favor_de_orgos_do_Estado.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1043_de_13.05.16_A_abrir_ao_Oramento_Fiscal_do_Estado_em_favor_da_Universidade_Estadual_de_Roraima_Crdito_Suplementar.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1044_de_13.05.16_A_abrir_ao_Oramento_Fiscal_do_Estado_em_favor_do_Corpo_de_Bombeiros_Militar_Crdito_Suplementar.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1045_de_13.05.16_A_abrir_ao_Oramento_Fiscal_do_Estado_em_favor_da_Secretaria_de_Estado_da_Infraestrutura.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1046_de_13.05.16_A_abrir_ao_Oramento_da_Seguridade_Social_do_Estado_em_favor_do_Fundo_Estadual_de_Sade.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1047_de_13.05.16_A_abrir_ao_Oramento_Fiscal_do_Estado_em_favor_do_Fundo_Especial_do_Ministrio_Pblico_do_Estado.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1048_de_19.05.16_Institui_auxilio_alimentao_para_agentes_penintencirios_de_Roraima.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1049_de_19.05.16_Altera_dispositivos_da_Lei_n_1031_de_21_de_janeiro_de_2016.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1050_de_19.05.16_Altera_dispositivos_da_Lei_n_693_de_31_de_dezembro_de_2008_criou_o_CGTERR..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1051_de_23.05.16_Autorizao_do_Programa_Estadual_de_Sade_Mvel_do_corao..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1052_de_23.05.16_Dispe_sobre_o_reconhecimento_de_eventos_gospel_no_Estado_de_Roraima..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1055_de_24.05.16_Autoriza_o_Poder_Executivo_a_abrir_ao_Oramento_Fiscal_do_Estado_em_favor_da_Companhia_Energtica_de_Roraima_-_CERR.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1056_de_24.05.16_Dispe_sobre_a_desafetao_a_incorporao_aos_bens_dominiaise_autoriza_o_Poder_Executivo_a_alienar.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1057_de_30.05.16_Renegociao_e_parcelamento_de_dvidas_resultantes_de_operaes_de_crditos_junto_ao_extinto_banco_de_Roraima_S.A_BANER.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1058_de_02.06.16_Autoriza__a_abrir_ao_Oramento_Fiscal_do_Estado_em_favor_do_Poder_Judicirio.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1059_de_06.06.16_Autoriza_a_criao_do_Programa_de_segurana_contra_incndio_e_controle_de_pnico.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1061_de_13.06.16_Autoriza_o_Poder_Executivo_a_abrir_ao_Oramento_Fiscal_do_Estado_em_favor_do_Fundo_Especial_do_Poder_Judicirio_do_Estado_de_Roraima..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1062_de_10.06.16_Reajusta_os_valores_constantes_dos_anexos_I_a_VII_da_Lei_n_153_96_vencimentos_dos_servidores_do_Ministrio_Pblico_do_Estado_de_Roraima.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1063_de_16.07.16_Dispe_sobre_a_regularizao_fundiria_em_imveis_urbanos_de_domnio_do_Estado_de_Roraima.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1065_de_04.07.16_Inclui_no_calendrio_Oficial_do_estado_de_Roraima_a_Semana_Estadual_de_Valorizao_a_Vida.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1066_de_04.07.16_Reconhece_o_Monte_Cabura_como_ponto_extremo_norte_do_estado_de_Roraima.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1067_de_04.07.16_Institui_a_Semana_do_Autismo_no_mbito_do_estado_de_Roraima.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1068_de_12.07.16_Torna_obrigatria_a_disponibilidade_de_exemplar_do_Estatuto_do_Idoso_nos_estabelecimentos.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1069_de_12.07.16_Dispe_sobre_a_obrigatoriedade_de_fixar_cartazes_com_informaes_sobre_o_DPVAT.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1070_de_22.07.16_Institui_o_dia_Estadual_da_Juventude_Crist_no_mbito_do_estado_de_Roraima0.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1071_de_22.07.16_Autoriza_o_Poder_Executivo_a_abrir_ao_Oramento_de_Seguridade_social_do_Estado_em_favor_do_Fundo_Estadual_de_Sade.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1072_de_22.07.16_Autoriza_o_Poder_Executivo_a_abrir_ao.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1073_de_22.07.16_Crdito_Suplementar_FEIT.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1074_de_22.07.16_Crdito_Suplementar_SEINF.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1075_de_22.07.16_Crdito_Suplementar_DETRAN.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1076_de_22.07.16_Crdito_Suplementar_CERR.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1077_de_22.07.16_Crdito_Suplementar_SEINF.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1078_de_22.07.16_Crdito_Suplementar_Secretaria_de_Segurana_Pblica.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1079_de_22.07.16_Crdito_Suplementar_SEINF.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1080_de_02.08.16_Crdito_Suplementar_SEINF.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1081_de_02.08.16_Crdito_Suplementar_IACT.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1082_de_02.08.16_Crdito_Suplementar_Fundo_Penitencirio.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1083_de_02.08.16_Crdito_Suplementar_SEINF.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1084_de_02.08.16_Crdito_Suplementar_SEFAZ.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1085_de_02.08.16_Crdito_Suplementar_Polcia_Civil.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1086_de_02.08.16_Crdito_Suplementar_Codesaima.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1087_de_02.08.16_Crdito_Suplementar_Radiororaima.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1088_de_02.08.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1089_de_02.08.16_Crdito_Suplementar_Corpo_de_Bombeiras.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1090_de_02.08.16_Crdito_Suplementar_UERR0.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1091_de_02.08.16_Crdito_Suplementar_SEAPA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1092_de_02.08.16_Crdito_Suplementar_AFERR.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1093_de_02.08.16_Crdito_Suplementar_FEAS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1094_de_02.08.16_Crdito_Suplementar_Casa_Civil.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1095_de_11.08.16_Diretrizes_Oramentrias_para_o_Exerccio_2017.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1096_de_15.08.16_Cria_o_Cargo_de_Secretrio_Adjunto_do_Tesouro_Estadual.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1097_de_26.08.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1098_de_08.09.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1099_de_13.09.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1100_de_13.09.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1101_de_13.09.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1102_de_16.09.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1103_de_16.09.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1104_de_16.09.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1105_de_16.09.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1106_de_23.09.16 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1106_de_23.09.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1107_de_03.10.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1110_de_24.10.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1111_de_24.10.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1112_de_27.10.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1113_de_27.10.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1114_de_27.10.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1115_de_27.10.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1116_de_27.10.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1117_de_27.10.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1118_de_07.11.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1119_de_11.11.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1120_de_17.11.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1121_de_17.11.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1122_de_17.11.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1123_de_17.11.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1124_de_17.11.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1125_de_17.11.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1126_de_10.01.17.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1127_de_28.11.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1128_de_28.11.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1129_de_28.11.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1130_de_28.11.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1131_de_30.11.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1132_de_06.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1133_de_06.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1134_de_13.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1135_de_14.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1136_de_16.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1137_de_16.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1138_de_19.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1139de_21.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1140_de_22.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1141_de_22.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1142_de_26.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1143_de_27.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1144_de_27.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1145_de_27.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1146_de_27.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1147_de_27.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1148_de_27.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1149_de_27.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1150_de_27.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1151_de_27.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1152_de_27.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1153_de_28.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1154_de_28.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1155_de_28.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1156_de_28.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1157_de_29.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1158_de_29.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1159_de_29.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1160_de_29.12.16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1161_de_04.01.17.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1162_de_04.01.17.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1163_de_04.01.17.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1164_de_04.01.17.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1165_de_16.01.17.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1166_de_16.01.17.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1167_de_16.01.17.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1168_de_16.01.17.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1178-17 Disp e redu o base c lculo ICMS opera es internas querosene de avia o - QAV Conv nio CONFAZ ICMS n 73-16.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1187-17 Disp e sobre parcelamento de Tributos Estaduais. Revogada pela Lei 2.192_2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2020/LEI 1446-2020 Institui Programa de Recupera o de Cr ditos Tribut rios REFIS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei 1.498-21 altera a Lei 059-93 - Art. 5 XIX.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei 1.513-21 altera a Lei 059-93 - Art. 32 b 20 - g s liquefeito de petr leo.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei 1608-21 Altera a Lei 059-93 - DIFAL.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.456-21 Disp e sobre a dispensa dos d bitos fiscais referentes a multas e juros de mora decorrentes do atraso no IPVA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.457-21 Revigora e altera a Lei n 1.178-2017 que disp e sobre a redu o de base de c lculo do ICMS nas opera es internas QAV.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.458-21 Disp e sobre a cria o de incentivo tribut rio a estabelecimentos industriais localizados no Estado de Roraima.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.459-21 ANEXO Concede isen o do ICMS incidente nas opera es e correspondentes presta es de servi o de transporte Coronavirus.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.459-21 Concede isen o do ICMS incidente nas opera es e correspondentes presta es de servi o de transporte Coronavirus.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.489-21 Altera a Lei n 072-1994 - Contecioso.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.545-21 INCENTIVOS FISCAIS DE PROJETOS CULTURAIS NO ESTADO DE RORAIMA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei 1.640_22 - Altera a Lei n 059-_93 - Arts. 34 e 76.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei 1.653_22 - Altera a Lei n 059-93 - Art. 32 c combust vel1111.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei 1.767_22 - Altera a Lei n 059-93 - Art. 32 I d 20 aliquota modal.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei 1.769-22 Incorpora o Convenio ICMS 199_22 e Altera a Lei 059-93 - Art. 32-A.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei n 1.630-2022 Altera a Lei 215_98.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei n 1.685-22 Incorpora o Convenio ICMS 26_21.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei n 1.688_22 Incorpora legisla o tribut ria estadual o Conv nio ICMS 178_21 que prorroga as disposi es de conv nios ICMS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.835_23 - Altera a Lei n 059-93 - acrescenta 3 no art. 103 desconto at 10 no IPVA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.860_23 - Altera a Lei n 059-93 - acrescenta o art. 132-C 2 via da RG.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.864_23 - Altera a Lei n 059-93 - art. 163.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.866_23 - Altera a Lei n 1.446_2020 - REFIS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.869_23 - Altera a Lei n 059-93 - IV do art. 132.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.904_23 Incorpora legisla o tribut ria estadual o Conv nio ICMS n 15 de 31.03.23 do CONFAZ.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 1.953_24 Altera a Lei 059-93 - Multas.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 1.956_24 Institui isen o do ITCD para Programa Federal Minha Casa Minha Vida.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 1.965_24 Altera o 4 do Art. 96 da Lei 059_93.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 1.983_24 Altera a Lei 059_93 isen o de IPVA para autom veis el tricos h bridos h bridos plug-in e a hidrog nio..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 2.012_24 Dispoe redu o de base de calculo do ICMS de Importacao Convenio ICMS 81_23.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 2.016_24 Incorpora legisla o tribut ria estadual o Conv nio ICMS n 226 de 21.12.23 do CONFAZ.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 2.091_24 Incorpora os Conv nos ICMS 22_23 27_23 e 28_23.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 2.092_24 Concede Cr dito Presumido combustiveis Energia Conv nio ICMS 199_22.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 2.093_24 Incorpora o Conv nio ICMS n 143_24 e Altera a Lei n 2.012_24.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2025/Lei n 2.192_25 Revoga a Lei n 1.187_17 Parcelamento de Tributos Estaduais.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/1995/DECRETO 1083-95 REGULAMENTO DO IPVA - atualizado at dezembro 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2000/DECRETO 3.695-00 - Altera o Decreto n 3.333-98 que regulamenta as taxas estaduais.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2007/DECRETO 8.335-07 ANEXO UNICO NOTA FISCAL SIMPLIFICADA DE PRODUTOR RURAL.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2014/DECRETO 17.581-14 DISPOE SOBRE A DENUNCIA DO PROTOCOLO ICMS 21-11.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2014/DECRETO 17.582-14 Divulga e incorpora legisla o tribut ria estadual Conv nios Protocolo e Ajustes.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2018/DECRETO 24.852-18 REGULAMENTA A LEI 1.178-17 DO CONVENIO ICMS 73-16- QAV 3.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2020/DECRETO 29.347-20 REGULAMENTA A LEI 1293-18 - IPVA DOEN AS - REVOGADO PELO DECRETO 37.132-2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2020/DECRETO 29.748-20 ALTERA O O RICMS - ART 914 UFERR.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2020/DECRETO 29.802-20 Incorpora Legisla o Estadual Conv nios Ajustes e Protocolos relativos ao ICMS - CONFAZ.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2020/DECRETO 29.821-21 REULAMENTA LEI 1446-20 INSTITUI PROGRAMA RECUPERA O DE CR DITOS TRIBUT RIOS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 29.821-21 REULAMENTA LEI 1446-20 INSTITUI PROGRAMA RECUPERA O DE CR DITOS TRIBUT RIOS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 30.102-21 REGULAMENTA A LEI 1.456-21 REFIS DO IPVA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 30.103-21 PRORROGA O DO DECRETO 29.821-21 REFIS ICMS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 30.613-21 PRORROGA O DO DECRETO 30.102-21 - REFIS IPVA 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 30.662-21 ALTERA O DECRETO N 24.852-18 REGULAMENTA LEI 1.178-17 DO CONVENIO ICMS 73-16- QAV.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 30.663-21 APROVA O REGULAMENTO DA LEI 1.458-21 INCENTIVOS TRIBUT RIOS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO N 30.237-21 ALTERA O RICMS Art. 4 3 A e B e 704-Q.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO N 30.363-21 Prorroga o prazo de beneficios fiscais e altera o anexo I do RICMS. SEI_22101.002678_2021.64.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/DECRETO 33.729_22 CREDITO OUTORGADO DE ICMS - ETANOL - ALTERADO PELO DECRETO 37.319-25.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/Decreto 32.806-22 Altera o Regulamento do ICMS Art. 46 combust veis e telecomunica es.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/Decreto 33.611_22 Regulamenta a Lei nº 1.545-21 Incentivos Fiscais Projetos Culturiais de Roraima - Alterado pelo Decreto nº 38.525-25.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/Decreto 33.788-22 Altera o Art. 124 do Regulamento do ICMS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/Decreto n 32.121-22 Altera o RICMS - Art. 619.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/Decreto n 33.729-22 CR DITO OUTORGADO DE ICMS - ETANOL.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/DECRETO 34.699-23 ALTERA O ANEXO I DO RICMS - GADO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/DECRETO 34.754-23 PRORROGA BENIFICIOS FISCAIS E ALTERA O ANEXO I DO REGULAMENTO DO ICMS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/DECRETO 34.755-23 ALTERA O REGULAMENTO DO ICMS - ARTS. 257-B a 257-L.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/DECRETO 34.880-23 ALTERA O REGULAMENTO DO ICMS - ART. 140.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/DECRETO 34.941-23 DISPOE DESCONTO DE IPVA NO PERCENTUAL DE 10 - REVOGADO PELO DECRETO 37.132-2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/Decreto 35.070_2023 Altera dispositovs do Decreto n 29.821_21 que regulamentou a Lei n 1.446_20 - Refis.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DECRETO 35.553-24 REGULAMENTA A LEI N 1.859-23 DO PROESPORTE.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DECRETO 35.559-24 ALTERA O REGULAMENTO DO ICMS 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DECRETO 35.562-24 INCORPORA OS CONVENIO 172-23 173-23 178-23 E ALTERA O RICMS-RR 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DECRETO 37.132_24 - Altera o anexo do Decreto do IPVA 1.083_95 - revoga os Decretos 29.347_20 e 34.941_2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DECRETO 37.202_24 INCORPORA OS CONV NIOS ICMS 109 113 123 124 126 e 127_2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DVU2XY 7.PDF"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/DECRETO 37.319-25 ALTERA O REGULAMENTO DO ICMS E O DECRETO 33.729-22.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/DECRETO 38.525-25 Altera o Decreto n 33.611-2022 Cultura e o Decreto n 35.553-24 Proesporte.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/DECRETO 38.702-25 Altera o Decreto 24.852-18 reduz a base de c lculo do ICMS de querosene de avia o - QAV.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/DECRETO 39.011-25 Regulamenta o parcelamento de d bitos fiscais do ITCD.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/DECRETO 39.323-25 Regulamenta a Lei n 2.217-25 - REFIS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/Decreto n 39.700-25 Altera o Decreto n 1.083-95 Regulamentando IPVA - Instituido pela Lei n 059-93.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2026/DECRETO N 39.825-E DE 13 DE JANEIRO DE 2026 Altera o RICMS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/1999/Port 153-99 Disp e o Sistema de Arrecada o e Controle da Receita Estadual - atualizada at novembro 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2009/Politica_Seguranca/Nova pasta/ANEXO 317800_NetFisco.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2009/Politica_Seguranca/Nova pasta/ANEXO Controle_Termo_Responabilidade.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2009/Politica_Seguranca/Nova pasta/ANEXO Termo de Responsabilidade.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2009/Politica_Seguranca/Nova pasta/Politicas_Seguran a.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2014/PORTARIA 753-14 Altera o Anexos II da Portaria n 170-12 - CANINHA 86.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2014/PORTARIA 941-14 UFERR DE 2015 - DIGITALIZADO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2017/PORTARIA 1533-17 UFERR 2018.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2018/PORTARIA 0294-18 INVENT RIO DE MERCADORIAS EXCLU DAS DA ST.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2018/PORTARIA 1147-18 - UFERR 2019.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2019/PORTARIA 1001-19 UFERR 2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2019/PORTARIA 963-19 ALTERA A PORTARIA N 516-19 INDICE DE 2020 - ANEXO 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2019/PORTARIA 963-19 ALTERA O INDICE DE REPASSE DO ICMS APROVADO PELA PORTARIA 516-19 E O ANEXO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 018-2020 COMISS O DO IVA - PUBLICADO NO DOE 29.05.2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 079-2020 COMISSAO RENUNCIA FISCAL 2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 096-2020 TABELA PROVISORIA DO IVA 2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 138-2020 ALTERA O DA PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 145-20 Aprova o modelo de Mapa de Controle de Abate o Termo de Coopera o T cnica SEFAZADERR n 001-2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 184-20 Aprova o Termo de Ades o Modalidade de Teletrabalho do Anexo nico do art. 2 da Portaria n 070-2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 246-2020 Altera o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2021 Portaria n 096-2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 255-2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 321-20 - ENTREGA NOTAS FISCAIS FRIGORIFICO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 363-20 ALTERA A PORTARIA 349-20 - ATUALIZADA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 367-20 USO OBRIGATORIO DE MASCARAS DE PROTE O.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 568-2020 Disp e o c lculo relativo distribui o produto arrecada o do ICMS aos munic pios Lei Comp 293-20 - Revogada pela Portaria 096-23.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 572-20 VALOR DA UFERR 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/052-21 ALTERA A PORTARIA 079-2020 DA COMISSAO RENUNCIA FISCAL 2020 SEI_22101.000160_2020.13.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/063-21 Cria Comiss o Estadual de Classifica o Econ mica - COECE unidade subordinada ao Secret rio de Fazenda.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/105-21 Constitui a Comiss o de Trabalho para a realiza o de levantamento das condi es atuais das Unidades Fazend rias.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/110-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/198-21 Cria comiss o para estudos de solu o a automa o da Administra o Tribut ria proroga o do prazo pela Portaria 334-21.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/243-21 ALTERA A PORTARIA 079-2020 DA COMISSAO RENUNCIA FISCAL 2020 SEI_22101.000160_2020.13.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/334-21 Prorroga o prazo da PORTARIA N 198-21 Cria comiss o para estudos de solu o a automa o da Administra o Tribut ria.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/554-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/626-21 Prorroga o prazo da PORTARIA N 198-21 Cria comiss o para estudos de solu o a automa o da Administra o Tribut ria.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/644-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/654-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/PORTARIA 367-21 Cria Comiss o proceder levantamento da DVA IVA - REVOGADA PELA PORTARIA SEI 476-21.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/PORTARIA 476-21 Cria Comiss o proceder levantamento da DVA IVA - REVOGA A PORTARIA SEI 367-21.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/PORTARIA 711-21 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/PORTARIA 994-21 VALOR DA UFERR 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/1035_22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 os codigos 45 46 e 47 Difal.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/295-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais 1111.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/365-22 ALTERA A PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/419-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/576-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/596-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/629_22 ALTERA O ANEXO II DA PORTARIA 630-19 Fixa o do Pre o M nimo.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/67-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais 1111111111111.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/797_22 REVOGA O ANEXO II DA PORTARIA 630-19.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/PORTARIA 1011-22 VALOR DA UFERR 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/PORTARIA 1021-22 E ANEXO Disp e o ndice de repasse do ICMS aos Munic pios para 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/PORTARIA 313_22 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 096_23 Disp e o c lculo relativo distribui o produto arrecada o do ICMS pertencente aos munic pios da Lei Comp n 311_22.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 108_23 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 1102-23 VALOR DA UFERR 2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 274-23 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 os codigos 47 e 48 Difal.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 563_23 Regulamenta a emiss o de Nota Fiscal Avulsa utilizada pelo Produtor Rural.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 730_23 Disp e os procedimentos para o cancelamento extempor neo e Substitui o Conhecimento Transporte1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 966-23 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 os codigos 6265 e 6280.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA ANEXO 546-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/Portaria 852-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024 Anexo.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/Portaria 853-23 Disp e suspens o tempor ria e excepcional da transfer ncia e utiliza o cr ditos acumulados exporta o arts 61 a 64-B do RICMS..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/Portaria 854-23 Institui o Projeto Especial de Fiscaliza o de Contribuintes no mbito da SEFAZ.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2024/PORTARIA 002-24 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 9350 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2024/PORTARIA 1179-24 VALOR DA UFERR 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2024/PORTARIA 293-24 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 7001 IPVA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2024/Portaria 1052_24 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025 E ANEXO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2024/Portaria 575-24 Anexo - Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/1012-25 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 9239.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/1027-25 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 27 ST REMETENTE.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/559-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/604-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO GARROTE e NOVILHA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/708-25 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 9423.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/708-25 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 94230.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/PORTARIA 1225-25 PMPF CERVEJA E CHOPE.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/PORTARIA 979-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/Portaria 1171-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/Portaria 1224-25 UFERR 2026 - VALOR 540 57.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/Portaria n 1224-25 UFERR 2026 - VALOR 540 57.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2018/001-18 INSTRUÇÃO NORMATIVA - PROCEDIMENTOS - REQUERIMENTO NÃO-INCIDENCIA ISENÇÃO DE IPVA ATUALIZADO IN 14-26.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2019/003-19 INSTRU O NORMATIVA - PROCEDIMENTOS NA ENTRADA DE MERCADORIAS DESTINADAS EXPORTA O 2019.PDF"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2020/INSTRU O NORMATIVA 001-2020 - REVOGA A INSTRU O NORMATIVA 001-2017.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2020/INSTRU O NORMATIVA 002-2020 - PROCEDIMENTOS NA ENTRADA DE MERCADORIAS - EC 87-15 - DIFRENCIAL DE ALIQUOTAS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2021/INSTRU O NORMATIVA 008-2021 - Disp e obrigatoriedade emiss o NF-e opera es com gado bovino su no caprino ovino - Revogada pela Instru o n 009-21.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2021/INSTRU O NORMATIVA 009-2021 - REVOGA A INSTRU O NORMATIVA 008-2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2022/INSTRU O NORMATIVA 001_22 - VALOR RENAL ART 77 DA LEI 059_93 - COTACAO DO ITCD.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2022/INSTRU O NORMATIVA 002_22 - REGOGA O A INSTRU O NORMTATIVA 001_2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2023/002-23 INSTRU O NORMATIVA - PROCEDIMENTOS NA ENTRADA DE MERCADORIAS DESTINADAS EXPORTA O - REVOGA A INSTRU O 003-19.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2023/007-23 INSTRU O NORMATIVA - produtor rural pessoa f sica que optar pela unifica o cadastral de unidades produtoras rurais nos termos do Decreto n 34.880-23 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2024/001-24 ALTERA A INSTRU O NORMATIVA 007-23 unifica o cadastral de unidades produtoras rurais nos termos do Decreto n 34.880-23 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2024/002-24 Disp e sobre os requisitos a serem cumpridos para a exclus o de d bitos de Exporta o 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2024/003-24 ALTERA A INSTRU O NORMATIVA 001-18 Disp e sobre a normatiza o de proc aos pedidos de n o incid ncia isen o e redu o de al quota de IPVA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2024/005_24 Altera a Instru o Normativa n 001_2018.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/001-25 Estabele diretrizes e procedimentos para credenciamento do credito presumido de energia eletrica 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/002_25 Altera a Instru o Normativa n 001_2018 - Procedimentos aos pedidos de n o incid ncia isen o e redu o de al quota de IPVA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/003-25 Disciplina os procedimento para a concess o de incentivo fiscal dos projetos culturais e esportivos - Alterada pela IN 011_2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/004_25 Altera a Instru o Normativa n 001_2018 - Procedimentos aos pedidos de n o incid ncia isen o e redu o de al quota de IPVA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/009_25 Altera a Instru o Normativa n 001_2025 - Estabele diretrizes e procedimentos para credenciamento do credito presumido de energia eletrica.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/011_25 Altera a Instru o Normativa n 003_2025 - Disciplina os procedimentos para a concess o de incentivo fiscal dos projetos culturais e esportivos.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/005-26 Institui a Central de Serviços da Secretaria de Estado da Fazenda, disciplinando o acesso, as comunicações eletrônicas - CPM-e..pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/006-26 Atestado de Liderança - Anexo I (1).pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/006-26 Declaração Única para Inscrição Simplificada no Cadastro Produtor Rural - Anexo I (1).pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/006-26 Dispõe procedimento simplificado para inscricao no Cadastro de Produtor Rural para indígena, para agricultor familiar e a demais produtores. (1).pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/006-26 Modelo de Procuração - Anexo II (1).pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/008-26 Estabelece o modelo do Requerimento de Parcelamento e do Termo de Confissão de Dívida e Compromisso de Pagamento relativos ao Imposto sobre o ITCD.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/008-26 Requerimento de Parcelamento ITCD.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/013-26 Dispoe os requisitos e procedimentos de concessão de CGF para trabalho de COWORKING.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/014-26 Altera a Instrução Normativa 001-18 - Procedimentos - Requerimento Não-Incidência, Isenção, Redução de Alíquota, Imunidade.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/Instrução Normativa n 002-26 Retifica o extempor nea da Escritura o Fiscal Digital do ICMSIPI EFD-ICMSIPI e da Guia de Informa o Mensal do ICMS GIM.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "02 - LEGISLACAO ESTADUAL/11 - PORTARIA CONJUNTA/PORTARIA CONJUNTA 001_23 PROCEDIMENTOS DE FISCALIZA O ENTRE SEFAZ E ADERR.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "03 - NORMAS CONFAZ/NORMAS CONFAZ VERSAO 69/Convenios/ICMS/2006/Modelo_CV082/Etiqueta_de_Controle_de_Credito - ECC.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "03 - NORMAS CONFAZ/NORMAS CONFAZ VERSAO 69/Convenios/ICMS/2006/Modelo_CV082/Ficha_de_Autorizacao_de_Controle_de_Credito.pdf"
+  },
+  {
+   "bytes": 309384,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/001-25 Estabele diretrizes e procedimentos para credenciamento do credito presumido de energia eletrica 1.pdf",
+   "sha": "e2038dfcf3c1cb95f2d2d178586f8a425e8e9e30ebb6427d478d00d4f7c0a4e2",
+   "status": "texto"
+  },
+  {
+   "bytes": 245622,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/003-25 Disciplina os procedimento para a concess o de incentivo fiscal dos projetos culturais e esportivos - Alterada pela IN 011_2025.pdf",
+   "sha": "35366f411a32050877a9a1487f556e88a909be96976cc5979d7881f4e7c05c68",
+   "status": "texto"
+  },
+  {
+   "bytes": 637665,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/004_25 Altera a Instru o Normativa n 001_2018 - Procedimentos aos pedidos de n o incid ncia isen o e redu o de al quota de IPVA.pdf",
+   "sha": "a78f80854d837aa45c70d620fc40ae08ffcfcadd39efeb03f2253df0bf950f78",
+   "status": "texto"
+  },
+  {
+   "bytes": 615905,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/005_24 Altera a Instru o Normativa n 001_2018.pdf",
+   "sha": "190cfcb8d1c211107b89bf26bdcb6ecb3626c887c34c999703066015328752e7",
+   "status": "texto"
+  },
+  {
+   "bytes": 672506,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/007-23 INSTRU O NORMATIVA - produtor rural pessoa f sica que optar pela unifica o cadastral de unidades produtoras rurais nos termos do Decreto n 34.880-23 1.pdf",
+   "sha": "6faba1988d3cf276bd784947e639c01c24f387e3c935d4fdb1b28e2ddcdc5504",
+   "status": "texto"
+  },
+  {
+   "bytes": 665551,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/011_25 Altera a Instru o Normativa n 003_2025 - Disciplina os procedimentos para a concess o de incentivo fiscal dos projetos culturais e esportivos.pdf",
+   "sha": "625727f70a4f73ae710a5e7cd331a77a58f2baac4631326958a80b52b3847518",
+   "status": "texto"
+  },
+  {
+   "bytes": 600637,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/110-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf",
+   "sha": "eb2762fa85c3a494db8725a8c5f2721ed36689f2bec962cb1316b000970bd7a5",
+   "status": "texto"
+  },
+  {
+   "bytes": 605393,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/295-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais 1111.pdf",
+   "sha": "61a1d849b5ac21ec44d7cc26b2d5728a4197c95d3757e736e0ac34d2ce48a82b",
+   "status": "texto"
+  },
+  {
+   "bytes": 611170,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/365-22 ALTERA A PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf",
+   "sha": "baeba297b464cadc597930a232560ce2436e79aa8db0f3d25c69252e550f8359",
+   "status": "texto"
+  },
+  {
+   "bytes": 605973,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/419-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf",
+   "sha": "aadba4e1634a1b620c1207078f89c9f6e6215bcea742581f28d7a0758c6a835d",
+   "status": "texto"
+  },
+  {
+   "bytes": 597481,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/554-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf",
+   "sha": "17becd680242912764fff6398207c4980dc6b192a2200c6114ca2a588b9fdbf6",
+   "status": "texto"
+  },
+  {
+   "bytes": 651902,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/559-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO.pdf",
+   "sha": "3e9d8272cc5a903cc99877bf1ab9ffeb93dc5f569b86f45e51b0187fe7f39196",
+   "status": "texto"
+  },
+  {
+   "bytes": 639507,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/604-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO GARROTE e NOVILHA.pdf",
+   "sha": "ad11674a32a22e05e51d8f49caa00330c1972e6977be4ca4e04621b36c89267b",
+   "status": "texto"
+  },
+  {
+   "bytes": 608515,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/626-21 Prorroga o prazo da PORTARIA N 198-21 Cria comiss o para estudos de solu o a automa o da Administra o Tribut ria.pdf",
+   "sha": "f976a76e0444a430f3156491a90387559b940e429b30d7c341834acaf96c0844",
+   "status": "texto"
+  },
+  {
+   "bytes": 597652,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/644-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf",
+   "sha": "5af5904fd08ea6ec773b23456cac3f0eba6e40852b9539ee2299524a5672f3b3",
+   "status": "texto"
+  },
+  {
+   "bytes": 597308,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/654-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf",
+   "sha": "4105f15149bb7ea36b80b849efb5b75f5d38c4da127d0c068903461383b073ba",
+   "status": "texto"
+  },
+  {
+   "bytes": 608923,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/797_22 REVOGA O ANEXO II DA PORTARIA 630-19.pdf",
+   "sha": "7c17a6943fa797a2808308411f97f68f28fc56722767680937f5f86b38358ee7",
+   "status": "texto"
+  },
+  {
+   "bytes": 596325,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/813-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf",
+   "sha": "59e14b16916c6a9d0c89564cc16cd17c7ead44b4e75d1740d78c0f9a25287463",
+   "status": "texto"
+  },
+  {
+   "bytes": 240948,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 29.748-20 ALTERA O O RICMS - ART 914 UFERR.pdf",
+   "sha": "42eeeb18a5971a6783a02ceeac044061bd1296df8a3ee946ca88adb896de2932",
+   "status": "texto"
   },
   {
    "path": "03 - NORMAS RECENTES/DECRETO 29.802-20 Incorpora LEGISLAÇÃO Estadual Conv nios Ajustes e Protocolos relativos ao ICMS - CONFAZ.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 29.821-21 REULAMENTA LEI 1446-20 INSTITUI PROGRAMA RECUPERA O DE CR DITOS TRIBUT RIOS.pdf"
+   "added": "2026-12-12",
+   "bytes": 224589,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 29.802-20 Incorpora Legisla o Estadual Conv nios Ajustes e Protocolos relativos ao ICMS - CONFAZ.pdf",
+   "sha": "3fee2fd33f427cf46d4cad57eee824af715f53698026e597bf4e029cd943063e",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 30.613-21 PRORROGA O DO DECRETO 30.102-21 - REFIS IPVA 2021.pdf"
+   "bytes": 190769,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 29.821-21 REULAMENTA LEI 1446-20 INSTITUI PROGRAMA RECUPERA O DE CR DITOS TRIBUT RIOS.pdf",
+   "sha": "dc4fffa19226d08ff6ed762e12e82b28781ec33a69a8f9e93c1e24c907625a78",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 30.662-21 ALTERA O DECRETO N 24.852-18 REGULAMENTA LEI 1.178-17 DO CONVENIO ICMS 73-16- QAV.pdf"
+   "bytes": 182191,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 30.613-21 PRORROGA O DO DECRETO 30.102-21 - REFIS IPVA 2021.pdf",
+   "sha": "bcdf0120a1b62e939f080c199b2450663fb07a4672fa6e24cf23882f97c64cdd",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 30.663-21 APROVA O REGULAMENTO DA LEI 1.458-21 INCENTIVOS TRIBUT RIOS.pdf"
+   "bytes": 192818,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 30.662-21 ALTERA O DECRETO N 24.852-18 REGULAMENTA LEI 1.178-17 DO CONVENIO ICMS 73-16- QAV.pdf",
+   "sha": "28bd9d8940ab9fdac1925ef0a9725e472695b78a953eb538fcfbce0c82b09f59",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 34.699-23 ALTERA O ANEXO I DO RICMS - GADO.pdf"
+   "bytes": 301999,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 30.663-21 APROVA O REGULAMENTO DA LEI 1.458-21 INCENTIVOS TRIBUT RIOS.pdf",
+   "sha": "0139c042113f39831354b9c69ed9ac32b6d874de04f1edd06bc2060136581e74",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 34.754-23 PRORROGA BENIFICIOS FISCAIS E ALTERA O ANEXO I DO REGULAMENTO DO ICMS.pdf"
+   "bytes": 63669,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 34.699-23 ALTERA O ANEXO I DO RICMS - GADO.pdf",
+   "sha": "61f4f129ede7a8a108a2c8665f3f0eb82b02f6cbab3892349cfea428799a2ac7",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 34.755-23 ALTERA O REGULAMENTO DO ICMS - ARTS. 257-B a 257-L.pdf"
+   "bytes": 66640,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 34.754-23 PRORROGA BENIFICIOS FISCAIS E ALTERA O ANEXO I DO REGULAMENTO DO ICMS.pdf",
+   "sha": "828dd065cc86cebc9652e86017dce8c60f726d20258e7c6e7fd33c01d8b33471",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 34.880-23 ALTERA O REGULAMENTO DO ICMS - ART. 140.pdf"
+   "bytes": 267105,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 34.755-23 ALTERA O REGULAMENTO DO ICMS - ARTS. 257-B a 257-L.pdf",
+   "sha": "c23b5fbae9c35d298576222c2cc58fdebe9146e9efce088fd98ea052738de14e",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 34.941-23 DISPOE DESCONTO DE IPVA NO PERCENTUAL DE 10 - REVOGADO PELO DECRETO 37.132-2024.pdf"
+   "bytes": 712107,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 34.880-23 ALTERA O REGULAMENTO DO ICMS - ART. 140.pdf",
+   "sha": "76efe5ba16b48977ab725b305077da1febbf28ff2d62bfd12b28a7c061620662",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 35.559-24 ALTERA O REGULAMENTO DO ICMS 1.pdf"
+   "bytes": 217401,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 34.941-23 DISPOE DESCONTO DE IPVA NO PERCENTUAL DE 10 - REVOGADO PELO DECRETO 37.132-2024.pdf",
+   "sha": "9acc289004f24af048c2bf92a4a802d4ff6277c6acd6c7ce189785ce0bc6c9a8",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 35.562-24 INCORPORA OS CONVENIO 172-23 173-23 178-23 E ALTERA O RICMS-RR 1.pdf"
+   "bytes": 150578,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 35.559-24 ALTERA O REGULAMENTO DO ICMS 1.pdf",
+   "sha": "59ce124f5794e35e428ef3ec872f118c10306bfb688a6b98b9b4b1cd5eea14c6",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 37.132_24 - Altera o anexo do Decreto do IPVA 1.083_95 - revoga os Decretos 29.347_20 e 34.941_2023.pdf"
+   "bytes": 151613,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 35.562-24 INCORPORA OS CONVENIO 172-23 173-23 178-23 E ALTERA O RICMS-RR 1.pdf",
+   "sha": "00bdb775c675a222cf586b75e342d2d526b28e43f1c6a20787af941fec606813",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 37.202_24 INCORPORA OS CONV NIOS ICMS 109 113 123 124 126 e 127_2024.pdf"
+   "bytes": 336383,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 37.132_24 - Altera o anexo do Decreto do IPVA 1.083_95 - revoga os Decretos 29.347_20 e 34.941_2023.pdf",
+   "sha": "2c036ca8deae9c5ef40f781f13f7329957789a1fd163af3edbb2c4899f3c0eee",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 37.319_2025 ALTERA O RICIMS E O DECRETO 33.729_2022.pdf"
+   "bytes": 738422,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 37.202_24 INCORPORA OS CONV NIOS ICMS 109 113 123 124 126 e 127_2024.pdf",
+   "sha": "7ecb2281f492b97678389ec26c48387795dd5be47900e6d7773db02faadabba3",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 38.525-25 Altera o Decreto n 33.611-2022 Cultura e o Decreto n 35.553-24 Proesporte.pdf"
+   "bytes": 483699,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 37.319_2025 ALTERA O RICIMS E O DECRETO 33.729_2022.pdf",
+   "sha": "a2058e3c06428582b5faec8b9c45b9b893ee860243f111e96a17f3aaaad77f34",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 38.702-25 Altera o Decreto 24.852-18 reduz a base de c lculo do ICMS de querosene de avia o - QAV.pdf"
+   "bytes": 753764,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 38.525-25 Altera o Decreto n 33.611-2022 Cultura e o Decreto n 35.553-24 Proesporte.pdf",
+   "sha": "6cb4a94d4347f780b7af3485c19dc7d5c0dc7a9eaaa1d6190cfd85cd2b746515",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 39.011-25 Regulamenta o parcelamento de d bitos fiscais do ITCD.pdf"
+   "bytes": 735323,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 38.702-25 Altera o Decreto 24.852-18 reduz a base de c lculo do ICMS de querosene de avia o - QAV.pdf",
+   "sha": "dd6a012177314b5cda16fb15087112c01b6fa9e044dd0cd1006178551da28dce",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 39.323-25 Regulamenta a Lei n 2.217-25 - REFIS.pdf"
+   "bytes": 211256,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 39.011-25 Regulamenta o parcelamento de d bitos fiscais do ITCD.pdf",
+   "sha": "5bfb644e565b126ff25b9d8ab83cd5d1548b46eba389d8839d1ae093ce20c9ed",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 39.825-E, DE 13 DE JANEIRO DE 2026 ALTERA O RICMS - NFCOM.pdf"
+   "bytes": 419971,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 39.323-25 Regulamenta a Lei n 2.217-25 - REFIS.pdf",
+   "sha": "6bf0939b43ebb5f56075a470c980f0e99f899c3362bd3e4cd0a53a560792ff25",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 39.893-26 ALTERA O RICMS - CREDITO PRESUMIDO DISESEL E LEI 215-98 (1).pdf"
+   "bytes": 336333,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 39.825-E, DE 13 DE JANEIRO DE 2026 ALTERA O RICMS - NFCOM.pdf",
+   "sha": "15e9e1b456691790a30220896ce560a04d3355d41f98c9cdab32d092ed91f9cf",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO 41.572-26 ALTERA O RICMS - Art.s 57, 60 e 62 (1).pdf"
+   "bytes": 189952,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 39.893-26 ALTERA O RICMS - CREDITO PRESUMIDO DISESEL E LEI 215-98 (1).pdf",
+   "sha": "8e3e887f2859629af308749c7bdd9b742683c5fefd6ec0e4aa97ca5a02a1efc0",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO N 30.237-21 ALTERA O RICMS Art. 4 3 A e B e 704-Q.pdf"
+   "bytes": 387002,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO 41.572-26 ALTERA O RICMS - Art.s 57, 60 e 62 (1).pdf",
+   "sha": "a074f198c76ae9077f959306b9ba8da6901fe861051c7499d5f30a511236c4d4",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO N 30.363-21 Prorroga o prazo de beneficios fiscais e altera o anexo I do RICMS. SEI_22101.002678_2021.64.pdf"
+   "bytes": 182625,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO N 30.237-21 ALTERA O RICMS Art. 4 3 A e B e 704-Q.pdf",
+   "sha": "575c3640113e4178d9875a71dd32258f4942215eb5a98c53ac6cf4bc4330e287",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DECRETO N 39.825-E DE 13 DE JANEIRO DE 2026 Altera o RICMS.pdf"
+   "bytes": 183370,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO N 30.363-21 Prorroga o prazo de beneficios fiscais e altera o anexo I do RICMS. SEI_22101.002678_2021.64.pdf",
+   "sha": "398603700c74f654859b405e719e7035dd2629c63f94dcf4f49f47085d707abd",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/DVU2XY 7.PDF"
+   "bytes": 411193,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DECRETO N 39.825-E DE 13 DE JANEIRO DE 2026 Altera o RICMS.pdf",
+   "sha": "db0f58705000fdca481d0d7da65dff60421c8512eb63fe0956c9714971a227f6",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Decreto 32.806-22 Altera o Regulamento do ICMS Art. 46 combust veis e telecomunica es.pdf"
+   "bytes": 222924,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/DVU2XY 7.PDF",
+   "sha": "ad7fe1e7a814e53d3d282ce6c79719c6b1b9f493bff7ed315427bc0154e142ee",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Decreto 32.806-22 Altera o Regulamento do ICMS Art. 46 combust veis e telecomunica es0.pdf"
+   "bytes": 241217,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Decreto 32.806-22 Altera o Regulamento do ICMS Art. 46 combust veis e telecomunica es.pdf",
+   "sha": "1d003d4450774fa5c9a836241ed65552c68929bf5cf6cee151efc6e06c9c6f04",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Decreto 33.788-22 Altera o Art. 124 do Regulamento do ICMS.pdf"
+   "bytes": 241217,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Decreto 32.806-22 Altera o Regulamento do ICMS Art. 46 combust veis e telecomunica es0.pdf",
+   "sha": "1d003d4450774fa5c9a836241ed65552c68929bf5cf6cee151efc6e06c9c6f04",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Decreto 35.070_2023 Altera dispositovs do Decreto n 29.821_21 que regulamentou a Lei n 1.446_20 - Refis.pdf"
+   "bytes": 64598,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Decreto 33.788-22 Altera o Art. 124 do Regulamento do ICMS.pdf",
+   "sha": "86f3debf80d3c6f2532644958e58632ce9e22dc9f28f5bbae4771dad711003b3",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Decreto n 32.121-22 Altera o RICMS - Art. 619.pdf"
+   "bytes": 73626,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Decreto 35.070_2023 Altera dispositovs do Decreto n 29.821_21 que regulamentou a Lei n 1.446_20 - Refis.pdf",
+   "sha": "ffeea901fcdb9382db99fc402b1cb65fe1f5af563e1b3ced100110098d83189c",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Decreto n 33.729-22 CR DITO OUTORGADO DE ICMS - ETANOL.pdf"
+   "bytes": 185998,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Decreto n 32.121-22 Altera o RICMS - Art. 619.pdf",
+   "sha": "e2fb17bd25c82434647d08a3d4cea8016a467a8a23d4c4c12334db32f97eadb5",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Decreto n 39.700-25 Altera o Decreto n 1.083-95 Regulamentando IPVA - Instituido pela Lei n 059-93.pdf"
+   "bytes": 721129,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Decreto n 33.729-22 CR DITO OUTORGADO DE ICMS - ETANOL.pdf",
+   "sha": "c23b00776a08d99ca7fe55544c0dc013f025a0ccacaaadb5d4784e78cebdd71f",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/ERRATA DA PORTARIA CONJUNTA N 2_2022 - IPVA 2023.pdf"
+   "bytes": 188141,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Decreto n 39.700-25 Altera o Decreto n 1.083-95 Regulamentando IPVA - Instituido pela Lei n 059-93.pdf",
+   "sha": "1e4a61e79446eafc33fa6d4524380b15528ab27a0afb2ebc20c3f7ef35fac662",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/INSTRU O NORMATIVA 001-2020 - REVOGA A INSTRU O NORMATIVA 001-2017.pdf"
+   "bytes": 604701,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/ERRATA DA PORTARIA CONJUNTA N 2_2022 - IPVA 2023.pdf",
+   "sha": "b2e5ff8ac0f4613c100816bd9259a2bb96bfabad0d73988c736c445568c14913",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/INSTRU O NORMATIVA 001_22 - VALOR RENAL ART 77 DA LEI 059_93 - COTACAO DO ITCD.pdf"
+   "bytes": 373898,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/INSTRU O NORMATIVA 001-2020 - REVOGA A INSTRU O NORMATIVA 001-2017.pdf",
+   "sha": "f084144defbc24bb5288372a031a4ab1c33d83321b98c8d630d1cb9c00c877d4",
+   "status": "sem_texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/INSTRU O NORMATIVA 002-2020 - PROCEDIMENTOS NA ENTRADA DE MERCADORIAS - EC 87-15 - DIFRENCIAL DE ALIQUOTAS.pdf"
+   "bytes": 619518,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/INSTRU O NORMATIVA 001_22 - VALOR RENAL ART 77 DA LEI 059_93 - COTACAO DO ITCD.pdf",
+   "sha": "a99197897f031a38715b60756749738867a7c84d1cc9f609fb75f94d468a12fc",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/INSTRU O NORMATIVA 009-2021 - REVOGA A INSTRU O NORMATIVA 008-2021.pdf"
+   "bytes": 628533,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/INSTRU O NORMATIVA 002-2020 - PROCEDIMENTOS NA ENTRADA DE MERCADORIAS - EC 87-15 - DIFRENCIAL DE ALIQUOTAS.pdf",
+   "sha": "5d273001867897a96359516b43f8c90659053e1cbd1716997f5477e1c181e103",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Instru o Normativa n 002-26 Retifica o extempor nea da Escritura o Fiscal Digital do ICMSIPI EFD-ICMSIPI e da Guia de Informa o Mensal do ICMS GIM.pdf"
+   "bytes": 597060,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/INSTRU O NORMATIVA 009-2021 - REVOGA A INSTRU O NORMATIVA 008-2021.pdf",
+   "sha": "6da4c32ea0835e2d9a1b5b0e77b07e0d8400928ac1cfae4a8f3afe66400ac950",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/LEI 1446-2020 Institui Programa de Recupera o de Cr ditos Tribut rios REFIS.pdf"
+   "bytes": 664970,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Instru o Normativa n 002-26 Retifica o extempor nea da Escritura o Fiscal Digital do ICMSIPI EFD-ICMSIPI e da Guia de Informa o Mensal do ICMS GIM.pdf",
+   "sha": "5dc17581ab90bf487cf9f26bb93aaa5f5fff6f6662746ff8647c15df311536ed",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 1.498-21 altera a Lei 059-93 - Art. 5 XIX.pdf"
+   "bytes": 524409,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/LEI 1446-2020 Institui Programa de Recupera o de Cr ditos Tribut rios REFIS.pdf",
+   "sha": "bc87be37bd254e77809aae38279050a09fcbfc73da091b889a3e24c4a59b43a7",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 1.640_22 - Altera a Lei n 059-_93 - Arts. 34 e 76.pdf"
+   "bytes": 223408,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 1.498-21 altera a Lei 059-93 - Art. 5 XIX.pdf",
+   "sha": "c1f3de052a767e9006d2dd688c4ec4662e8ede329850b930a43a8f35a7570595",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 1.653_22 - Altera a Lei n 059-93 - Art. 32 c combust vel1111.pdf"
+   "bytes": 256451,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 1.640_22 - Altera a Lei n 059-_93 - Arts. 34 e 76.pdf",
+   "sha": "5cf26bcff6ecfa399c19606c4ec596c656c0b2ae654865dbf9f09305301a9258",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 1.767_22 - Altera a Lei n 059-93 - Art. 32 I d 20 aliquota modal.pdf"
+   "bytes": 451191,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 1.653_22 - Altera a Lei n 059-93 - Art. 32 c combust vel1111.pdf",
+   "sha": "718ecf8f5e2dcc4a90e5c613a8346cb4ae2bf99c58571451ebb1d50287dfa578",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 1.769-22 Incorpora o Convenio ICMS 199_22 e Altera a Lei 059-93 - Art. 32-A.pdf"
+   "bytes": 663033,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 1.767_22 - Altera a Lei n 059-93 - Art. 32 I d 20 aliquota modal.pdf",
+   "sha": "7db7daadcbd9e1cca538a232b5a69d50e33d6e4d776648e9b2902a76900c0afe",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 1.860_23 - Altera a Lei n 059-93 - acrescenta o art. 132-C 2 via da RG.pdf"
+   "bytes": 665113,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 1.769-22 Incorpora o Convenio ICMS 199_22 e Altera a Lei 059-93 - Art. 32-A.pdf",
+   "sha": "6cef15c7219ee76728886bbb56c6bce574bcbf3d394c0e90e3a9c30bc800f1cf",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 1.864_23 - Altera a Lei n 059-93 - art. 163.pdf"
+   "bytes": 286499,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 1.860_23 - Altera a Lei n 059-93 - acrescenta o art. 132-C 2 via da RG.pdf",
+   "sha": "49248622e137a5b92ed91b347d3a567edd87fa9f465abf44c6a15784b1c8df5d",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 1.866_23 - Altera a Lei n 1.446_2020 - REFIS.pdf"
+   "bytes": 86919,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 1.864_23 - Altera a Lei n 059-93 - art. 163.pdf",
+   "sha": "b8e54d95abab24a43bf5d31ae6a8578ffe2c6cf77eac56420204c138fd0b9667",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 1.869_23 - Altera a Lei n 059-93 - IV DO art. 132.pdf"
+   "bytes": 111491,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 1.866_23 - Altera a Lei n 1.446_2020 - REFIS.pdf",
+   "sha": "f564edd9bb2a9f4c2eb8d0364a18e9567b9ed26ab081d0f7cde6f6322a239729",
+   "status": "texto"
+  },
+  {
+   "bytes": 97566,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 1.869_23 - Altera a Lei n 059-93 - IV DO art. 132.pdf",
+   "sha": "4656c1546334e8f47c15b1ed4dc8d03c3fedb96631aab26d68983838f6935b24",
+   "status": "texto"
   },
   {
    "path": "03 - NORMAS RECENTES/Lei 1.904_23 Incorpora LEGISLAÇÃO tribut ria estadual o Conv nio ICMS n 15 de 31.03.23 do CONFAZ.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 1.953_24 Altera a Lei 059-93 - Multas.pdf"
+   "added": "2026-12-12",
+   "bytes": 113885,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 1.904_23 Incorpora legisla o tribut ria estadual o Conv nio ICMS n 15 de 31.03.23 do CONFAZ.pdf",
+   "sha": "cb2f50c5232c15a0b9e184ac2f2c8f9c1effd0f5c8536383b41e4d92bb7b7452",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 1.956_24 Institui isen o do ITCD para Programa Federal Minha Casa Minha Vida.pdf"
+   "bytes": 174033,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 1.953_24 Altera a Lei 059-93 - Multas.pdf",
+   "sha": "1d7ae285ce9847c6226e4e7302cb2bfd1a3440009b7a8b578116eaf047cafe81",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 1608-21 Altera a Lei 059-93 - DIFAL.pdf"
+   "bytes": 112775,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 1.956_24 Institui isen o do ITCD para Programa Federal Minha Casa Minha Vida.pdf",
+   "sha": "10a24815becb4a874404804aa7dded8ee616a0be98dc807fcad4420626f4c7a1",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 2.012_24 Dispoe redu o de base de calculo do ICMS de Importacao Convenio ICMS 81_23.pdf"
+   "bytes": 607979,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 1608-21 Altera a Lei 059-93 - DIFAL.pdf",
+   "sha": "054c74b028ba487453db90de1551d01aa38c7d2f8ea4eebdf2ef2fa1628163cd",
+   "status": "texto"
+  },
+  {
+   "bytes": 674391,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 2.012_24 Dispoe redu o de base de calculo do ICMS de Importacao Convenio ICMS 81_23.pdf",
+   "sha": "b4b5e82d9c7181783f7670b85330476850bb2efaacd8db1a47a0869a425a7c12",
+   "status": "texto"
   },
   {
    "path": "03 - NORMAS RECENTES/Lei 2.016_24 Incorpora LEGISLAÇÃO tribut ria estadual o Conv nio ICMS n 226 de 21.12.23 do CONFAZ.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 2.091_24 Incorpora os Conv nos ICMS 22_23 27_23 e 28_23.pdf"
+   "added": "2026-12-12",
+   "bytes": 283662,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 2.016_24 Incorpora legisla o tribut ria estadual o Conv nio ICMS n 226 de 21.12.23 do CONFAZ.pdf",
+   "sha": "1a14e146f505d24c850a5a7a63e348f9cb9a73a32ab6f1c267bc98a8ce068270",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 2.092_24 Concede Cr dito Presumido combustiveis Energia Conv nio ICMS 199_22.pdf"
+   "bytes": 691878,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 2.091_24 Incorpora os Conv nos ICMS 22_23 27_23 e 28_23.pdf",
+   "sha": "be19f4c99a178b81230c6dc14bb29bb4d918c55e561ec4aba23634d4a0f02334",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei 2.093_24 Incorpora o Conv nio ICMS n 143_24 e Altera a Lei n 2.012_24.pdf"
+   "bytes": 692100,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 2.092_24 Concede Cr dito Presumido combustiveis Energia Conv nio ICMS 199_22.pdf",
+   "sha": "53eec47678bc56cca9aa8d7c3ddac83b17bfb0dc395a7bec994efeceecb15381",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei Complementar n 311_2022 - REPASSE DOS MUNICIPIOS - Revoga a LC 303_2021.pdf"
+   "bytes": 690119,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei 2.093_24 Incorpora o Conv nio ICMS n 143_24 e Altera a Lei n 2.012_24.pdf",
+   "sha": "5de4ef02f6fa550f2e9c528bd606d3b9c0810ef13f13d0ca979e6dc60e6e9329",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei n 1.489-21 Altera a Lei n 072-1994 - Contecioso0.pdf"
+   "bytes": 673474,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei Complementar n 311_2022 - REPASSE DOS MUNICIPIOS - Revoga a LC 303_2021.pdf",
+   "sha": "fc5b971ab80046bf3be8bda3e88a05139f5ce5916e47bd8740a9aea7e6075856",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei n 1.685-22 Incorpora o Convenio ICMS 26_21.pdf"
+   "bytes": 592938,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei n 1.489-21 Altera a Lei n 072-1994 - Contecioso0.pdf",
+   "sha": "ad2d76a385dfa537a23de97793c622647f92da865a4682ebc27c9965430539fe",
+   "status": "texto"
+  },
+  {
+   "bytes": 606868,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei n 1.685-22 Incorpora o Convenio ICMS 26_21.pdf",
+   "sha": "b25b3a57f49c3c64f034b768a250bcdbb7d76869771502e17f5c041323fdaf7f",
+   "status": "texto"
   },
   {
    "path": "03 - NORMAS RECENTES/Lei n 1.688_22 Incorpora LEGISLAÇÃO tribut ria estadual o Conv nio ICMS 178_21 que prorroga as disposi es de conv nios ICMS.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei n 1.894_23 Altera a Lei n 059_93 CTE - Arts. 82 e 92-A.pdf"
+   "added": "2026-12-12",
+   "bytes": 689033,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei n 1.688_22 Incorpora legisla o tribut ria estadual o Conv nio ICMS 178_21 que prorroga as disposi es de conv nios ICMS.pdf",
+   "sha": "2260debe303c969d7e6f0293997e033c69098fa13cc02fff458c67bab8975807",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Lei n 2.192_25 Revoga a Lei n 1.187_17 Parcelamento de Tributos Estaduais.pdf"
+   "bytes": 672884,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei n 1.894_23 Altera a Lei n 059_93 CTE - Arts. 82 e 92-A.pdf",
+   "sha": "7eb1c010324e10733f5e77a406e475f4d7d5ab95027d3e0b78a1e31b6e6180e1",
+   "status": "texto"
+  },
+  {
+   "bytes": 688974,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei n 2.192_25 Revoga a Lei n 1.187_17 Parcelamento de Tributos Estaduais.pdf",
+   "sha": "e50a8504843c0f64f26860cda8fabe290dfc6cc3ba4e22fe4ddbcef9ba184d5e",
+   "status": "texto"
   },
   {
    "path": "03 - NORMAS RECENTES/Lei n 2.306 de 31.12.25 Altera a Lei n 025-92 Area de Livre COMÉRCIO Boa vista e Bonfim.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 096-2020 TABELA PROVISORIA DO IVA.pdf"
+   "added": "2026-12-12",
+   "bytes": 141008,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Lei n 2.306 de 31.12.25 Altera a Lei n 025-92 Area de Livre Comercio Boa vista e Bonfim.pdf",
+   "sha": "d3e3bccdbcf4fef47227e74a2cf1c7bf6cf9263c488761789f1e87b97826c9c1",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 096_23 Disp e o c lculo relativo distribui o produto arrecada o do ICMS pertencente aos munic pios da Lei Comp n 311_22.pdf"
+   "bytes": 270994,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 096-2020 TABELA PROVISORIA DO IVA.pdf",
+   "sha": "d028ef9679d4afff4f8e49c00aed5fcb83582d759fafb4870f6e98a4ae51617f",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 1001-19 UFERR 2020.pdf"
+   "bytes": 659110,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 096_23 Disp e o c lculo relativo distribui o produto arrecada o do ICMS pertencente aos munic pios da Lei Comp n 311_22.pdf",
+   "sha": "2a779fe6974a737cee8e193367921b0e13af9f82a5f46e965e09aa160018ab91",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 1011-22 VALOR DA UFERR 2023.pdf"
+   "bytes": 477268,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 1001-19 UFERR 2020.pdf",
+   "sha": "729c400ccac183a3be31d9cdd0e1921911b1df999012a06217031780a67f9f10",
+   "status": "sem_texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 1021-22 E ANEXO Disp e o ndice de repasse do ICMS aos Munic pios para 2023.pdf"
+   "bytes": 608334,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 1011-22 VALOR DA UFERR 2023.pdf",
+   "sha": "84e7e6b51f66c7e52670b372a2fb8aa29a21cc98d77f989a288da1995198c09d",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 108_23 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf"
+   "bytes": 1592164,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 1021-22 E ANEXO Disp e o ndice de repasse do ICMS aos Munic pios para 2023.pdf",
+   "sha": "702a94321571e34899453c2924c9018f374969d7a51857c75c67fdcfec21c993",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 1102-23 VALOR DA UFERR 2024.pdf"
+   "bytes": 619144,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 108_23 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf",
+   "sha": "93baf1a334c87b5b938fa5889e34e677646227b561b7d19b16d98f11af6016ad",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 1179-24 VALOR DA UFERR 2025.pdf"
+   "bytes": 612274,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 1102-23 VALOR DA UFERR 2024.pdf",
+   "sha": "04ea53be1377f59efd4a6158b7a9a8e651abfe370f017eaf2574d7d9653127cd",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 1225-25 PMPF CERVEJA E CHOPE.pdf"
+   "bytes": 632116,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 1179-24 VALOR DA UFERR 2025.pdf",
+   "sha": "0fea7cc568559636b6dd09a87939d5496b9a66ef5647ab22cc2c92300a056206",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 138-2020 ALTERA O DA PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf"
+   "bytes": 712178,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 1225-25 PMPF CERVEJA E CHOPE.pdf",
+   "sha": "709fcd3dcb47b266e70be4f1838de8348c0125ed5a00c6ebba87aad2362475cc",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 246-2020 Altera o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2021 Portaria n 096-2020.pdf"
+   "bytes": 601033,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 138-2020 ALTERA O DA PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf",
+   "sha": "d5af97bd3f96e889ffb2700dc6eef29a0cf29a9a8b97fa7eb7f195be8b5d67bd",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 313_22 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf"
+   "bytes": 597078,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 246-2020 Altera o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2021 Portaria n 096-2020.pdf",
+   "sha": "f558167009ca778fe4886e4afce685084967b4c586fa7a3dc49110a2dbe49114",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 321-20 - ENTREGA NOTAS FISCAIS FRIGORIFICO.pdf"
+   "bytes": 611992,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 313_22 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf",
+   "sha": "3dfdd5dd0b8c0dd18da14e497dd53164879070dc3806e10e4cacea7f4c43af77",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 363-20 ALTERA A PORTARIA 349-20 - ATUALIZADA.pdf"
+   "bytes": 143755,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 321-20 - ENTREGA NOTAS FISCAIS FRIGORIFICO.pdf",
+   "sha": "4489cab3aa25310be7e88f9caaf976e9e2babe1164fc2b02dfde54a5a54c7f1c",
+   "status": "sem_texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 367-20 USO OBRIGATORIO DE MASCARAS DE PROTE O.pdf"
+   "bytes": 244859,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 363-20 ALTERA A PORTARIA 349-20 - ATUALIZADA.pdf",
+   "sha": "63a0c3930b7c63c10846d42c2ee8240257fa87e195cbfe0dea22d5b684320529",
+   "status": "sem_texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 476-21 Cria Comiss o proceder levantamento da DVA IVA - REVOGA A PORTARIA SEI 367-21.pdf"
+   "bytes": 218084,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 367-20 USO OBRIGATORIO DE MASCARAS DE PROTE O.pdf",
+   "sha": "56dbad5fb2e8c8f124090e86ff0fd947d5431b47db9972cb5d04831d55e3021b",
+   "status": "sem_texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 521_25 ALTERA A PORTARIA 490-14 - PMPF CERVEJAS E CHOPE.pdf"
+   "bytes": 602144,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 476-21 Cria Comiss o proceder levantamento da DVA IVA - REVOGA A PORTARIA SEI 367-21.pdf",
+   "sha": "3fcd4a1c326a1daef02d66ea3fd609e74ca3ae5e73c9e74b1fec896d30489065",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 533-2020 ALTERA O DA PAUTA OS ITENS DO ANEXO I - BOI E VACA - OPERA ES INTERESTADUAIS.pdf"
+   "bytes": 636134,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 521_25 ALTERA A PORTARIA 490-14 - PMPF CERVEJAS E CHOPE.pdf",
+   "sha": "b34b6abbff6bf45c96abdcce4028946808017d327f4cf187541a465f28161e15",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 563_23 Regulamenta a emiss o de Nota Fiscal Avulsa utilizada pelo Produtor Rural.pdf"
+   "bytes": 603593,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 533-2020 ALTERA O DA PAUTA OS ITENS DO ANEXO I - BOI E VACA - OPERA ES INTERESTADUAIS.pdf",
+   "sha": "9a5f28ec798a661addcfaeb1e8567b65550698b762fdf32a5e8109db8e875ae4",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 572-20 VALOR DA UFERR 2021.pdf"
+   "bytes": 614326,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 563_23 Regulamenta a emiss o de Nota Fiscal Avulsa utilizada pelo Produtor Rural.pdf",
+   "sha": "2c63f0d35c3489c7d7215d0f5448cf0c373af7fba1615809adf9bfd28dbce312",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 573-21 ALTERA A PORTARIA 476-21 Cria Comiss o proceder levantamento da DVA IVA.pdf"
+   "bytes": 598659,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 572-20 VALOR DA UFERR 2021.pdf",
+   "sha": "0510563004a68ce854c985951c62a82af09442e3ed1842327ea815b526618f5a",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 686-23 DIVULGA PMPF DE CIMENTO - EFEITOS A PARTIR 16.08.23.pdf"
+   "bytes": 632055,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 573-21 ALTERA A PORTARIA 476-21 Cria Comiss o proceder levantamento da DVA IVA.pdf",
+   "sha": "19fbc6f0cfb6cc052f1b891d5608e8d405a5ea56b0a3687d41f428071ff63fc4",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 711-21 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2022.pdf"
+   "bytes": 623840,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 686-23 DIVULGA PMPF DE CIMENTO - EFEITOS A PARTIR 16.08.23.pdf",
+   "sha": "bab36d6dceda7d0ea15126320b8c1072f37b2cfe30a1f448e032b99c9ee98621",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 730_23 Disp e os procedimentos para o cancelamento extempor neo e Substitui o Conhecimento Transporte1.pdf"
+   "bytes": 1854439,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 711-21 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2022.pdf",
+   "sha": "f1d18dedeb3aa1d23bc5bb1b6502ae4d545d2750ea097ad997ea97a2361a7c1e",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 826-23 DIVULGA PMPF OPERA ES INTERESTADUAIS COM CARNE BOVINA.pdf"
+   "bytes": 631266,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 730_23 Disp e os procedimentos para o cancelamento extempor neo e Substitui o Conhecimento Transporte1.pdf",
+   "sha": "65d9ca0e1d0281620210f7e86aaa87b35c07f80676ee2641b4f847b8feffc652",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 979-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf"
+   "bytes": 624361,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 826-23 DIVULGA PMPF OPERA ES INTERESTADUAIS COM CARNE BOVINA.pdf",
+   "sha": "4a4459100b859a8ea64f4a2e33fce0b134b226473c2ba8059eacd369bd657987",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA 994-21 VALOR DA UFERR 2022.pdf"
+   "bytes": 997975,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 979-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf",
+   "sha": "7456a418c5c45d55134305199634d8bee0d64a160533d7492e09e85c7c08f205",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA ANEXO 546-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024.pdf"
+   "bytes": 605748,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA 994-21 VALOR DA UFERR 2022.pdf",
+   "sha": "bceb765ccb63d98c201fcfb276f586f4e92cb5176c2d5e0f33610ac97e5c3bad",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/PORTARIA CONJUNTA 001_23 PROCEDIMENTOS DE FISCALIZA O ENTRE SEFAZ E ADERR.pdf"
+   "bytes": 1601771,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA ANEXO 546-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024.pdf",
+   "sha": "29a1d92e363faad485ebc9c37df2402c7ec78dedd0b4bc206099ba570c886e69",
+   "status": "texto"
+  },
+  {
+   "bytes": 633831,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA CONJUNTA 001_23 PROCEDIMENTOS DE FISCALIZA O ENTRE SEFAZ E ADERR.pdf",
+   "sha": "68f6cf6a902735c9f7f379d591575144d631a6c28f1be2dc81edac33b2d997ab",
+   "status": "texto"
+  },
+  {
+   "added": "2026-12-12",
+   "bytes": 633433,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA CONJUNTA N 2_2021 CALENDARIO DO IPVA 2022.pdf",
+   "sha": "be134985ca3398446cfed51dfba0560e5cfacb04441e2a153dfe9dd3f7df8faa",
+   "status": "texto"
   },
   {
    "path": "03 - NORMAS RECENTES/PORTARIA CONJUNTA N 2_2021 CALENDÁRIO DO IPVA 2022.pdf"
   },
   {
+   "added": "2026-12-12",
+   "bytes": 637029,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA CONJUNTA N 3_2023 CALENDARIO DO IPVA 2024 1.pdf",
+   "sha": "44d1993d47a7ce882d9043dd8de3a64d1188fc7c8d508e4a09c8eeee226f545d",
+   "status": "texto"
+  },
+  {
    "path": "03 - NORMAS RECENTES/PORTARIA CONJUNTA N 3_2023 CALENDÁRIO DO IPVA 2024 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "bytes": 199024,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA CONJUNTA N 3_2025 CALENDARIO DO IPVA 2026.pdf",
+   "sha": "6f906cb9f96fb1b17b8ffd5527976e86b915277111326d213413e32ce50fa5b9",
+   "status": "texto"
   },
   {
    "path": "03 - NORMAS RECENTES/PORTARIA CONJUNTA N 3_2025 CALENDÁRIO DO IPVA 2026.pdf"
   },
   {
+   "added": "2026-12-12",
+   "bytes": 378662,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/PORTARIA CONJUNTA N 7_2024 CALENDARIO DO IPVA 2025 alterado pela Portaria Conjunta 01-25.pdf",
+   "sha": "3662e7f37cd1d99c45202e6d082cabf08609b1f7b86ba20c102a03424ff5b12c",
+   "status": "texto"
+  },
+  {
    "path": "03 - NORMAS RECENTES/PORTARIA CONJUNTA N 7_2024 CALENDÁRIO DO IPVA 2025 alterado pela Portaria Conjunta 01-25.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/Portaria 1052_24 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025 E ANEXO.pdf"
+   "bytes": 887348,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Portaria 1052_24 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025 E ANEXO.pdf",
+   "sha": "f84de360c0cc7cdba2af8d2d02aaf41400789058722a72066d7db30d36412a63",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Portaria 1171-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf"
+   "bytes": 998894,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Portaria 1171-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf",
+   "sha": "bbf914989a46a29efb25fdfd6cb0f664865ef784c4f1af1e41ddc4fd5099eb4a",
+   "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Portaria 575-24 Anexo - Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025.pdf"
+   "bytes": 871814,
+   "checked": "2026-12-12",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Portaria 575-24 Anexo - Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025.pdf",
+   "sha": "15019fe632907d048ecb3fa1395f6eaf5ad08010c9de4e76eb8e5dcc13c86be8",
+   "status": "texto"
   },
   {
    "path": "03 - NORMAS RECENTES/Portaria 852-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024 Anexo.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "03 - NORMAS RECENTES/Portaria Conjunta 1-25 Altera a Portaria Conjunta n 7_2024 CALENDARIO DO IPVA 2025.pdf"
   },
   {
    "path": "03 - NORMAS RECENTES/Portaria Conjunta 1-25 Altera a Portaria Conjunta n 7_2024 CALENDÁRIO DO IPVA 2025.pdf"
@@ -373,7 +3415,475 @@
    "path": "03 - NORMAS RECENTES/Portaria n 1224-25 UFERR 2026 - VALOR 540 57.pdf"
   },
   {
+   "added": "2026-12-12",
+   "path": "03 - NORMAS RECENTES/REFIS - 2021/DECRETO 29.821-21 REULAMENTA LEI 1446-20 INSTITUI PROGRAMA RECUPERA O DE CR DITOS TRIBUT RIOS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "03 - NORMAS RECENTES/REFIS - 2021/LEI 1446-2020 Institui Programa de Recupera o de Cr ditos Tribut rios REFIS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "05 - AREAS DE LIVRE COMERCIO/2 - LEGISLA O ESTADUAL/Lei n 025 de 21.12.92 - concess o de incentivos fiscais nas reas de livre com rcio de Bonfim e Boa Vista Atualizado Dezembro 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "05 - AREAS DE LIVRE COMERCIO/2 - LEGISLA O ESTADUAL/Lei n 2.306 de 31.12.25 Altera a Lei n 025-92 Area de Livre Comercio Boa vista e Bonfim.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/PORTARIA 630-19 FIXA O VALORES PRE OS MINIMOS - ATUALIZADA ATE JULHO 2025.pdf"
+  },
+  {
    "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/PORTARIA 630-19 FIXAÇÃO VALORES PREÇOS MINIMOS - ATUALIZADA ATE JULHO 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2014/PORTARIA 753-14 Altera o Anexos II da Portaria n 170-12 - CANINHA 86.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2019/PORTARIA 1002-19 ALTERA O ANEXO II DA PORTARIA 630-19 REFIRGERANTES E AGUA DYDYO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2019/PORTARIA 962-19 ALTERA O ANEXO I DA PORTARIA 630-19 - BOI E VACA GARROTE E NOVILHA 2019.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2020/PORTARIA 138-2020 ALTERA O DA PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2020/PORTARIA 533-2020 ALTERA O DA PAUTA OS ITENS DO ANEXO I - BOI E VACA - OPERA ES INTERESTADUAIS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2022/365-22 ALTERA A PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2022/629_22 ALTERA O ANEXO II DA PORTARIA 630-19 Fixa o do Pre o M nimo.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2022/797_22 REVOGA O ANEXO II DA PORTARIA 630-19.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2025/559-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2025/604-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO GARROTE e NOVILHA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2025/728-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO LEIT O PARA ABATE.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2020/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2020/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2020/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/02 - ERRATA DO CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2021111.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/08 - CALEND RIO E A TABELA PRATICA MES AGOSTO 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/09 - CALEND RIO E A TABELA PRATICA MES SETEMBRO 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/08 - CALEND RIO E A TABELA PRATICA MES AGOSTO 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/09 - CALEND RIO E A TABELA PRATICA MES SETEMBRO 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/08 - CALEND RIO E A TABELA PRATICA MES AGOSTO 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/09 - CALEND RIO E A TABELA PRATICA MES SETEMBRO 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/08 - CALEND RIO E A TABELA PRATICA MES AGOSTO 2024 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/09 - CALEND RIO E A TABELA PRATICA MES SETEMBRO 2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/08 - CALEND RIO E A TABELA PRATICA MES AGOSTO 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/09 - CALEND RIO E A TABELA PRATICA MES SETEMBRO 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/08 - CALENDÁRIO E A TABELA PRATICA MES AGOSTO 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/09 - CALENDÁRIO E A TABELA PRATICA MES SETEMBRO 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/10 - CALENDÁRIO E A TABELA PRATICA MES OUTUBRO 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/11 - CALENDÁRIO E A TABELA PRATICA MES NOVEMBRO 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/12 - CALENDÁRIO E A TABELA PRATICA MES DEZEMBRO 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/02 - RELACAO DOS PRODUTORES RURAIS BENEFIC RIOS DA LEI 215-98/Lei n 215-98 ATUALIZADA AT A 1.630 DE 18.01.2022 - atualizada.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "07 - OUTROS DOCUMENTOS/02 - RELACAO DOS PRODUTORES RURAIS BENEFIC RIOS DA LEI 215-98/RELACAO DOS PRODUTORES BENEFICIARIOS DA LEI 215-98 - ATUALIZADO ATE MAR O 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "09 - IPVA/DECRETO/DECRETO 1083-95 REGULAMENTO DO IPVA - atualizado at dezembro 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "09 - IPVA/DECRETO/DECRETO 34.941-23 DISPOE DESCONTO DE IPVA NO PERCENTUAL DE 10 - REVOGADO PELO DECRETO 37.132-2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "09 - IPVA/DECRETO/DECRETO 37.132_24 - Altera o anexo do Decreto do IPVA 1.083_95 - revoga os Decretos 29.347_20 e 34.941_2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "09 - IPVA/DECRETO/Decreto n 39.700-25 Altera o Decreto n 1.083-95 Regulamentando IPVA - Instituido pela Lei n 059-93.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "09 - IPVA/TABELA DO IPVA 2019/PORTARIA CONJUNTA IPVA 2019.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "09 - IPVA/TABELA DO IPVA 2021/PORTARIA CONJUNTA 006-2020 CALENDARIO DO IPVA 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "09 - IPVA/TABELA DO IPVA 2022/PORTARIA CONJUNTA N 2_2021 CALENDARIO DO IPVA 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "09 - IPVA/TABELA DO IPVA 2023/ERRATA DA PORTARIA CONJUNTA N 2_2022 - IPVA 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "09 - IPVA/TABELA DO IPVA 2023/PORTARIA CONJUNTA N 2_2022 CALENDARIO DO IPVA 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "09 - IPVA/TABELA DO IPVA 2024/PORTARIA CONJUNTA N 3_2023 CALENDARIO DO IPVA 2024 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "09 - IPVA/TABELA DO IPVA 2025/PORTARIA CONJUNTA N 7_2024 CALENDARIO DO IPVA 2025 alterado pela Portaria Conjunta 01-25.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "09 - IPVA/TABELA DO IPVA 2025/Portaria Conjunta 1-25 Altera a Portaria Conjunta n 7_2024 CALENDARIO DO IPVA 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "09 - IPVA/TABELA DO IPVA 2026/PORTARIA CONJUNTA N 3_2025 CALENDARIO DO IPVA 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2021/PORTARIA CONJUNTA 006-2020 CALENDARIO DO IPVA 2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2022/PORTARIA CONJUNTA N 2_2021 CALENDARIO DO IPVA 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2023/ERRATA DA PORTARIA CONJUNTA N 2_2022 - IPVA 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2023/PORTARIA CONJUNTA N 2_2022 CALENDARIO DO IPVA 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2024/PORTARIA CONJUNTA N 3_2023 CALENDARIO DO IPVA 2024 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2025/PORTARIA CONJUNTA N 7_2024 CALENDARIO DO IPVA 2025 alterado pela Portaria Conjunta 01-25.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2025/Portaria Conjunta 1-25 Altera a Portaria Conjunta n 7_2024 CALENDARIO DO IPVA 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2026/PORTARIA CONJUNTA N 3_2025 CALENDARIO DO IPVA 2026.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "11 - PMPF - CERVEJA E CHOPE/PMPF - CERVEJA E CHOPE/2014/PORTARIA 490-14 PMPF CERVEJA E CHOPE - REVOGADA PELA PORTARIA 1225-2025.pdf"
   },
   {
    "path": "11 - PMPF - CERVEJA E CHOPE/PMPF - CERVEJA E CHOPE/2025/PORTARIA 1225-25 PMPF CERVEJA E CHOPE.pdf"
@@ -385,13 +3895,189 @@
    "path": "11 - PMPF - CERVEJA E CHOPE/PMPF - CERVEJA E CHOPE/2025/PORTARIA 521_25 ALTERA A PORTARIA 490-14 - PMPF CERVEJAS E CHOPE.pdf"
   },
   {
+   "added": "2026-12-12",
+   "path": "12 - PMPF - CIMENTO/PMPF - CIMENTO/2014/PORTARIA 492-14 - PMPF CIMENTO - DIGITALIZADO - REVOGADA PELA PORTARIA 366-17.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "12 - PMPF - CIMENTO/PMPF - CIMENTO/2014/PORTARIA 566-14 ALTERA O ANEXO UNICO DA PORTARIA 492-14 - DIGITALIZADO - CIMENTO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "12 - PMPF - CIMENTO/PMPF - CIMENTO/2014/PORTARIA 615-14 ALTERA O ANEXO UNICO DA PORTARIA 492-14 - CIMENTO - DIGITALIZADO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "12 - PMPF - CIMENTO/PMPF - CIMENTO/2014/PORTARIA 904-14 ALTERA O ANEXO UNICO DA PORTARIA 492-14 - DIGITALIZADO - CIMENTO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "12 - PMPF - CIMENTO/PMPF - CIMENTO/2021/PORTARIA 039-21 DIVULGA PMPF DE CIMENTO - EFEITOS A PARTIR 21.01.21 - Revogada pela portaria Sei 686_23.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "12 - PMPF - CIMENTO/PORTARIA 686-23 DIVULGA PMPF DE CIMENTO - EFEITOS A PARTIR 16.08.23.pdf"
+  },
+  {
    "path": "12.1 - PMPF - CARNE BOVINA/PORTARIA 826-23 DIVULGA PMPF OPERA ES INTERESTADUAIS COM CARNE BOVINA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "12.2 - PMPF - REFRIGERANTES ISOT NICOS e ENERG TICOS/PORTARIA 337-24 DIVULGA PMPF DE REFRIGERANTES ISOT NICOS e ENERG TICOS - EFEITOS A PARTIR 01.05.24.pdf"
   },
   {
    "path": "12.2 - PMPF - REFRIGERANTES ISOT NICOS e ENERG TICOS/PORTARIA 337-24 DIVULGA PMPF DE REFRIGERANTES ISOTÔNICOS e ENERGÉTICOS - EFEITOS A PARTIR 01.05.24.pdf"
   },
   {
    "path": "15 - UFERR/TABELA DA UFERR0.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2017/IVA 2018/02 ANEXO DA PORTARIA 1499-17 ALTERA O IVA 2017.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2018/PORTARIA 1127-18 INDICE IVA 2018.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2018/Relatorio_IPARepasse 1 2019.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2019/PORTARIA 963-19 ALTERA A PORTARIA N 516-19 INDICE DE 2020 - ANEXO 1.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2019/PORTARIA 963-19 ALTERA O INDICE DE REPASSE DO ICMS APROVADO PELA PORTARIA 516-19 E O ANEXO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2020/PORTARIA 018-2020 COMISS O DO IVA - PUBLICADO NO DOE 29.05.2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2020/PORTARIA 043-2020 ALTERA A PORTARIA 18-2020 PUBLICADO NO DOE 29.05.2020 - revogado pela portaria 048-2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2020/PORTARIA 048-2020 ALTERA A PORTARIA 18-2020 PUB NO DOE 10.06.20 - revoga a portaria 043-2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2020/PORTARIA 096-2020 TABELA PROVISORIA DO IVA 2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2020/PORTARIA 246-2020 Altera o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2021 Portaria n 096-2020.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2020/PORTARIA 568-2020 Disp e o c lculo relativo distribui o produto arrecada o do ICMS aos munic pios Lei Comp 293-20 - Revogada pela Portaria 096-23.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2021/PORTARIA 295-21 Cria a Comiss o DVA IVA - REVOGADA PELA PORTARIA SEI 367-21.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2021/PORTARIA 367-21 Cria Comiss o proceder levantamento da DVA IVA - REVOGADA PELA PORTARIA SEI 476-21.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2021/PORTARIA 476-21 Cria Comiss o proceder levantamento da DVA IVA - REVOGA A PORTARIA SEI 367-21.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2021/PORTARIA 573-21 ALTERA A PORTARIA 476-21 Cria Comiss o proceder levantamento da DVA IVA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2021/PORTARIA 711-21 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2022/ANEXO DA PORTARIA 1021-22 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2022/PORTARIA 1021-22 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2023.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2022/PORTARIA 313_22 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2023/PORTARIA 096_23 Disp e o c lculo relativo distribui o produto arrecada o do ICMS pertencente aos munic pios da Lei Comp n 311_22.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2023/PORTARIA 108_23 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2023/PORTARIA ANEXO 546-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2023/Portaria 852-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024 Anexo.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2024/Anexo da Portaria 575-24 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2024/Portaria 1052_24 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025 E ANEXO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2024/Portaria 575-24 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2025/PORTARIA 160_25 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2025/PORTARIA 979-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/2025/Portaria 1171-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/leis/Lei Complementar n 303_2021 - Revogada pela Lei Complementar n 311_2022.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/leis/Lei Complementar n 311_2022 - REPASSE DOS MUNICIPIOS - Revoga a LC 303_2021.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "16 - DVA IVA/leis/Lei Complementar n 63 de 11.01.90 Disp e sobre crit rios e prazos de cr dito das parcelas do produto da arrecada o de impostos.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "18 - REFIS ICMS 2021/DECRETO 29.821-2021 REULAMENTA LEI 1446-20 INSTITUI PROGRAMA RECUPERA O DE CR DITOS TRIBUT RIOS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "18 - REFIS ICMS 2021/DECRETO 30.103-21 PRORROGA O DO DECRETO 29.821-21 REFIS ICMS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "18 - REFIS ICMS 2021/Decreto 35.070_2023 Altera dispositovs do Decreto n 29.821_21 que regulamentou a Lei n 1.446_20 - Refis.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "18 - REFIS ICMS 2021/LEI 1446-2020 Institui Programa de Recupera o de Cr ditos Tribut rios REFIS.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "18 - REFIS ICMS 2021/Lei 1.866_23 - Altera a Lei n 1.446_2020 - REFIS.pdf"
   },
   {
    "path": "18.1 - REFIS ICMS 2025/DECRETO 39.323-25 Regulamenta a Lei n 2.217-25 - REFIS.pdf"
@@ -407,7 +4093,17 @@
   },
   {
    "path": "19 - REFIS IPVA 2021/Lei n 1.456-21 Disp e sobre a dispensa dos d bitos fiscais referentes a multas e juros de mora decorrentes do atraso no IPVA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "20 - GUIA DE TRANSPORTE DE PESCADO _IN NATURA_/PORTARIA 552-20 APROVA MODELO GUIA DE TRANSPORTE DE PESCADO REGIONAL IN NATURA.pdf"
+  },
+  {
+   "added": "2026-12-12",
+   "path": "21 - OUTROS/17 - CHAMAMENTO PUBLICO/CHAMAMENTO PUBLICO.pdf"
   }
  ],
- "blocks": []
+ "folders": 813,
+ "pending": 694,
+ "version": 1
 }
