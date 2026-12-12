@@ -1,1 +1,45 @@
-
+name: Atualizar PDFs da SEFAZ-RR
+on:
+  schedule:
+    - cron: '23 10 * * *'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: legislacao-sefaz-rr
+  cancel-in-progress: false
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preparar leitor de PDF
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y poppler-utils
+      - name: Coletar e verificar
+        run: |
+          python -I -u tools/sefaz_rr.py --limite 120 --espaco 300
+          python -I - <<'PY'
+          import json, pathlib
+          base = pathlib.Path('data/sefaz-rr')
+          d = json.loads((base/'catalogo.json').read_text())
+          assert d['files'] and not d.get('seed')
+          for r in d['files']:
+              if r.get('copy'): assert (base/'pdf'/(r['sha']+'.pdf')).exists()
+              if r.get('status')=='texto': assert r['sha'][:2] in d['blocks']
+          if d['errors']: print('::warning::Coleta parcial. Consulte data/sefaz-rr/relatorio.json')
+          PY
+      - name: Gravar somente a biblioteca de PDFs
+        run: |
+          git config user.name "Atualizador SEFAZ-RR"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -- data/sefaz-rr
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Atualiza biblioteca de legislação da SEFAZ-RR"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
