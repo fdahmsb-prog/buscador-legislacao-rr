@@ -13,7 +13,7 @@ function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clea
 async function copy(t,msg){ try{ await navigator.clipboard.writeText(t); toast(msg||"Copiado");}catch(e){ toast("Não foi possível copiar"); } }
 
 /* ===================== ROTEAMENTO ===================== */
-const VIEWS=["legislacao","tabelas","ferramentas","simulador","guia"];
+const VIEWS=["legislacao","sefaz-pdf","tabelas","ferramentas","simulador","guia"];
 let built={};
 function route(){
   let v=(location.hash||"#legislacao").slice(1); if(!VIEWS.includes(v)) v="legislacao";

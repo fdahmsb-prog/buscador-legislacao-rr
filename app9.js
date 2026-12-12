@@ -146,7 +146,7 @@ function setQ(t){ $("#rtQ").value=t; fq=t; $("#rtF").value=t; renderBuscas(); re
 let notTok = 0;
 async function buscarNoticias(){
   const box = $("#rtNews"), per = $("#rtPer").value, v = qFull(), tok = ++notTok;
-  const key = "rtn|"+per+"|"+v;
+  const key = "rtn2|"+per+"|"+v;
   try{ const c = JSON.parse(sessionStorage.getItem(key)||"null"); if(c && Date.now()-c.t < 10*60000){ mostrar(c.itens, v); return; } }catch(e){}
   box.innerHTML = `<div class="note">Buscando notícias recentes sobre “${esc(v)}”…</div>`;
   try{
@@ -157,7 +157,7 @@ async function buscarNoticias(){
     mostrar(j.itens||[], v);
   }catch(e){
     if(tok!==notTok) return;
-    box.innerHTML = `<div class="note">Não foi possível carregar as notícias aqui${navigator.onLine?"":" (sem internet)"}. Abra direto no <a href="https://news.google.com/search?q=${enc(v)}&hl=pt-BR&gl=BR&ceid=BR:pt-419" target="_blank" rel="noopener">Google Notícias ↗</a>.</div>`;
+    box.innerHTML = `<div class="note">Não foi possível carregar as notícias aqui${navigator.onLine?"":" (sem internet)"}. Abra direto no <a href="https://news.google.com/search?q=${enc(v+" when:"+per)}&hl=pt-BR&gl=BR&ceid=BR:pt-419" target="_blank" rel="noopener">Google Notícias ↗</a>.</div>`;
   }
 }
 function mostrar(itens, v){

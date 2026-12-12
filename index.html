@@ -299,12 +299,14 @@ tr.hdr td{background:var(--bg);font-weight:600;color:var(--ink2);font-size:12.5p
   </div>
   <nav class="wrap tabs" role="tablist">
     <a href="#legislacao" data-view="legislacao" class="tab">Legislação</a>
+    <a href="#sefaz-pdf" data-view="sefaz-pdf" class="tab">Legislação SEFAZ-RR</a>
     <a href="#tabelas" data-view="tabelas" class="tab">Tabelas e códigos</a>
     <a href="#ferramentas" data-view="ferramentas" class="tab">Ferramentas do auditor</a>
     <a href="#simulador" data-view="simulador" class="tab">Simulador RTC</a>
     <a href="#guia" data-view="guia" class="tab">Guia de referência</a>
   </nav>
 </header>
+<div id="view-sefaz-pdf" class="view" hidden></div>
 <div id="view-legislacao" class="view">
 
 <section class="searchbar">
@@ -331,7 +333,7 @@ tr.hdr td{background:var(--bg);font-weight:600;color:var(--ink2);font-size:12.5p
         <code>142/18</code> <code>LC 87/96 art. 8</code> <code>DIFAL não contribuinte</code> <code>monofásico diesel</code> <code>responsabilidade solidária</code> <code>RICMS-RR</code> <code>eletropostos</code> <code>cosméticos</code> <code>alíquota Roraima</code> <code>Simples Nacional ST</code>
         · <kbd>/</kbd> foca a busca · <kbd>↑</kbd><kbd>↓</kbd> navegam nos resultados
       </div>
-      <div class="recent" id="recent"></div>
+      <div class="recent" id="recent"></div><a id="rrGo" class="linkbtn" href="#sefaz-pdf">Pesquisar na legislação da SEFAZ-RR →</a>
     </div>
   </div>
 </section>
@@ -1868,6 +1870,7 @@ renderRecent(); run(); getSample();
 <script src="app10.js"></script>
 <script src="app11.js"></script>
 <script src="app12.js"></script>
+<script src="legislacao-sefaz-rr.js"></script>
 <script src="pwa.js"></script>
 </body>
 </html>

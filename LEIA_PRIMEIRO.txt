@@ -1,0 +1,71 @@
+BUSCADOR DE LEGISLAÇÃO RR | ROBÔ DE PDFs DA SEFAZ-RR
+
+Extraia esta versão em uma pasta nova para testar a tela atualizada.
+
+O ZIP traz o app completo, a nova aba Legislação SEFAZ-RR e 135 referências iniciais.
+Não contém os 135 PDFs. A coleta de arquivos ocorre quando o robô é executado.
+As referências iniciais vêm de algumas pastas do portal. Mais de uma pasta pode
+conter o mesmo documento. Os links iniciais são montados com os nomes listados.
+Se um link falhar, clique em Pasta oficial.
+
+PARA TESTAR NO WINDOWS
+1. Extraia o ZIP inteiro para uma pasta nova, por exemplo C:\BuscadorRR.
+   Use Python 3.12 ou superior instalado no Windows, com o comando py ou python.
+2. Abra a pasta extraída e dê dois cliques em Abrir_APP.cmd. O endereço é
+   http://127.0.0.1:8766/#sefaz-pdf . Deixe a janela aberta durante o uso.
+   Se o endereço já estiver em uso, feche a outra cópia do servidor antes.
+3. Abra Atualizar_PDFs.cmd. Na primeira vez o programa cria um ambiente Python
+   em %LOCALAPPDATA%\BuscadorRR\leitor e instala o leitor pypdf. Requer internet.
+   Não é necessário ativar o ambiente no PowerShell. Aguarde o resumo final.
+4. Recarregue o navegador com Ctrl+F5. Na aba Legislação SEFAZ-RR, pesquise PMPF
+   ou PORTARIA 1225. Para procurar no conteúdo, marque Incluir texto interno.
+   Clique em Abrir cópia ou em PDF oficial. Verifique a vigência na fonte.
+5. Cada execução processa até 120 downloads. Se houver pendências, repita o
+   passo 3. A versão local grava os PDFs sem limite total definido, respeitando
+   o limite individual de 48 MiB. Confira o espaço em disco.
+   A extração local é automática para PDFs com texto. Documentos digitalizados
+   sem texto precisam de OCR externo. O relatório de erros fica em
+   data/sefaz-rr/relatorio.json. Não rode duas coletas na mesma pasta ao mesmo tempo.
+
+PARA ATUALIZAR A VERSÃO DO GITHUB / VERCEL
+O pacote local e a versão hospedada são independentes. Para manter o site
+atualizado, aplique as alterações no repositório que já publica o app.
+1. Guarde a versão anterior. Em uma cópia atual do repositório, transfira
+   os arquivos abaixo preservando as subpastas. Se alguém alterou o projeto
+   depois do ZIP original, mescle as mudanças de index.html, app2.js e sw.js.
+   Não substitua credenciais nem dados da equipe.
+   - index.html, app2.js, sw.js, legislacao-sefaz-rr.js
+   - tools/sefaz_rr.py e tools/test_sefaz_rr.py
+   - data/sefaz-rr/catalogo.json (só na primeira instalação, use o do ZIP original)
+   - .github/workflows/sefaz-pdfs.yml (inclua a pasta .github)
+2. Salve no branch principal. Antes de publicar, confira a visibilidade do
+   repositório e do site. Os PDFs públicos e o texto serão incluídos no projeto.
+3. No GitHub abra Actions > Atualizar PDFs da SEFAZ-RR > Run workflow.
+   Se o projeto restringir gravações, o administrador deverá permitir que
+   esse fluxo grave em data/sefaz-rr ou ajustar a proteção do branch.
+4. Após a execução bem-sucedida, confira o commit gerado e o deploy do
+   projeto conectado. Abra a aba Legislação SEFAZ-RR. Em instalações antigas,
+   use o botão Atualizar da aplicação quando aparecer.
+5. O fluxo inclui uma rotina diária às 10h23 UTC (6h23 em Boa Vista).
+   Ela depende das Actions e do agendamento estarem habilitados no GitHub.
+   Não há agendamento automático no Windows. A execução local não altera o site.
+   Se o acervo for grande, use Run workflow novamente para antecipar os lotes.
+
+LIMITES E VERIFICAÇÃO
+- O robô visita a página https://www.sefaz.rr.gov.br/downloads/legislacao
+  e segue as pastas públicas e os links PDF desse mesmo recurso.
+- O índice é independente das tabelas do Supabase e não grava no banco.
+- Documentos iguais são agrupados após conferência SHA-256. Novos caminhos
+  entram no catálogo mesmo antes de serem baixados. A revisão do mesmo link
+  entra na fila após 30 dias. A opção --revisar força a revisão.
+- No GitHub, o fluxo limita as cópias a 300 MiB no total e 20 MiB por PDF.
+  Acima desses limites mantém o link oficial e, quando possível, o texto.
+  Arquivos acima de 48 MiB não são baixados. O limite de cópias não inclui
+  os índices de texto nem o histórico do Git. Monitore o tamanho do projeto.
+- No Windows, para processar toda a fila numa operação, após a instalação,
+  abra o Prompt de Comando na pasta do app e execute
+  "%LOCALAPPDATA%\BuscadorRR\leitor\Scripts\python.exe" -I -u tools\sefaz_rr.py --limite 0 --espaco 0
+- Falhas de download não apagam versões anteriores. O robô não remove PDFs
+  antigos automaticamente. O acervo inicial é parcial. A versão inicial
+  pode conter títulos com falhas de acentuação da própria listagem.
+- Testes de manutenção com Python: python tools/test_sefaz_rr.py

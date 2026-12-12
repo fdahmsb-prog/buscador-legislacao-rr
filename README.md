@@ -56,3 +56,9 @@ tools/build_data.py   gerador das tabelas (usado pela Action)
 
 Fontes das tabelas: OCA l10n-brazil (`l10n_br_fiscal/data`) e tabela CEST do CONFAZ. Os resumos são interpretativos
 e não substituem o texto oficial.
+
+## Biblioteca de PDFs da SEFAZ-RR
+
+Veja [LEIA_PRIMEIRO.txt](LEIA_PRIMEIRO.txt) para instalação e limites. O robô
+em tools/sefaz_rr.py mantém data/sefaz-rr e a aba Legislação SEFAZ-RR. A rotina
+.github/workflows/sefaz-pdfs.yml pode ser acionada manualmente ou por agenda.
