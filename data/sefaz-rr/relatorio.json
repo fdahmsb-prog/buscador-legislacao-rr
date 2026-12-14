@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "failures": [
   [
    "12 - PMPF - CIMENTO/2023",
@@ -64,6 +64,14 @@
   [
    "03 - NORMAS CONFAZ/NORMAS CONFAZ VERSAO 69/Indices/Protocolo/Assunto",
    "Listagem vazia ou não reconhecida"
+  ],
+  [
+   "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2024/Lei 1.983_24 Altera a Lei 059_93 isen o de IPVA para autom veis el tricos h bridos h bridos plug-in e a hidrog nio..pdf",
+   "Resposta incompleta ou sem PDF"
+  ],
+  [
+   "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2021/DECRETO N 30.363-21 Prorroga o prazo de beneficios fiscais e altera o anexo I do RICMS. SEI_22101.002678_2021.64.pdf",
+   "Resposta incompleta ou sem PDF"
   ]
  ]
 }

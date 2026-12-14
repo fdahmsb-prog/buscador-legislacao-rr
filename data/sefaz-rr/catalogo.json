@@ -2,556 +2,1404 @@
  "blocks": [
   "00",
   "01",
+  "02",
   "04",
   "05",
+  "08",
+  "0a",
+  "0b",
+  "0c",
+  "0d",
   "0f",
   "10",
   "15",
   "17",
+  "18",
   "19",
   "1a",
   "1d",
   "1e",
+  "1f",
+  "20",
+  "21",
   "22",
+  "24",
   "28",
   "29",
   "2a",
   "2c",
+  "2d",
+  "2e",
+  "2f",
   "35",
   "36",
   "39",
+  "3b",
   "3d",
   "3e",
   "3f",
   "41",
   "42",
   "44",
+  "45",
   "46",
+  "47",
   "49",
   "4a",
+  "4c",
+  "4d",
   "53",
+  "54",
   "57",
   "59",
   "5a",
   "5b",
   "5c",
   "5d",
+  "5e",
   "61",
   "62",
+  "63",
+  "64",
   "65",
   "68",
   "6b",
   "6c",
   "6d",
+  "6e",
   "6f",
   "70",
   "71",
+  "73",
   "74",
   "76",
+  "77",
+  "79",
   "7c",
   "7d",
   "7e",
   "82",
+  "83",
   "84",
   "86",
+  "89",
+  "8a",
+  "8c",
+  "8d",
   "8e",
+  "90",
   "93",
+  "96",
   "9a",
   "a0",
   "a2",
+  "a3",
+  "a5",
+  "a6",
   "a7",
   "a9",
   "aa",
+  "ac",
   "ad",
+  "b0",
+  "b1",
   "b2",
   "b3",
   "b4",
   "b8",
+  "b9",
   "ba",
   "bb",
   "bc",
   "be",
   "c1",
   "c2",
+  "c3",
+  "c6",
+  "c9",
   "cb",
+  "ce",
   "d0",
+  "d1",
+  "d2",
   "d3",
+  "d4",
   "d5",
+  "d6",
+  "d9",
   "db",
   "dc",
   "dd",
+  "de",
   "e2",
   "e5",
+  "e6",
   "eb",
+  "ec",
+  "f0",
   "f1",
   "f5",
+  "f7",
   "f8",
   "f9",
   "fc",
   "ff"
  ],
- "date": "2026-12-12",
- "errors": 16,
+ "date": "2026-12-13",
+ "errors": 18,
  "files": [
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/01 - CONSTITUICAO DO ESTADO DE RORAIMA/CONSTITUICAO ESTADUAL.pdf"
+   "bytes": 99675,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/01 - CONSTITUICAO DO ESTADO DE RORAIMA/CONSTITUICAO ESTADUAL.pdf",
+   "sha": "f7a9513b8119b76cfae1c1882b8d7a8bd50b3423737c8e39d669d22672bdc21b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/CODIGO TRIBUTARIO ESTADUAL Lei n. 059 de 28.12.93 - Atualizado at MAIO 2025.pdf"
+   "bytes": 1091788,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/CODIGO TRIBUTARIO ESTADUAL Lei n. 059 de 28.12.93 - Atualizado at MAIO 2025.pdf",
+   "sha": "571e19cf32a4e871fd24be461fd168c064b74c5e405161e61a79c66c23dc0aec",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2017/Lei n 1179-2017 Acrescenta par grafo nico ao art. 109 da Lei 059-1993.pdf"
+   "bytes": 356420,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2017/Lei n 1179-2017 Acrescenta par grafo nico ao art. 109 da Lei 059-1993.pdf",
+   "sha": "4ca932f9fdee51b568d20d9a0c0e23add97964d99b218835cafb819bc9bf3f85",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2018/Lei n 1240-2018 - Cria o fundo da Pol cia Civl e altera a Lei 059-93.pdf"
+   "bytes": 431308,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2018/Lei n 1240-2018 - Cria o fundo da Pol cia Civl e altera a Lei 059-93.pdf",
+   "sha": "54255aed001b6c4b939a7ee9f70a4685add89e543d144996bc5c2b9a28364bf8",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2019/Lei Complementar n 278-19 Altera a Lei 059-93 - art. 98.pdf"
+   "bytes": 147566,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2019/Lei Complementar n 278-19 Altera a Lei 059-93 - art. 98.pdf",
+   "sha": "5a56fee2095bd7d730add2900a33c9cae171cefd0ad9232bc88f4802bd02012e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2021/Lei 1.498-21 altera a Lei 059-93 - Art. 5 XIX.pdf"
+   "bytes": 223408,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2021/Lei 1.498-21 altera a Lei 059-93 - Art. 5 XIX.pdf",
+   "sha": "c1f3de052a767e9006d2dd688c4ec4662e8ede329850b930a43a8f35a7570595",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2021/Lei 1.513-21 altera a Lei 059-93 - Art. 32 b 20 - g s liquefeito de petr leo.pdf"
+   "bytes": 339550,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2021/Lei 1.513-21 altera a Lei 059-93 - Art. 32 b 20 - g s liquefeito de petr leo.pdf",
+   "sha": "2f85a5b997c7da8b585b0fb9fa8b0991f0889497d044264dcabac8ddece180fe",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2021/Lei 1608-21 Altera a Lei 059-93 - DIFAL.pdf"
+   "bytes": 607979,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2021/Lei 1608-21 Altera a Lei 059-93 - DIFAL.pdf",
+   "sha": "054c74b028ba487453db90de1551d01aa38c7d2f8ea4eebdf2ef2fa1628163cd",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2022/Lei 1.640_22 - Altera a Lei n 059-_93 - Arts. 34 e 76.pdf"
+   "bytes": 256451,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2022/Lei 1.640_22 - Altera a Lei n 059-_93 - Arts. 34 e 76.pdf",
+   "sha": "5cf26bcff6ecfa399c19606c4ec596c656c0b2ae654865dbf9f09305301a9258",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2022/Lei 1.653_22 - Altera a Lei n 059-93 - Art. 32 c combust vel1111.pdf"
+   "bytes": 451191,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2022/Lei 1.653_22 - Altera a Lei n 059-93 - Art. 32 c combust vel1111.pdf",
+   "sha": "718ecf8f5e2dcc4a90e5c613a8346cb4ae2bf99c58571451ebb1d50287dfa578",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2022/Lei 1.653_22 - Altera a Lei n 059-93 - Art. 32 c combust vel11110.pdf"
+   "bytes": 451191,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2022/Lei 1.653_22 - Altera a Lei n 059-93 - Art. 32 c combust vel11110.pdf",
+   "sha": "718ecf8f5e2dcc4a90e5c613a8346cb4ae2bf99c58571451ebb1d50287dfa578",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2022/Lei 1.767_22 - Altera a Lei n 059-93 - Art. 32 I d 20 aliquota modal.pdf"
+   "bytes": 663033,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2022/Lei 1.767_22 - Altera a Lei n 059-93 - Art. 32 I d 20 aliquota modal.pdf",
+   "sha": "7db7daadcbd9e1cca538a232b5a69d50e33d6e4d776648e9b2902a76900c0afe",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2022/Lei 1.769-22 Incorpora o Convenio ICMS 199_22 e Altera a Lei 059-93 - Art. 32-A.pdf"
+   "bytes": 665113,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2022/Lei 1.769-22 Incorpora o Convenio ICMS 199_22 e Altera a Lei 059-93 - Art. 32-A.pdf",
+   "sha": "6cef15c7219ee76728886bbb56c6bce574bcbf3d394c0e90e3a9c30bc800f1cf",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2023/Lei 1.835_23 - Altera a Lei n 059-93 - acrescenta 3 no art. 103 desconto at 10 no IPVA.pdf"
+   "bytes": 208732,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2023/Lei 1.835_23 - Altera a Lei n 059-93 - acrescenta 3 no art. 103 desconto at 10 no IPVA.pdf",
+   "sha": "08130f4e4eba26c5706bde26ed394e3991c854e6251f000fc76f3c0c1dda0593",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2023/Lei 1.860_23 - Altera a Lei n 059-93 - acrescenta o art. 132-C 2 via da RG.pdf"
+   "bytes": 286499,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2023/Lei 1.860_23 - Altera a Lei n 059-93 - acrescenta o art. 132-C 2 via da RG.pdf",
+   "sha": "49248622e137a5b92ed91b347d3a567edd87fa9f465abf44c6a15784b1c8df5d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2023/Lei 1.864_23 - Altera a Lei n 059-93 - art. 163.pdf"
+   "bytes": 86919,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2023/Lei 1.864_23 - Altera a Lei n 059-93 - art. 163.pdf",
+   "sha": "b8e54d95abab24a43bf5d31ae6a8578ffe2c6cf77eac56420204c138fd0b9667",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2023/Lei 1.869_23 - Altera a Lei n 059-93 - IV DO art. 132.pdf"
+   "bytes": 97566,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2023/Lei 1.869_23 - Altera a Lei n 059-93 - IV DO art. 132.pdf",
+   "sha": "4656c1546334e8f47c15b1ed4dc8d03c3fedb96631aab26d68983838f6935b24",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2023/Lei n 1.894_23 Altera a Lei n 059_93 CTE - Arts. 82 e 92-A.pdf"
+   "bytes": 672884,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2023/Lei n 1.894_23 Altera a Lei n 059_93 CTE - Arts. 82 e 92-A.pdf",
+   "sha": "7eb1c010324e10733f5e77a406e475f4d7d5ab95027d3e0b78a1e31b6e6180e1",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2024/Lei 1.953_24 Altera a Lei 059-93 - Multas.pdf"
+   "bytes": 174033,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2024/Lei 1.953_24 Altera a Lei 059-93 - Multas.pdf",
+   "sha": "1d7ae285ce9847c6226e4e7302cb2bfd1a3440009b7a8b578116eaf047cafe81",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2024/Lei 1.965_24 Altera o 4 do Art. 96 da Lei 059_93.pdf"
+   "bytes": 78032,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2024/Lei 1.965_24 Altera o 4 do Art. 96 da Lei 059_93.pdf",
+   "sha": "a6e15fa57e1a07d44371095582ac4961d88fb91039829fd865acdbf3ab69745d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
+   "attempt": "2026-12-13",
    "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2024/Lei 1.983_24 Altera a Lei 059_93 isen o de IPVA para autom veis el tricos h bridos h bridos plug-in e a hidrog nio..pdf"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2025/Lei n 2.192_25 Revoga a Lei n 1.187_17 Parcelamento de Tributos Estaduais.pdf"
+   "bytes": 688974,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2025/Lei n 2.192_25 Revoga a Lei n 1.187_17 Parcelamento de Tributos Estaduais.pdf",
+   "sha": "e50a8504843c0f64f26860cda8fabe290dfc6cc3ba4e22fe4ddbcef9ba184d5e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/REGULAMENTO DE ICMS - DECRETO 4.335 DE 03.08.01 - ATUALIZADO ATE OUTUBRO 2026.pdf"
+   "bytes": 8332670,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/REGULAMENTO DE ICMS - DECRETO 4.335 DE 03.08.01 - ATUALIZADO ATE OUTUBRO 2026.pdf",
+   "sha": "8dba81d5763562e013138f656f3c2f4074fa3fc3bd70b793b103d1751687d59e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2020/DECRETO 29.748-20 ALTERA O O RICMS - ART 914 UFERR.pdf"
+   "bytes": 240948,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2020/DECRETO 29.748-20 ALTERA O O RICMS - ART 914 UFERR.pdf",
+   "sha": "42eeeb18a5971a6783a02ceeac044061bd1296df8a3ee946ca88adb896de2932",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
+   "attempt": "2026-12-13",
    "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2021/DECRETO N 30.363-21 Prorroga o prazo de beneficios fiscais e altera o anexo I do RICMS. SEI_22101.002678_2021.64.pdf"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2022/DECRETO 33.729_22 CREDITO OUTORGADO DE ICMS - ETANOL - ALTERADO PELO DECRETO 37.319-25.pdf"
+   "bytes": 138178,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2022/DECRETO 33.729_22 CREDITO OUTORGADO DE ICMS - ETANOL - ALTERADO PELO DECRETO 37.319-25.pdf",
+   "sha": "0a849c12e89d193977766a37f17428483dc6645b631e8353565729ca96b578da",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2022/Decreto 33.788-22 Altera o Art. 124 do Regulamento do ICMS.pdf"
+   "bytes": 64598,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2022/Decreto 33.788-22 Altera o Art. 124 do Regulamento do ICMS.pdf",
+   "sha": "86f3debf80d3c6f2532644958e58632ce9e22dc9f28f5bbae4771dad711003b3",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2022/Decreto n 32.121-22 Altera o RICMS - Art. 619.pdf"
+   "bytes": 185998,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2022/Decreto n 32.121-22 Altera o RICMS - Art. 619.pdf",
+   "sha": "e2fb17bd25c82434647d08a3d4cea8016a467a8a23d4c4c12334db32f97eadb5",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2023/DECRETO 34.699-23 ALTERA O ANEXO I DO RICMS - GADO.pdf"
+   "bytes": 63669,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2023/DECRETO 34.699-23 ALTERA O ANEXO I DO RICMS - GADO.pdf",
+   "sha": "61f4f129ede7a8a108a2c8665f3f0eb82b02f6cbab3892349cfea428799a2ac7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2023/DECRETO 34.754-23 PRORROGA BENIFICIOS FISCAIS E ALTERA O ANEXO I DO REGULAMENTO DO ICMS.pdf"
+   "bytes": 66640,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2023/DECRETO 34.754-23 PRORROGA BENIFICIOS FISCAIS E ALTERA O ANEXO I DO REGULAMENTO DO ICMS.pdf",
+   "sha": "828dd065cc86cebc9652e86017dce8c60f726d20258e7c6e7fd33c01d8b33471",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2023/DECRETO 34.755-23 ALTERA O REGULAMENTO DO ICMS - ARTS. 257-B a 257-L.pdf"
+   "bytes": 267105,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2023/DECRETO 34.755-23 ALTERA O REGULAMENTO DO ICMS - ARTS. 257-B a 257-L.pdf",
+   "sha": "c23b5fbae9c35d298576222c2cc58fdebe9146e9efce088fd98ea052738de14e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2023/DECRETO 34.880-23 ALTERA O REGULAMENTO DO ICMS - ART. 140.pdf"
+   "bytes": 712107,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2023/DECRETO 34.880-23 ALTERA O REGULAMENTO DO ICMS - ART. 140.pdf",
+   "sha": "76efe5ba16b48977ab725b305077da1febbf28ff2d62bfd12b28a7c061620662",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2024/DECRETO 35.559-24 ALTERA O REGULAMENTO DO ICMS 1.pdf"
+   "bytes": 150578,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2024/DECRETO 35.559-24 ALTERA O REGULAMENTO DO ICMS 1.pdf",
+   "sha": "59ce124f5794e35e428ef3ec872f118c10306bfb688a6b98b9b4b1cd5eea14c6",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2024/DECRETO 35.562-24 INCORPORA OS CONVENIO 172-23 173-23 178-23 E ALTERA O RICMS-RR 1.pdf"
+   "bytes": 151613,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2024/DECRETO 35.562-24 INCORPORA OS CONVENIO 172-23 173-23 178-23 E ALTERA O RICMS-RR 1.pdf",
+   "sha": "00bdb775c675a222cf586b75e342d2d526b28e43f1c6a20787af941fec606813",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2024/DVU2XY 7.PDF"
+   "bytes": 222924,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2024/DVU2XY 7.PDF",
+   "sha": "ad7fe1e7a814e53d3d282ce6c79719c6b1b9f493bff7ed315427bc0154e142ee",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2025/DECRETO 37.319_2025 ALTERA O RICIMS E O DECRETO 33.729_2022.pdf"
+   "bytes": 483699,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2025/DECRETO 37.319_2025 ALTERA O RICIMS E O DECRETO 33.729_2022.pdf",
+   "sha": "a2058e3c06428582b5faec8b9c45b9b893ee860243f111e96a17f3aaaad77f34",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2026/DECRETO 39.893-26 ALTERA O RICMS - CREDITO PRESUMIDO DISESEL E LEI 215-98.pdf"
+   "bytes": 189952,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2026/DECRETO 39.893-26 ALTERA O RICMS - CREDITO PRESUMIDO DISESEL E LEI 215-98.pdf",
+   "sha": "8e3e887f2859629af308749c7bdd9b742683c5fefd6ec0e4aa97ca5a02a1efc0",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2026/DECRETO 41.572-26 ALTERA O RICMS - Art.s 57, 60 e 62.pdf"
+   "bytes": 387002,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2026/DECRETO 41.572-26 ALTERA O RICMS - Art.s 57, 60 e 62.pdf",
+   "sha": "a074f198c76ae9077f959306b9ba8da6901fe861051c7499d5f30a511236c4d4",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2026/DECRETO N 39.825-E DE 13 DE JANEIRO DE 2026 Altera o RICMS.pdf"
+   "bytes": 411193,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2026/DECRETO N 39.825-E DE 13 DE JANEIRO DE 2026 Altera o RICMS.pdf",
+   "sha": "db0f58705000fdca481d0d7da65dff60421c8512eb63fe0956c9714971a227f6",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/04 - ANEXO I DO RICMS - ISEN ES E REDU ES DE BASE DE CALCULO/Anexo I/REGULAMENTO DE ICMS - ANEXO - ATUALIZADO ATE JUNHO 2021.pdf"
+   "bytes": 7060281,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/04 - ANEXO I DO RICMS - ISEN ES E REDU ES DE BASE DE CALCULO/Anexo I/REGULAMENTO DE ICMS - ANEXO - ATUALIZADO ATE JUNHO 2021.pdf",
+   "sha": "898183fb9a4630675300a3305691ae541dec505ec4b4c3bb06b2d48eb67156e2",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/05 - DEMAIS ANEXOS DO REGULAMENTO/01 - ANEXO II/NOTA FISCAL SIMPLIFICADA DE PRODUTOR RURAL ATUALIZADA.pdf"
+   "bytes": 168752,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/05 - DEMAIS ANEXOS DO REGULAMENTO/01 - ANEXO II/NOTA FISCAL SIMPLIFICADA DE PRODUTOR RURAL ATUALIZADA.pdf",
+   "sha": "ecb9f0bafaab8239aac87a16a9783b39b2cd6edbc67c08b1cd2480465fc4719b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2009/Lei Complementar n 149 de 15.10.09.pdf"
+   "bytes": 100234,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2009/Lei Complementar n 149 de 15.10.09.pdf",
+   "sha": "c38323d098b15b7f4f7cc78bf3e73b5b86a181543a7017aa3eeb7992e47246da",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2010/Lei Complementar n 173 de 27.12.10.pdf"
+   "bytes": 72839,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2010/Lei Complementar n 173 de 27.12.10.pdf",
+   "sha": "0c97d6399920c0fc4e5b4a8a7b1fcac6eb289a5005d572b7b94ee36b854305e5",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2012/Lei Complementar n 193 de 17.01.12.pdf"
+   "bytes": 300763,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2012/Lei Complementar n 193 de 17.01.12.pdf",
+   "sha": "18f5b05d80c578004d835bcfc6fceb05c73e1303da755ec0eff714e483bc8ff7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2013/Lei_Complementar_n_218.pdf"
+   "bytes": 914373,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2013/Lei_Complementar_n_218.pdf",
+   "sha": "6423d79f619e56a7039490464c3f9cbe4fea88928f16ddea3f739c092414f048",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2013/Lei_Complementar_n_219.pdf"
+   "bytes": 1655374,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2013/Lei_Complementar_n_219.pdf",
+   "sha": "7390d3442a4b92c6b71930b73da7c192ef79ecd81c22f320fa9381060104f85c",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2013/Lei_Complementar_n_220.pdf"
+   "bytes": 934336,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2013/Lei_Complementar_n_220.pdf",
+   "sha": "d118a02ea1541052bcf06c31db7a2caa4c327d3d087f44c2f0f56978e4518a4d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_221.pdf"
+   "bytes": 5792881,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_221.pdf",
+   "sha": "d208f019373949e13218f018fa14ef34d205c0a20ec12ba4cc272deed92fc34a",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_222.pdf"
+   "bytes": 512326,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_222.pdf",
+   "sha": "3b16aeb8ee093724f7204b4544d1d35ed837afc048713f9c06e19cb671b6117b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_223.pdf"
+   "bytes": 1471188,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_223.pdf",
+   "sha": "1538b4edd0bb859ca4731fd85d6d13c11f971595b209d557977216da0357a1f4",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_224.pdf"
+   "bytes": 607009,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_224.pdf",
+   "sha": "a7e676ffbdf2bce54ace501974943b4763455c8353e22edfffc8073b90ffa9c5",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_225.pdf"
+   "bytes": 2566025,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_225.pdf",
+   "sha": "d99da4804548a960401a7e8b6825f71aba22b40b2236a49810278c4dc97633fb",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_226.pdf"
+   "bytes": 2501984,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_226.pdf",
+   "sha": "1545d9694d93fe15a1550a0a8574ddbf191821d13316fa43ea23fcf4b81049af",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_227.pdf"
+   "bytes": 6063004,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_227.pdf",
+   "sha": "e66bd9136774b44141aef06085b11661211de44b0b0028cf9891da247273c254",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_228.pdf"
+   "bytes": 154386,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_228.pdf",
+   "sha": "46faade0f254a1d801fcf8f259ab16982c9be524c68023a262969fe8aae8ca02",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_230.pdf"
+   "bytes": 149201,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_230.pdf",
+   "sha": "635914215c2679bb39756635cda75246fd98ff38bdb62d51d42ec61b3e87d872",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_231.pdf"
+   "bytes": 260957,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2014/Lei_Complementar_n_231.pdf",
+   "sha": "ff97afac1134af6c9df33f9553ba4b8fbcc2eefe5d407a2f650a866016926738",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_232.pdf"
+   "bytes": 79452,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_232.pdf",
+   "sha": "1597f30466f21e63f67e163079192644c76967b120cdf53c81b1a74adce65989",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_233_de_09.12.15.pdf"
+   "bytes": 280227,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_233_de_09.12.15.pdf",
+   "sha": "96d24161105eb82798b04c8be219fe35d3a516ff4fb6b14912d63432e9bc2256",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_234_de_28.01.15.pdf"
+   "bytes": 990137,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_234_de_28.01.15.pdf",
+   "sha": "208f45fd9fad0596873192a926f34b18a344702f3ef0fbf5bc513892535fe832",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_236_de_11_de_fevereiro_de_2015.pdf"
+   "bytes": 415842,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_236_de_11_de_fevereiro_de_2015.pdf",
+   "sha": "b122a9957304da214f05c365b6e390e1e31f5913058c5f83d3eb8258c5f37723",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_237_de_13_fevereiro_de_2015.pdf"
+   "bytes": 873887,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_237_de_13_fevereiro_de_2015.pdf",
+   "sha": "0b8bebdfa283b795ff0821b6e05b87a5599f7050a1f9ea30980f2040adb60fb2",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_238_de_16_de_abril_de_2015_Cdigo_de_Organizao_Judiciria.pdf"
+   "bytes": 276732,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_238_de_16_de_abril_de_2015_Cdigo_de_Organizao_Judiciria.pdf",
+   "sha": "c64cff16f4d058009e8b565492d17dba7cd6e9cdfa1a51c66d8864c2df101296",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_239_de_16.07.15_-_FUNDALEGIS.pdf"
+   "bytes": 89328,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_Complementar_n_239_de_16.07.15_-_FUNDALEGIS.pdf",
+   "sha": "1fa5941e19299cb4c3d7b4fc7eb807383da8fd1ccd2998ac246660e9b4922232",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_complementar_n_235_de_11_de_fevereiro_de_2015.pdf"
+   "bytes": 267418,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2015/Lei_complementar_n_235_de_11_de_fevereiro_de_2015.pdf",
+   "sha": "79402339b274b6f5f4cb479e614918e8617c0a9ba0f556800887704a312202b4",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_240_de_22.03.16_Altera_e_acresce_dispositivos_normativos_na_Lei_Complementar_n_239_de_15_de_setembro_de_2011_FUNDALEGIS.pdf"
+   "bytes": 159934,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_240_de_22.03.16_Altera_e_acresce_dispositivos_normativos_na_Lei_Complementar_n_239_de_15_de_setembro_de_2011_FUNDALEGIS.pdf",
+   "sha": "468b863f37fc126b20ccbcb9cb920e3dcffe4afb8829acdcd6d5c89ad049f509",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_241_de_15.01.16_Amplia_o_nmero_de_vagas_em_cargos_de_provimento_efetivo_e_comissionado_do_Poder_judicirio_do_Estado_de_Roraima.pdf"
+   "bytes": 604507,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_241_de_15.01.16_Amplia_o_nmero_de_vagas_em_cargos_de_provimento_efetivo_e_comissionado_do_Poder_judicirio_do_Estado_de_Roraima.pdf",
+   "sha": "a50916e1e672cb9c4eb0d9ab40a2b3b9201116cc1a74900b7779be6fe1c02feb",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_242_de_06.05.16_Dispe_sobre_a_reviso_dos_vencimentos_dos_servidores_do_Poder_Judicirio.pdf"
+   "bytes": 562432,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_242_de_06.05.16_Dispe_sobre_a_reviso_dos_vencimentos_dos_servidores_do_Poder_Judicirio.pdf",
+   "sha": "18d7858202948aa65feb104f3719dd8bdc30c8fc5b77bba2b0724d53005f2509",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_243_de_19.05.16_Dispe_sobre_a_utilizao_da_parcela_de_depsitos_judiciais_e_administrativos_para_pagamento_de_prectorios.pdf"
+   "bytes": 569877,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_243_de_19.05.16_Dispe_sobre_a_utilizao_da_parcela_de_depsitos_judiciais_e_administrativos_para_pagamento_de_prectorios.pdf",
+   "sha": "dea41c250327b0fbeee04d9e76ca0a26023c69f3fad06802b32a4804c881f7da",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_244_de_19.05.16_Dispe_sobre_a_alterao_da_Lei_Complementar_n_198_de_03_de_agosto_de_2012_Bolsa_Universitria.pdf"
+   "bytes": 361618,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_244_de_19.05.16_Dispe_sobre_a_alterao_da_Lei_Complementar_n_198_de_03_de_agosto_de_2012_Bolsa_Universitria.pdf",
+   "sha": "b09ff1df0cbfcacbbc968001609fbfd0cb9dbb96fadce87b1ef0d8f4d4434d11",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_245_de_10.06.16_Cria_o_Reequipamento_do_Corpo_de_Bombeiro_FREBOM.pdf"
+   "bytes": 1419174,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_245_de_10.06.16_Cria_o_Reequipamento_do_Corpo_de_Bombeiro_FREBOM.pdf",
+   "sha": "a3fa7bf28f7c45481e21763a0f1993fe895ad726f51d3214466ee03c3e70f4d3",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_246_de_30.06.16.pdf"
+   "bytes": 369606,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_246_de_30.06.16.pdf",
+   "sha": "194249477c83e00afa2498ff7f18f6d99e9c9dba7e9bb4a7b338537e706c9900",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_247_de_23.11.16.pdf"
+   "bytes": 277049,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_247_de_23.11.16.pdf",
+   "sha": "f0a09bc1cd86c3e4172a1276ffbd7575edcd0f5873664313e1c72c1f82628764",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_248_de_01.12.16.pdf"
+   "bytes": 113182,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_248_de_01.12.16.pdf",
+   "sha": "0298adbccb1862518d2a25df8c8265d365ad2a22c2399a6e10dae9981d4b5438",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_249_de_15.12.16.pdf"
+   "bytes": 249379,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS COMPLEMENTARES/2016/Lei_Complementar_n_249_de_15.12.16.pdf",
+   "sha": "5a606485dbdf18aa2c20a07aed5b8badb8b870383319fca64ff6951287b10d43",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/1994/Lei n 072 ATUALIZADA - Disp e sobre a organiza o estrutura e compet ncia do Contencioso Administrativo Fiscal - outubro 2025.pdf"
+   "bytes": 747203,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/1994/Lei n 072 ATUALIZADA - Disp e sobre a organiza o estrutura e compet ncia do Contencioso Administrativo Fiscal - outubro 2025.pdf",
+   "sha": "7dd3cd5f4303e5477d5a5380765c6b139a4937e977ba22aea813599fdbe1d702",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/1998/Lei n 215-98 ATUALIZADA AT A 1.630 DE 18.01.2022 - atualizada.pdf"
+   "bytes": 454402,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/1998/Lei n 215-98 ATUALIZADA AT A 1.630 DE 18.01.2022 - atualizada.pdf",
+   "sha": "4dcee34c8140ba25b25babf0b94a267e1e3288b5e8e38670f6c92d756f68ad67",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2007/Lei n 631 de 28.12.07 - Altera o padr o de refer ncia inicial dos cargos de arquiteto engenheiro geografo e geologo.pdf"
+   "bytes": 221651,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2007/Lei n 631 de 28.12.07 - Altera o padr o de refer ncia inicial dos cargos de arquiteto engenheiro geografo e geologo.pdf",
+   "sha": "ac37dd528eb8927c35ba92efc49236eb48a70c353e545bb3866e489d75e7d2b1",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 633 de 07.01.08 - Dispoe sobre o Plano PlurianualPP para o quadrienio 2008-2011.pdf"
+   "bytes": 318597,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 633 de 07.01.08 - Dispoe sobre o Plano PlurianualPP para o quadrienio 2008-2011.pdf",
+   "sha": "594cd9fc4cfaa10cca6d343ac420c5221f75052b6f743e80f77ae9aa13101778",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 635 de 14.01.08 - Estime a receita fixa a despesa do Estado para exercicio de 2008.pdf"
+   "bytes": 327535,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 635 de 14.01.08 - Estime a receita fixa a despesa do Estado para exercicio de 2008.pdf",
+   "sha": "c9c3dea0a186ae5e153014654dfd1424a844f686c594518f3e22847e819900d9",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 640 de 11.03.08 - Cria cargos comissionados e fun es de confiaca da casa CIVIL.pdf"
+   "bytes": 213346,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 640 de 11.03.08 - Cria cargos comissionados e fun es de confiaca da casa CIVIL.pdf",
+   "sha": "61c32de63f50bd71a2d61beed6810a324398ef0359d11c6bf814f9e64bbea73a",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 646 de 08.04.08 - Altera o anexo unico da lei n 577 de 29.12.06.pdf"
+   "bytes": 212169,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 646 de 08.04.08 - Altera o anexo unico da lei n 577 de 29.12.06.pdf",
+   "sha": "d6f8f94a3cf172e59054115f2dcac14ac5a2289958d0d88072d37f2cfad9ef34",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 647 de 08.04.08 - Altera os valores do cargo Analista Ambiental.pdf"
+   "bytes": 222501,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 647 de 08.04.08 - Altera os valores do cargo Analista Ambiental.pdf",
+   "sha": "ba771c54170d450360668ef20fda26ce0141d29fe60c13fbfe50eca1da601c34",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 648 de 08.04.08 - Altera o padrao inicial dos cargos Tecnico Agropecuaria Zootecnista e Medico Veterinario.pdf"
+   "bytes": 223679,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 648 de 08.04.08 - Altera o padrao inicial dos cargos Tecnico Agropecuaria Zootecnista e Medico Veterinario.pdf",
+   "sha": "ceee90356914c9b1efb0c0bb4c4fa35d1f6e725fc3807e16d938d9df9301888a",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 650 de 08.04.08 - Altera o anexo II da lei n 392-03.pdf"
+   "bytes": 225782,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 650 de 08.04.08 - Altera o anexo II da lei n 392-03.pdf",
+   "sha": "5ead2daf1b75ed6e62e2761c65f48966d396adbfaa15207438c30f5f4c73b683",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 665 de 17.04.08 - Altera art. 20 acresce os arts 23-a e art. 30 da lei n 508-05.pdf"
+   "bytes": 324908,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 665 de 17.04.08 - Altera art. 20 acresce os arts 23-a e art. 30 da lei n 508-05.pdf",
+   "sha": "2486d8a85a0243c3b9fbdef20bc7c29a2db9ba6b98711e7ec049462d83567568",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 667 de 30.04.08 - Dispoe sobre a autorizacao de concessao de ganhos adicionais do FUNDEB.pdf"
+   "bytes": 213583,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2008/Lei n 667 de 30.04.08 - Dispoe sobre a autorizacao de concessao de ganhos adicionais do FUNDEB.pdf",
+   "sha": "2e973dcb2a21c03e8c0148e088448538b77d12fc41b92a315f742ad91fbd9381",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_918_de_23.07.13.pdf"
+   "bytes": 19931,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_918_de_23.07.13.pdf",
+   "sha": "ac794b6274a444ef4b23193a21d93ca6c55f1cad343dc5e2c5763b9a57ce7877",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_920_de_30.07.13.pdf"
+   "bytes": 1609563,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_920_de_30.07.13.pdf",
+   "sha": "b923f8966ee7bd01bee445d110d795337fd8992cea93f80d650731ef61a34e04",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_921_de_08.08.13.pdf"
+   "bytes": 35091,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_921_de_08.08.13.pdf",
+   "sha": "b0ebd93fac5ccd0c4176bbd7585eca5a5fa1378a8f7a7df1688571ab98ab3ca8",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_924_de_13.09.13.pdf"
+   "bytes": 1579458,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_924_de_13.09.13.pdf",
+   "sha": "2d9d6c2e37c019205f3f990c6855eeaa01a56014cca5b200e67ad2f15f6d33b9",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_925_de_13.09.13.pdf"
+   "bytes": 1819046,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_925_de_13.09.13.pdf",
+   "sha": "47107c5cede44c6644f08a4e01496f290a4c19f2d2f1f87708edd5bd12abb3fb",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_926_de_17.09.13.pdf"
+   "bytes": 213232,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_926_de_17.09.13.pdf",
+   "sha": "c21d4c4240301f0a738138d60ed4ac8345d05ade35a388a075fe81add3dd4f9e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_927_de_17.09.13.pdf"
+   "bytes": 43883,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_927_de_17.09.13.pdf",
+   "sha": "821bc047fb303cdfa92e7f1f83937483134b0e28838c41c8186d64b6475bbf74",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_928_de_18.09.13.pdf"
+   "bytes": 55236,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_928_de_18.09.13.pdf",
+   "sha": "456abd4244bf6fcfcf9f9ff9d72fe2be7bb8d6705af244467d00cbd2a9cde2b0",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_929_de_26.09.13.pdf"
+   "bytes": 105734,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_929_de_26.09.13.pdf",
+   "sha": "2f1795bea4772fa801e9a4fed769f7ee36c497cc73f3d4e825c41f30d7e709e1",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_930.pdf"
+   "bytes": 1006117,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_930.pdf",
+   "sha": "0d3d8b06e44036f3dc64b0a5c10e04b709c31e1ae7dce213fa10288ebf8a1616",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_931.pdf"
+   "bytes": 181408,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_931.pdf",
+   "sha": "a6e18745ebabec015551670cfc350b30c8ad54fd22432d77ded4b82653233b4f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_932.pdf"
+   "bytes": 514774,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_932.pdf",
+   "sha": "8c171418c8e93eb1ace3cc1a7e1f237d2cf1f7923dcbbf0ebe9734f1e954896f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_933.pdf"
+   "bytes": 1316804,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_933.pdf",
+   "sha": "6d7c0a6c21713145fdc3bb553351888f2bc6e3a39ee493c190fa638d5bedaa24",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_934.pdf"
+   "bytes": 186666,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_934.pdf",
+   "sha": "bcdd0f9e65eb402b4b59d21f4db0108011700746679759b1275b7a08379fd297",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_936.pdf"
+   "bytes": 1291919,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_936.pdf",
+   "sha": "243633b9a0370f2edba764d39bb4c54f10fdb6d001d9146460ba97a6151c4201",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_937.pdf"
+   "bytes": 268249,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_937.pdf",
+   "sha": "7ca38bde4e9d584aa53b2e087d9feee4497699554438b0ae3652b6ab1b1592c3",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_938.pdf"
+   "bytes": 24204875,
+   "checked": "2026-12-13",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_938.pdf",
+   "sha": "4510e2b4b3f2ff751628de4427b2654e2ac06facc4065fc924c66912ca06641f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_939.pdf"
+   "bytes": 207814,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_939.pdf",
+   "sha": "8a66d5602adf58458bcbac0dd4b8dff052ecf98878c56cd2e66ea4f934175607",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_940.pdf"
+   "bytes": 406651,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_940.pdf",
+   "sha": "830aefbcfdce5a424f9ac0167c8f7c753175fd3991bb8547ab208dcd7ea2383d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_941.pdf"
+   "bytes": 283997,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_941.pdf",
+   "sha": "897e8383324dba43d26db84bf815c1915d5fafce4fa4c723ab8ad519c2426966",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_942.pdf"
+   "bytes": 869130,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_942.pdf",
+   "sha": "776742649b6a65e2472beff2c1bd0dfa45f779921bd9a991470ff83ce4c6d0e5",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_943.pdf"
+   "bytes": 590542,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_943.pdf",
+   "sha": "6e16a3398f60ccd7dd00df2997b5916da939acb042688743694cc7b232943c49",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_944.pdf"
+   "bytes": 6652599,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_944.pdf",
+   "sha": "21b799b6f39d84fa3b18634d4c593f7b75e261b78ba41e23d8af70384c577d0b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_945.pdf"
+   "bytes": 232037,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_945.pdf",
+   "sha": "44d83777693ce5e5110f5c40398bfd8e568cc23ccc1f1cd6c7f3846e9546a4fd",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_946.pdf"
+   "bytes": 483547,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2013/Lei_n_946.pdf",
+   "sha": "d404ab8c87287ac58cb64cde2ce98f6fe28f6c442af24d713cb59c927cf98752",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_947.pdf"
+   "bytes": 665395,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_947.pdf",
+   "sha": "9078b67ae0f3f0ae08c22daa826dfabd915c57741ae32e71dc37c06d8c2fac3c",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_948.pdf"
+   "bytes": 14556620,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_948.pdf",
+   "sha": "e696a437fa81659fd6f9e23b161bc44d8c9c7623606a22185aad0a97562a281b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_949.pdf"
+   "bytes": 6828782,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2014/Lei_n_949.pdf",
+   "sha": "0a467be03cd4ecd377c881734509eb4e808c3dca86b7fdea0c454df9527de7fc",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
@@ -3402,25 +4250,60 @@
    "status": "texto"
   },
   {
-   "path": "03 - NORMAS RECENTES/Portaria 852-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024 Anexo.pdf"
+   "bytes": 861138,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Portaria 852-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024 Anexo.pdf",
+   "sha": "4ced542b5afd4c7b33d5136486bbfe50873353d306c38f1bbaa56ccb68189566",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "03 - NORMAS RECENTES/Portaria Conjunta 1-25 Altera a Portaria Conjunta n 7_2024 CALENDARIO DO IPVA 2025.pdf"
+   "bytes": 646165,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Portaria Conjunta 1-25 Altera a Portaria Conjunta n 7_2024 CALENDARIO DO IPVA 2025.pdf",
+   "sha": "4974800c9b1e996b66298ec2ccbaf39627ca2dec087f0d971a8f047ab4eae76f",
+   "status": "texto"
   },
   {
    "path": "03 - NORMAS RECENTES/Portaria Conjunta 1-25 Altera a Portaria Conjunta n 7_2024 CALENDÁRIO DO IPVA 2025.pdf"
   },
   {
-   "path": "03 - NORMAS RECENTES/Portaria n 1224-25 UFERR 2026 - VALOR 540 57.pdf"
+   "bytes": 632960,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/Portaria n 1224-25 UFERR 2026 - VALOR 540 57.pdf",
+   "sha": "2fe7b70fc16dc7d057bd9d4b12c57528df158159500848acfa1b22289a3bacab",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "03 - NORMAS RECENTES/REFIS - 2021/DECRETO 29.821-21 REULAMENTA LEI 1446-20 INSTITUI PROGRAMA RECUPERA O DE CR DITOS TRIBUT RIOS.pdf"
+   "bytes": 190769,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/REFIS - 2021/DECRETO 29.821-21 REULAMENTA LEI 1446-20 INSTITUI PROGRAMA RECUPERA O DE CR DITOS TRIBUT RIOS.pdf",
+   "sha": "dc4fffa19226d08ff6ed762e12e82b28781ec33a69a8f9e93c1e24c907625a78",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "03 - NORMAS RECENTES/REFIS - 2021/LEI 1446-2020 Institui Programa de Recupera o de Cr ditos Tribut rios REFIS.pdf"
+   "bytes": 524409,
+   "checked": "2026-12-13",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS RECENTES/REFIS - 2021/LEI 1446-2020 Institui Programa de Recupera o de Cr ditos Tribut rios REFIS.pdf",
+   "sha": "bc87be37bd254e77809aae38279050a09fcbfc73da091b889a3e24c4a59b43a7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
@@ -4104,6 +4987,6 @@
   }
  ],
  "folders": 813,
- "pending": 694,
+ "pending": 576,
  "version": 1
 }
