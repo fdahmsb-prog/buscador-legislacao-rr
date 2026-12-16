@@ -36,6 +36,7 @@
   "23",
   "24",
   "25",
+  "26",
   "27",
   "28",
   "29",
@@ -71,6 +72,7 @@
   "4d",
   "4e",
   "4f",
+  "50",
   "52",
   "53",
   "54",
@@ -130,12 +132,15 @@
   "8e",
   "8f",
   "90",
+  "92",
   "93",
   "94",
   "96",
   "97",
+  "98",
   "99",
   "9a",
+  "9b",
   "9c",
   "a0",
   "a2",
@@ -184,12 +189,14 @@
   "d5",
   "d6",
   "d9",
+  "da",
   "db",
   "dc",
   "dd",
   "de",
   "df",
   "e0",
+  "e1",
   "e2",
   "e5",
   "e6",
@@ -4104,483 +4111,1323 @@
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 1.983_24 Altera a Lei 059_93 isen o de IPVA para autom veis el tricos h bridos h bridos plug-in e a hidrog nio..pdf"
+   "bytes": 82905,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 1.983_24 Altera a Lei 059_93 isen o de IPVA para autom veis el tricos h bridos h bridos plug-in e a hidrog nio..pdf",
+   "sha": "c6a1a2b882c342d1c5b847fba4a6150eb7a2950a830262e5ad58c3af0fbd5ae1",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 2.012_24 Dispoe redu o de base de calculo do ICMS de Importacao Convenio ICMS 81_23.pdf"
+   "bytes": 674391,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 2.012_24 Dispoe redu o de base de calculo do ICMS de Importacao Convenio ICMS 81_23.pdf",
+   "sha": "b4b5e82d9c7181783f7670b85330476850bb2efaacd8db1a47a0869a425a7c12",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 2.016_24 Incorpora legisla o tribut ria estadual o Conv nio ICMS n 226 de 21.12.23 do CONFAZ.pdf"
+   "bytes": 283662,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 2.016_24 Incorpora legisla o tribut ria estadual o Conv nio ICMS n 226 de 21.12.23 do CONFAZ.pdf",
+   "sha": "1a14e146f505d24c850a5a7a63e348f9cb9a73a32ab6f1c267bc98a8ce068270",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 2.091_24 Incorpora os Conv nos ICMS 22_23 27_23 e 28_23.pdf"
+   "bytes": 691878,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 2.091_24 Incorpora os Conv nos ICMS 22_23 27_23 e 28_23.pdf",
+   "sha": "be19f4c99a178b81230c6dc14bb29bb4d918c55e561ec4aba23634d4a0f02334",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 2.092_24 Concede Cr dito Presumido combustiveis Energia Conv nio ICMS 199_22.pdf"
+   "bytes": 692100,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 2.092_24 Concede Cr dito Presumido combustiveis Energia Conv nio ICMS 199_22.pdf",
+   "sha": "53eec47678bc56cca9aa8d7c3ddac83b17bfb0dc395a7bec994efeceecb15381",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 2.093_24 Incorpora o Conv nio ICMS n 143_24 e Altera a Lei n 2.012_24.pdf"
+   "bytes": 690119,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 2.093_24 Incorpora o Conv nio ICMS n 143_24 e Altera a Lei n 2.012_24.pdf",
+   "sha": "5de4ef02f6fa550f2e9c528bd606d3b9c0810ef13f13d0ca979e6dc60e6e9329",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2025/Lei n 2.192_25 Revoga a Lei n 1.187_17 Parcelamento de Tributos Estaduais.pdf"
+   "bytes": 688974,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2025/Lei n 2.192_25 Revoga a Lei n 1.187_17 Parcelamento de Tributos Estaduais.pdf",
+   "sha": "e50a8504843c0f64f26860cda8fabe290dfc6cc3ba4e22fe4ddbcef9ba184d5e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/1995/DECRETO 1083-95 REGULAMENTO DO IPVA - atualizado at dezembro 2025.pdf"
+   "bytes": 272933,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/1995/DECRETO 1083-95 REGULAMENTO DO IPVA - atualizado at dezembro 2025.pdf",
+   "sha": "3514b1729b16fe2d95498663801d3dc41d9398bf461f2e954d5064b53769c9fd",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2000/DECRETO 3.695-00 - Altera o Decreto n 3.333-98 que regulamenta as taxas estaduais.pdf"
+   "bytes": 3272525,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2000/DECRETO 3.695-00 - Altera o Decreto n 3.333-98 que regulamenta as taxas estaduais.pdf",
+   "sha": "1c0c1248dde41af070975e6fa474fd9d14623e028d20a974e6d31e128fd21947",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2007/DECRETO 8.335-07 ANEXO UNICO NOTA FISCAL SIMPLIFICADA DE PRODUTOR RURAL.pdf"
+   "bytes": 168752,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2007/DECRETO 8.335-07 ANEXO UNICO NOTA FISCAL SIMPLIFICADA DE PRODUTOR RURAL.pdf",
+   "sha": "ecb9f0bafaab8239aac87a16a9783b39b2cd6edbc67c08b1cd2480465fc4719b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2014/DECRETO 17.581-14 DISPOE SOBRE A DENUNCIA DO PROTOCOLO ICMS 21-11.pdf"
+   "bytes": 243796,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2014/DECRETO 17.581-14 DISPOE SOBRE A DENUNCIA DO PROTOCOLO ICMS 21-11.pdf",
+   "sha": "0324ad1c41733f646fe4757c408c01e0e8ae7f22c1b06ac4040286bea492e41a",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2014/DECRETO 17.582-14 Divulga e incorpora legisla o tribut ria estadual Conv nios Protocolo e Ajustes.pdf"
+   "bytes": 2267193,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2014/DECRETO 17.582-14 Divulga e incorpora legisla o tribut ria estadual Conv nios Protocolo e Ajustes.pdf",
+   "sha": "4d3756948b5d114a647201d9171dd32ad94c3e8bba5863ac3aed7c41ce4daebf",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2018/DECRETO 24.852-18 REGULAMENTA A LEI 1.178-17 DO CONVENIO ICMS 73-16- QAV 3.pdf"
+   "bytes": 354024,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2018/DECRETO 24.852-18 REGULAMENTA A LEI 1.178-17 DO CONVENIO ICMS 73-16- QAV 3.pdf",
+   "sha": "503f86b3b9ddb196230a0ca84df9bbf234eb351229c5a0d551474d013c96e9a3",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2020/DECRETO 29.347-20 REGULAMENTA A LEI 1293-18 - IPVA DOEN AS - REVOGADO PELO DECRETO 37.132-2024.pdf"
+   "bytes": 381210,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2020/DECRETO 29.347-20 REGULAMENTA A LEI 1293-18 - IPVA DOEN AS - REVOGADO PELO DECRETO 37.132-2024.pdf",
+   "sha": "2647f73e66c858d563a1d9d67acb22d9a488406e80e9c0b85ee25dbe38ea16fa",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2020/DECRETO 29.748-20 ALTERA O O RICMS - ART 914 UFERR.pdf"
+   "bytes": 240948,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2020/DECRETO 29.748-20 ALTERA O O RICMS - ART 914 UFERR.pdf",
+   "sha": "42eeeb18a5971a6783a02ceeac044061bd1296df8a3ee946ca88adb896de2932",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2020/DECRETO 29.802-20 Incorpora Legisla o Estadual Conv nios Ajustes e Protocolos relativos ao ICMS - CONFAZ.pdf"
+   "bytes": 224589,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2020/DECRETO 29.802-20 Incorpora Legisla o Estadual Conv nios Ajustes e Protocolos relativos ao ICMS - CONFAZ.pdf",
+   "sha": "3fee2fd33f427cf46d4cad57eee824af715f53698026e597bf4e029cd943063e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2020/DECRETO 29.821-21 REULAMENTA LEI 1446-20 INSTITUI PROGRAMA RECUPERA O DE CR DITOS TRIBUT RIOS.pdf"
+   "bytes": 190769,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2020/DECRETO 29.821-21 REULAMENTA LEI 1446-20 INSTITUI PROGRAMA RECUPERA O DE CR DITOS TRIBUT RIOS.pdf",
+   "sha": "dc4fffa19226d08ff6ed762e12e82b28781ec33a69a8f9e93c1e24c907625a78",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 29.821-21 REULAMENTA LEI 1446-20 INSTITUI PROGRAMA RECUPERA O DE CR DITOS TRIBUT RIOS.pdf"
+   "bytes": 190769,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 29.821-21 REULAMENTA LEI 1446-20 INSTITUI PROGRAMA RECUPERA O DE CR DITOS TRIBUT RIOS.pdf",
+   "sha": "dc4fffa19226d08ff6ed762e12e82b28781ec33a69a8f9e93c1e24c907625a78",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 30.102-21 REGULAMENTA A LEI 1.456-21 REFIS DO IPVA.pdf"
+   "bytes": 685042,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 30.102-21 REGULAMENTA A LEI 1.456-21 REFIS DO IPVA.pdf",
+   "sha": "eb2c3944fb99c74b9a86ba1a78b4183453c1bc55b834d683a0b7b1f75d9f32de",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 30.103-21 PRORROGA O DO DECRETO 29.821-21 REFIS ICMS.pdf"
+   "bytes": 675069,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 30.103-21 PRORROGA O DO DECRETO 29.821-21 REFIS ICMS.pdf",
+   "sha": "6c07d483629141691b82091c1fa805f4231f66c01c74b73f3469c2ed544b955f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 30.613-21 PRORROGA O DO DECRETO 30.102-21 - REFIS IPVA 2021.pdf"
+   "bytes": 182191,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 30.613-21 PRORROGA O DO DECRETO 30.102-21 - REFIS IPVA 2021.pdf",
+   "sha": "bcdf0120a1b62e939f080c199b2450663fb07a4672fa6e24cf23882f97c64cdd",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 30.662-21 ALTERA O DECRETO N 24.852-18 REGULAMENTA LEI 1.178-17 DO CONVENIO ICMS 73-16- QAV.pdf"
+   "bytes": 192818,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 30.662-21 ALTERA O DECRETO N 24.852-18 REGULAMENTA LEI 1.178-17 DO CONVENIO ICMS 73-16- QAV.pdf",
+   "sha": "28bd9d8940ab9fdac1925ef0a9725e472695b78a953eb538fcfbce0c82b09f59",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 30.663-21 APROVA O REGULAMENTO DA LEI 1.458-21 INCENTIVOS TRIBUT RIOS.pdf"
+   "bytes": 301999,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO 30.663-21 APROVA O REGULAMENTO DA LEI 1.458-21 INCENTIVOS TRIBUT RIOS.pdf",
+   "sha": "0139c042113f39831354b9c69ed9ac32b6d874de04f1edd06bc2060136581e74",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO N 30.237-21 ALTERA O RICMS Art. 4 3 A e B e 704-Q.pdf"
+   "bytes": 182625,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO N 30.237-21 ALTERA O RICMS Art. 4 3 A e B e 704-Q.pdf",
+   "sha": "575c3640113e4178d9875a71dd32258f4942215eb5a98c53ac6cf4bc4330e287",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO N 30.363-21 Prorroga o prazo de beneficios fiscais e altera o anexo I do RICMS. SEI_22101.002678_2021.64.pdf"
+   "bytes": 183370,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2021/DECRETO N 30.363-21 Prorroga o prazo de beneficios fiscais e altera o anexo I do RICMS. SEI_22101.002678_2021.64.pdf",
+   "sha": "398603700c74f654859b405e719e7035dd2629c63f94dcf4f49f47085d707abd",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/DECRETO 33.729_22 CREDITO OUTORGADO DE ICMS - ETANOL - ALTERADO PELO DECRETO 37.319-25.pdf"
+   "bytes": 138178,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/DECRETO 33.729_22 CREDITO OUTORGADO DE ICMS - ETANOL - ALTERADO PELO DECRETO 37.319-25.pdf",
+   "sha": "0a849c12e89d193977766a37f17428483dc6645b631e8353565729ca96b578da",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/Decreto 32.806-22 Altera o Regulamento do ICMS Art. 46 combust veis e telecomunica es.pdf"
+   "bytes": 241217,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/Decreto 32.806-22 Altera o Regulamento do ICMS Art. 46 combust veis e telecomunica es.pdf",
+   "sha": "1d003d4450774fa5c9a836241ed65552c68929bf5cf6cee151efc6e06c9c6f04",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/Decreto 33.611_22 Regulamenta a Lei nº 1.545-21 Incentivos Fiscais Projetos Culturiais de Roraima - Alterado pelo Decreto nº 38.525-25.pdf"
+   "bytes": 409052,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/Decreto 33.611_22 Regulamenta a Lei nº 1.545-21 Incentivos Fiscais Projetos Culturiais de Roraima - Alterado pelo Decreto nº 38.525-25.pdf",
+   "sha": "1e65413321f4a33af8e10623c6cd88985154780238a9ff9e20dc4f21c551b6a8",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/Decreto 33.788-22 Altera o Art. 124 do Regulamento do ICMS.pdf"
+   "bytes": 64598,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/Decreto 33.788-22 Altera o Art. 124 do Regulamento do ICMS.pdf",
+   "sha": "86f3debf80d3c6f2532644958e58632ce9e22dc9f28f5bbae4771dad711003b3",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/Decreto n 32.121-22 Altera o RICMS - Art. 619.pdf"
+   "bytes": 185998,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/Decreto n 32.121-22 Altera o RICMS - Art. 619.pdf",
+   "sha": "e2fb17bd25c82434647d08a3d4cea8016a467a8a23d4c4c12334db32f97eadb5",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/Decreto n 33.729-22 CR DITO OUTORGADO DE ICMS - ETANOL.pdf"
+   "bytes": 721129,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2022/Decreto n 33.729-22 CR DITO OUTORGADO DE ICMS - ETANOL.pdf",
+   "sha": "c23b00776a08d99ca7fe55544c0dc013f025a0ccacaaadb5d4784e78cebdd71f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/DECRETO 34.699-23 ALTERA O ANEXO I DO RICMS - GADO.pdf"
+   "bytes": 63669,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/DECRETO 34.699-23 ALTERA O ANEXO I DO RICMS - GADO.pdf",
+   "sha": "61f4f129ede7a8a108a2c8665f3f0eb82b02f6cbab3892349cfea428799a2ac7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/DECRETO 34.754-23 PRORROGA BENIFICIOS FISCAIS E ALTERA O ANEXO I DO REGULAMENTO DO ICMS.pdf"
+   "bytes": 66640,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/DECRETO 34.754-23 PRORROGA BENIFICIOS FISCAIS E ALTERA O ANEXO I DO REGULAMENTO DO ICMS.pdf",
+   "sha": "828dd065cc86cebc9652e86017dce8c60f726d20258e7c6e7fd33c01d8b33471",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/DECRETO 34.755-23 ALTERA O REGULAMENTO DO ICMS - ARTS. 257-B a 257-L.pdf"
+   "bytes": 267105,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/DECRETO 34.755-23 ALTERA O REGULAMENTO DO ICMS - ARTS. 257-B a 257-L.pdf",
+   "sha": "c23b5fbae9c35d298576222c2cc58fdebe9146e9efce088fd98ea052738de14e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/DECRETO 34.880-23 ALTERA O REGULAMENTO DO ICMS - ART. 140.pdf"
+   "bytes": 712107,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/DECRETO 34.880-23 ALTERA O REGULAMENTO DO ICMS - ART. 140.pdf",
+   "sha": "76efe5ba16b48977ab725b305077da1febbf28ff2d62bfd12b28a7c061620662",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/DECRETO 34.941-23 DISPOE DESCONTO DE IPVA NO PERCENTUAL DE 10 - REVOGADO PELO DECRETO 37.132-2024.pdf"
+   "bytes": 217401,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/DECRETO 34.941-23 DISPOE DESCONTO DE IPVA NO PERCENTUAL DE 10 - REVOGADO PELO DECRETO 37.132-2024.pdf",
+   "sha": "9acc289004f24af048c2bf92a4a802d4ff6277c6acd6c7ce189785ce0bc6c9a8",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/Decreto 35.070_2023 Altera dispositovs do Decreto n 29.821_21 que regulamentou a Lei n 1.446_20 - Refis.pdf"
+   "bytes": 73626,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2023/Decreto 35.070_2023 Altera dispositovs do Decreto n 29.821_21 que regulamentou a Lei n 1.446_20 - Refis.pdf",
+   "sha": "ffeea901fcdb9382db99fc402b1cb65fe1f5af563e1b3ced100110098d83189c",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DECRETO 35.553-24 REGULAMENTA A LEI N 1.859-23 DO PROESPORTE.pdf"
+   "bytes": 364633,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DECRETO 35.553-24 REGULAMENTA A LEI N 1.859-23 DO PROESPORTE.pdf",
+   "sha": "a59b962da23add06f446a4d4c356cd34a5273a42c4d81b4390530d794cc7a902",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DECRETO 35.559-24 ALTERA O REGULAMENTO DO ICMS 1.pdf"
+   "bytes": 150578,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DECRETO 35.559-24 ALTERA O REGULAMENTO DO ICMS 1.pdf",
+   "sha": "59ce124f5794e35e428ef3ec872f118c10306bfb688a6b98b9b4b1cd5eea14c6",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DECRETO 35.562-24 INCORPORA OS CONVENIO 172-23 173-23 178-23 E ALTERA O RICMS-RR 1.pdf"
+   "bytes": 151613,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DECRETO 35.562-24 INCORPORA OS CONVENIO 172-23 173-23 178-23 E ALTERA O RICMS-RR 1.pdf",
+   "sha": "00bdb775c675a222cf586b75e342d2d526b28e43f1c6a20787af941fec606813",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DECRETO 37.132_24 - Altera o anexo do Decreto do IPVA 1.083_95 - revoga os Decretos 29.347_20 e 34.941_2023.pdf"
+   "bytes": 336383,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DECRETO 37.132_24 - Altera o anexo do Decreto do IPVA 1.083_95 - revoga os Decretos 29.347_20 e 34.941_2023.pdf",
+   "sha": "2c036ca8deae9c5ef40f781f13f7329957789a1fd163af3edbb2c4899f3c0eee",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DECRETO 37.202_24 INCORPORA OS CONV NIOS ICMS 109 113 123 124 126 e 127_2024.pdf"
+   "bytes": 738422,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DECRETO 37.202_24 INCORPORA OS CONV NIOS ICMS 109 113 123 124 126 e 127_2024.pdf",
+   "sha": "7ecb2281f492b97678389ec26c48387795dd5be47900e6d7773db02faadabba3",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DVU2XY 7.PDF"
+   "bytes": 222924,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2024/DVU2XY 7.PDF",
+   "sha": "ad7fe1e7a814e53d3d282ce6c79719c6b1b9f493bff7ed315427bc0154e142ee",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/DECRETO 37.319-25 ALTERA O REGULAMENTO DO ICMS E O DECRETO 33.729-22.pdf"
+   "bytes": 483699,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/DECRETO 37.319-25 ALTERA O REGULAMENTO DO ICMS E O DECRETO 33.729-22.pdf",
+   "sha": "a2058e3c06428582b5faec8b9c45b9b893ee860243f111e96a17f3aaaad77f34",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/DECRETO 38.525-25 Altera o Decreto n 33.611-2022 Cultura e o Decreto n 35.553-24 Proesporte.pdf"
+   "bytes": 753764,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/DECRETO 38.525-25 Altera o Decreto n 33.611-2022 Cultura e o Decreto n 35.553-24 Proesporte.pdf",
+   "sha": "6cb4a94d4347f780b7af3485c19dc7d5c0dc7a9eaaa1d6190cfd85cd2b746515",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/DECRETO 38.702-25 Altera o Decreto 24.852-18 reduz a base de c lculo do ICMS de querosene de avia o - QAV.pdf"
+   "bytes": 735323,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/DECRETO 38.702-25 Altera o Decreto 24.852-18 reduz a base de c lculo do ICMS de querosene de avia o - QAV.pdf",
+   "sha": "dd6a012177314b5cda16fb15087112c01b6fa9e044dd0cd1006178551da28dce",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/DECRETO 39.011-25 Regulamenta o parcelamento de d bitos fiscais do ITCD.pdf"
+   "bytes": 211256,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/DECRETO 39.011-25 Regulamenta o parcelamento de d bitos fiscais do ITCD.pdf",
+   "sha": "5bfb644e565b126ff25b9d8ab83cd5d1548b46eba389d8839d1ae093ce20c9ed",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/DECRETO 39.323-25 Regulamenta a Lei n 2.217-25 - REFIS.pdf"
+   "bytes": 419971,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/DECRETO 39.323-25 Regulamenta a Lei n 2.217-25 - REFIS.pdf",
+   "sha": "6bf0939b43ebb5f56075a470c980f0e99f899c3362bd3e4cd0a53a560792ff25",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/Decreto n 39.700-25 Altera o Decreto n 1.083-95 Regulamentando IPVA - Instituido pela Lei n 059-93.pdf"
+   "bytes": 188141,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2025/Decreto n 39.700-25 Altera o Decreto n 1.083-95 Regulamentando IPVA - Instituido pela Lei n 059-93.pdf",
+   "sha": "1e4a61e79446eafc33fa6d4524380b15528ab27a0afb2ebc20c3f7ef35fac662",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2026/DECRETO N 39.825-E DE 13 DE JANEIRO DE 2026 Altera o RICMS.pdf"
+   "bytes": 411193,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/07 - DECRETOS/2026/DECRETO N 39.825-E DE 13 DE JANEIRO DE 2026 Altera o RICMS.pdf",
+   "sha": "db0f58705000fdca481d0d7da65dff60421c8512eb63fe0956c9714971a227f6",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/1999/Port 153-99 Disp e o Sistema de Arrecada o e Controle da Receita Estadual - atualizada at novembro 2025.pdf"
+   "bytes": 2066391,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/1999/Port 153-99 Disp e o Sistema de Arrecada o e Controle da Receita Estadual - atualizada at novembro 2025.pdf",
+   "sha": "6a31e13a9d71229cdbd398d5b8d7ccdc6b177880d6fdee0fea98de84b2488eca",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2009/Politica_Seguranca/Nova pasta/ANEXO 317800_NetFisco.pdf"
+   "bytes": 130645,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2009/Politica_Seguranca/Nova pasta/ANEXO 317800_NetFisco.pdf",
+   "sha": "e8ebb5c4183e35efe2161dbdd2f168f31ee76b99fd79648a9ba0643773a2a752",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2009/Politica_Seguranca/Nova pasta/ANEXO Controle_Termo_Responabilidade.pdf"
+   "bytes": 31698,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2009/Politica_Seguranca/Nova pasta/ANEXO Controle_Termo_Responabilidade.pdf",
+   "sha": "81a03b2a8cd4084d638602cfb00ca8fea4f624a398e016a30b45c19dc1858f52",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2009/Politica_Seguranca/Nova pasta/ANEXO Termo de Responsabilidade.pdf"
+   "bytes": 137938,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2009/Politica_Seguranca/Nova pasta/ANEXO Termo de Responsabilidade.pdf",
+   "sha": "faa0fb22b472a0d0a13f7eda138ff24f078b629cf28db6c2ae35c852a1ae52ba",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2009/Politica_Seguranca/Nova pasta/Politicas_Seguran a.pdf"
+   "bytes": 205374,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2009/Politica_Seguranca/Nova pasta/Politicas_Seguran a.pdf",
+   "sha": "538e29d51fd09829a9d6d81c4a913914944efa22800e58bcd0bf9637b0e077b8",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2014/PORTARIA 753-14 Altera o Anexos II da Portaria n 170-12 - CANINHA 86.pdf"
+   "bytes": 353434,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2014/PORTARIA 753-14 Altera o Anexos II da Portaria n 170-12 - CANINHA 86.pdf",
+   "sha": "ecc4caf29de399482cdba6cf047a286872a22fb3402a574d6c1762d386d9e08d",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2014/PORTARIA 941-14 UFERR DE 2015 - DIGITALIZADO.pdf"
+   "bytes": 350725,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2014/PORTARIA 941-14 UFERR DE 2015 - DIGITALIZADO.pdf",
+   "sha": "80474b127731702a82367e76d986f9ef2e508ccd70ddb51fde9d6fe7db0245cd",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2017/PORTARIA 1533-17 UFERR 2018.pdf"
+   "bytes": 562541,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2017/PORTARIA 1533-17 UFERR 2018.pdf",
+   "sha": "c8db98862e2f173be7203f33bea25b4013211e8e907f028cef6338bf1af5c729",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2018/PORTARIA 0294-18 INVENT RIO DE MERCADORIAS EXCLU DAS DA ST.pdf"
+   "bytes": 2421090,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2018/PORTARIA 0294-18 INVENT RIO DE MERCADORIAS EXCLU DAS DA ST.pdf",
+   "sha": "3fe02f8f645c5068c1b5c7ed0423e528cc99404e3fa3d02ff10ef661f3ba6212",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2018/PORTARIA 1147-18 - UFERR 2019.pdf"
+   "bytes": 555970,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2018/PORTARIA 1147-18 - UFERR 2019.pdf",
+   "sha": "b544ef1e4926e63b00dec2937bd9e0cc0ed78c66c3d7cc2978dc6e91974da919",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2019/PORTARIA 1001-19 UFERR 2020.pdf"
+   "bytes": 477268,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2019/PORTARIA 1001-19 UFERR 2020.pdf",
+   "sha": "729c400ccac183a3be31d9cdd0e1921911b1df999012a06217031780a67f9f10",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2019/PORTARIA 963-19 ALTERA A PORTARIA N 516-19 INDICE DE 2020 - ANEXO 1.pdf"
+   "bytes": 62942,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2019/PORTARIA 963-19 ALTERA A PORTARIA N 516-19 INDICE DE 2020 - ANEXO 1.pdf",
+   "sha": "094eff819349ee62ade9bfcb85244c5b57766f1d2ba7139468f0405e0129b032",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2019/PORTARIA 963-19 ALTERA O INDICE DE REPASSE DO ICMS APROVADO PELA PORTARIA 516-19 E O ANEXO.pdf"
+   "bytes": 1305750,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2019/PORTARIA 963-19 ALTERA O INDICE DE REPASSE DO ICMS APROVADO PELA PORTARIA 516-19 E O ANEXO.pdf",
+   "sha": "9bfa6d1b48ce20efb0a823d22077d1bcc0790297fc67f81f6d4734c66a8b62d2",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 018-2020 COMISS O DO IVA - PUBLICADO NO DOE 29.05.2020.pdf"
+   "bytes": 599450,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 018-2020 COMISS O DO IVA - PUBLICADO NO DOE 29.05.2020.pdf",
+   "sha": "c6d5619e132d7af0849102df6e100f4c74e55ea9d4107db0942c0d4d895a3e2d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 079-2020 COMISSAO RENUNCIA FISCAL 2020.pdf"
+   "bytes": 649411,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 079-2020 COMISSAO RENUNCIA FISCAL 2020.pdf",
+   "sha": "f675302fe5c614facaf18a7e5def4c803384c6abf7901554201792796c27fff2",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 096-2020 TABELA PROVISORIA DO IVA 2020.pdf"
+   "bytes": 624172,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 096-2020 TABELA PROVISORIA DO IVA 2020.pdf",
+   "sha": "8e0c9f16fb3ce41194186b0774ac06c61708e9ee33c865dd8217e315d717e47a",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 138-2020 ALTERA O DA PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf"
+   "bytes": 601033,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 138-2020 ALTERA O DA PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf",
+   "sha": "d5af97bd3f96e889ffb2700dc6eef29a0cf29a9a8b97fa7eb7f195be8b5d67bd",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 145-20 Aprova o modelo de Mapa de Controle de Abate o Termo de Coopera o T cnica SEFAZADERR n 001-2020.pdf"
+   "bytes": 311268,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 145-20 Aprova o modelo de Mapa de Controle de Abate o Termo de Coopera o T cnica SEFAZADERR n 001-2020.pdf",
+   "sha": "98bd1f9f0b683bf3fc02262e274fc0c50c8c0b96aebb1fa957c4b39ec3f33cc1",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 184-20 Aprova o Termo de Ades o Modalidade de Teletrabalho do Anexo nico do art. 2 da Portaria n 070-2020.pdf"
+   "bytes": 331827,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 184-20 Aprova o Termo de Ades o Modalidade de Teletrabalho do Anexo nico do art. 2 da Portaria n 070-2020.pdf",
+   "sha": "d0b28c448c2f47e5edb2d7e6aec35fadd0550cbe46a7c147bb77c56fcba41a5a",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 246-2020 Altera o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2021 Portaria n 096-2020.pdf"
+   "bytes": 597078,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 246-2020 Altera o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2021 Portaria n 096-2020.pdf",
+   "sha": "f558167009ca778fe4886e4afce685084967b4c586fa7a3dc49110a2dbe49114",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 255-2020.pdf"
+   "bytes": 446548,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 255-2020.pdf",
+   "sha": "ac949cd9ab88b285a3a238158bcbe9fe8992e037068fa30108e7f8c069f2498c",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 321-20 - ENTREGA NOTAS FISCAIS FRIGORIFICO.pdf"
+   "bytes": 143755,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 321-20 - ENTREGA NOTAS FISCAIS FRIGORIFICO.pdf",
+   "sha": "4489cab3aa25310be7e88f9caaf976e9e2babe1164fc2b02dfde54a5a54c7f1c",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 363-20 ALTERA A PORTARIA 349-20 - ATUALIZADA.pdf"
+   "bytes": 244859,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 363-20 ALTERA A PORTARIA 349-20 - ATUALIZADA.pdf",
+   "sha": "63a0c3930b7c63c10846d42c2ee8240257fa87e195cbfe0dea22d5b684320529",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 367-20 USO OBRIGATORIO DE MASCARAS DE PROTE O.pdf"
+   "bytes": 218084,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 367-20 USO OBRIGATORIO DE MASCARAS DE PROTE O.pdf",
+   "sha": "56dbad5fb2e8c8f124090e86ff0fd947d5431b47db9972cb5d04831d55e3021b",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 568-2020 Disp e o c lculo relativo distribui o produto arrecada o do ICMS aos munic pios Lei Comp 293-20 - Revogada pela Portaria 096-23.pdf"
+   "bytes": 643018,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 568-2020 Disp e o c lculo relativo distribui o produto arrecada o do ICMS aos munic pios Lei Comp 293-20 - Revogada pela Portaria 096-23.pdf",
+   "sha": "09b89ef93c22c2370766866b1eb0394881b4a4aadecbf533deaeca9088ab0cd0",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 572-20 VALOR DA UFERR 2021.pdf"
+   "bytes": 598659,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2020/PORTARIA 572-20 VALOR DA UFERR 2021.pdf",
+   "sha": "0510563004a68ce854c985951c62a82af09442e3ed1842327ea815b526618f5a",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/052-21 ALTERA A PORTARIA 079-2020 DA COMISSAO RENUNCIA FISCAL 2020 SEI_22101.000160_2020.13.pdf"
+   "bytes": 319066,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/052-21 ALTERA A PORTARIA 079-2020 DA COMISSAO RENUNCIA FISCAL 2020 SEI_22101.000160_2020.13.pdf",
+   "sha": "94f995f45263f7c83fea7b73210a62faf19730fe44f34e766f471deb129fc662",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/063-21 Cria Comiss o Estadual de Classifica o Econ mica - COECE unidade subordinada ao Secret rio de Fazenda.pdf"
+   "bytes": 615373,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/063-21 Cria Comiss o Estadual de Classifica o Econ mica - COECE unidade subordinada ao Secret rio de Fazenda.pdf",
+   "sha": "daffab82cd57c7ea2307c7f5a3b50db1afeec23ce60b61b9c524f6a84e3c2488",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/105-21 Constitui a Comiss o de Trabalho para a realiza o de levantamento das condi es atuais das Unidades Fazend rias.pdf"
+   "bytes": 606607,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/105-21 Constitui a Comiss o de Trabalho para a realiza o de levantamento das condi es atuais das Unidades Fazend rias.pdf",
+   "sha": "e184040b45cf5153490b7da10f22e3bba736ead55eaffc64b0792ca89e13be0e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/110-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+   "bytes": 600637,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/110-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf",
+   "sha": "eb2762fa85c3a494db8725a8c5f2721ed36689f2bec962cb1316b000970bd7a5",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/198-21 Cria comiss o para estudos de solu o a automa o da Administra o Tribut ria proroga o do prazo pela Portaria 334-21.pdf"
+   "bytes": 398974,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/198-21 Cria comiss o para estudos de solu o a automa o da Administra o Tribut ria proroga o do prazo pela Portaria 334-21.pdf",
+   "sha": "9b2dd41209ea8d8cce148592e760572275bd814cf645c5070b7cee83b573c7a7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/243-21 ALTERA A PORTARIA 079-2020 DA COMISSAO RENUNCIA FISCAL 2020 SEI_22101.000160_2020.13.pdf"
+   "bytes": 611775,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/243-21 ALTERA A PORTARIA 079-2020 DA COMISSAO RENUNCIA FISCAL 2020 SEI_22101.000160_2020.13.pdf",
+   "sha": "30e2b29533e9b534566f45cb5d13aa12e7daa7d862ad72d6107302fa470b938b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/334-21 Prorroga o prazo da PORTARIA N 198-21 Cria comiss o para estudos de solu o a automa o da Administra o Tribut ria.pdf"
+   "bytes": 105390,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/334-21 Prorroga o prazo da PORTARIA N 198-21 Cria comiss o para estudos de solu o a automa o da Administra o Tribut ria.pdf",
+   "sha": "dc278f2125c16c7fbd5ec00823e25e30cec039e8ea82b575d403fcccebf1d2bc",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/554-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+   "bytes": 597481,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/554-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf",
+   "sha": "17becd680242912764fff6398207c4980dc6b192a2200c6114ca2a588b9fdbf6",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/626-21 Prorroga o prazo da PORTARIA N 198-21 Cria comiss o para estudos de solu o a automa o da Administra o Tribut ria.pdf"
+   "bytes": 608515,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/626-21 Prorroga o prazo da PORTARIA N 198-21 Cria comiss o para estudos de solu o a automa o da Administra o Tribut ria.pdf",
+   "sha": "f976a76e0444a430f3156491a90387559b940e429b30d7c341834acaf96c0844",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/644-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+   "bytes": 597652,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/644-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf",
+   "sha": "5af5904fd08ea6ec773b23456cac3f0eba6e40852b9539ee2299524a5672f3b3",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/654-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+   "bytes": 597308,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/654-21 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf",
+   "sha": "4105f15149bb7ea36b80b849efb5b75f5d38c4da127d0c068903461383b073ba",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/PORTARIA 367-21 Cria Comiss o proceder levantamento da DVA IVA - REVOGADA PELA PORTARIA SEI 476-21.pdf"
+   "bytes": 623992,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/PORTARIA 367-21 Cria Comiss o proceder levantamento da DVA IVA - REVOGADA PELA PORTARIA SEI 476-21.pdf",
+   "sha": "abea6e1508d5837a35aa88f98b684b3918785b37c9e67fb12b6aa84f996ebc7d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/PORTARIA 476-21 Cria Comiss o proceder levantamento da DVA IVA - REVOGA A PORTARIA SEI 367-21.pdf"
+   "bytes": 602144,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/PORTARIA 476-21 Cria Comiss o proceder levantamento da DVA IVA - REVOGA A PORTARIA SEI 367-21.pdf",
+   "sha": "3fcd4a1c326a1daef02d66ea3fd609e74ca3ae5e73c9e74b1fec896d30489065",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/PORTARIA 711-21 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2022.pdf"
+   "bytes": 1854439,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/PORTARIA 711-21 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2022.pdf",
+   "sha": "f1d18dedeb3aa1d23bc5bb1b6502ae4d545d2750ea097ad997ea97a2361a7c1e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/PORTARIA 994-21 VALOR DA UFERR 2022.pdf"
+   "bytes": 605748,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2021/PORTARIA 994-21 VALOR DA UFERR 2022.pdf",
+   "sha": "bceb765ccb63d98c201fcfb276f586f4e92cb5176c2d5e0f33610ac97e5c3bad",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/1035_22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 os codigos 45 46 e 47 Difal.pdf"
+   "bytes": 610071,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/1035_22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 os codigos 45 46 e 47 Difal.pdf",
+   "sha": "291c1e56dc581af0a0cb26b119ba272272126112cf26d0f7d0ec38ee5711631c",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/295-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais 1111.pdf"
+   "bytes": 605393,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/295-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais 1111.pdf",
+   "sha": "61a1d849b5ac21ec44d7cc26b2d5728a4197c95d3757e736e0ac34d2ce48a82b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/365-22 ALTERA A PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf"
+   "bytes": 611170,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/365-22 ALTERA A PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf",
+   "sha": "baeba297b464cadc597930a232560ce2436e79aa8db0f3d25c69252e550f8359",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/419-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+   "bytes": 605973,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/419-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf",
+   "sha": "aadba4e1634a1b620c1207078f89c9f6e6215bcea742581f28d7a0758c6a835d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/576-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+   "bytes": 608080,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/576-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf",
+   "sha": "c6082773bffd530987b601f6858059934b335c7a64338ef4fda3949514322c68",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/596-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf"
+   "bytes": 611590,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/596-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais.pdf",
+   "sha": "924a39cef4891ad3e706fb057338f1bc708f0be6a00ce79cfb59b26a1c685d49",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/629_22 ALTERA O ANEXO II DA PORTARIA 630-19 Fixa o do Pre o M nimo.pdf"
+   "bytes": 676371,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/629_22 ALTERA O ANEXO II DA PORTARIA 630-19 Fixa o do Pre o M nimo.pdf",
+   "sha": "0806917587666684b30e3e9a9764cbd4c3b4dfde85e94bb65c01a54f16873b78",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/67-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais 1111111111111.pdf"
+   "bytes": 607898,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/67-22 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 que disp e sobre a Tabela de Codifica o de Receitas Estaduais 1111111111111.pdf",
+   "sha": "c82d3e0269b976adf26c086f0fb6e551480bd8a374f9cbc0aca9c1bae652a8dc",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/797_22 REVOGA O ANEXO II DA PORTARIA 630-19.pdf"
+   "bytes": 608923,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/797_22 REVOGA O ANEXO II DA PORTARIA 630-19.pdf",
+   "sha": "7c17a6943fa797a2808308411f97f68f28fc56722767680937f5f86b38358ee7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/PORTARIA 1011-22 VALOR DA UFERR 2023.pdf"
+   "bytes": 608334,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/PORTARIA 1011-22 VALOR DA UFERR 2023.pdf",
+   "sha": "84e7e6b51f66c7e52670b372a2fb8aa29a21cc98d77f989a288da1995198c09d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/PORTARIA 1021-22 E ANEXO Disp e o ndice de repasse do ICMS aos Munic pios para 2023.pdf"
+   "bytes": 1592164,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/PORTARIA 1021-22 E ANEXO Disp e o ndice de repasse do ICMS aos Munic pios para 2023.pdf",
+   "sha": "702a94321571e34899453c2924c9018f374969d7a51857c75c67fdcfec21c993",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/PORTARIA 313_22 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf"
+   "bytes": 611992,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2022/PORTARIA 313_22 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf",
+   "sha": "3dfdd5dd0b8c0dd18da14e497dd53164879070dc3806e10e4cacea7f4c43af77",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 096_23 Disp e o c lculo relativo distribui o produto arrecada o do ICMS pertencente aos munic pios da Lei Comp n 311_22.pdf"
+   "bytes": 659110,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 096_23 Disp e o c lculo relativo distribui o produto arrecada o do ICMS pertencente aos munic pios da Lei Comp n 311_22.pdf",
+   "sha": "2a779fe6974a737cee8e193367921b0e13af9f82a5f46e965e09aa160018ab91",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 108_23 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf"
+   "bytes": 619144,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 108_23 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf",
+   "sha": "93baf1a334c87b5b938fa5889e34e677646227b561b7d19b16d98f11af6016ad",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 1102-23 VALOR DA UFERR 2024.pdf"
+   "bytes": 612274,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 1102-23 VALOR DA UFERR 2024.pdf",
+   "sha": "04ea53be1377f59efd4a6158b7a9a8e651abfe370f017eaf2574d7d9653127cd",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 274-23 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 os codigos 47 e 48 Difal.pdf"
+   "bytes": 612164,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 274-23 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 os codigos 47 e 48 Difal.pdf",
+   "sha": "c6ef2fa3ba5577a0eb61b3dd354b5c08117b304b529fc940c97d5ab2ff3aa356",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 563_23 Regulamenta a emiss o de Nota Fiscal Avulsa utilizada pelo Produtor Rural.pdf"
+   "bytes": 614326,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 563_23 Regulamenta a emiss o de Nota Fiscal Avulsa utilizada pelo Produtor Rural.pdf",
+   "sha": "2c63f0d35c3489c7d7215d0f5448cf0c373af7fba1615809adf9bfd28dbce312",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 730_23 Disp e os procedimentos para o cancelamento extempor neo e Substitui o Conhecimento Transporte1.pdf"
+   "bytes": 631266,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 730_23 Disp e os procedimentos para o cancelamento extempor neo e Substitui o Conhecimento Transporte1.pdf",
+   "sha": "65d9ca0e1d0281620210f7e86aaa87b35c07f80676ee2641b4f847b8feffc652",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 966-23 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 os codigos 6265 e 6280.pdf"
+   "bytes": 609399,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA 966-23 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 os codigos 6265 e 6280.pdf",
+   "sha": "a0fdc431ae99d689fd75eaf035e8102fd4bf95e62a992c21a4bc58394f307fe7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA ANEXO 546-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024.pdf"
+   "bytes": 1601771,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/PORTARIA ANEXO 546-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024.pdf",
+   "sha": "29a1d92e363faad485ebc9c37df2402c7ec78dedd0b4bc206099ba570c886e69",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/Portaria 852-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024 Anexo.pdf"
+   "bytes": 861138,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/Portaria 852-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024 Anexo.pdf",
+   "sha": "4ced542b5afd4c7b33d5136486bbfe50873353d306c38f1bbaa56ccb68189566",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/Portaria 853-23 Disp e suspens o tempor ria e excepcional da transfer ncia e utiliza o cr ditos acumulados exporta o arts 61 a 64-B do RICMS..pdf"
+   "bytes": 611360,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/Portaria 853-23 Disp e suspens o tempor ria e excepcional da transfer ncia e utiliza o cr ditos acumulados exporta o arts 61 a 64-B do RICMS..pdf",
+   "sha": "c47be34f6c9329ac3f8f0bf08d0c4deb06c058e54a7a25c0a1f6fef19c00352c",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/Portaria 854-23 Institui o Projeto Especial de Fiscaliza o de Contribuintes no mbito da SEFAZ.pdf"
+   "bytes": 616582,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2023/Portaria 854-23 Institui o Projeto Especial de Fiscaliza o de Contribuintes no mbito da SEFAZ.pdf",
+   "sha": "5a25a6ce5ea92c2b4431befa61cfb10866c39d0fb28f9a0d10a8c715cb99fb7d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2024/PORTARIA 002-24 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 9350 1.pdf"
+   "bytes": 614904,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2024/PORTARIA 002-24 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 9350 1.pdf",
+   "sha": "1d594b072000c708ae92c52357290a1b53a3d824761354066ce52175812a0f4b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2024/PORTARIA 1179-24 VALOR DA UFERR 2025.pdf"
+   "bytes": 632116,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2024/PORTARIA 1179-24 VALOR DA UFERR 2025.pdf",
+   "sha": "0fea7cc568559636b6dd09a87939d5496b9a66ef5647ab22cc2c92300a056206",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2024/PORTARIA 293-24 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 7001 IPVA.pdf"
+   "bytes": 613154,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2024/PORTARIA 293-24 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 7001 IPVA.pdf",
+   "sha": "0ea9e003655ce96bc224076c6d17e4894f079c1eb3671ec3a9ac5a86e02ef42e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2024/Portaria 1052_24 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025 E ANEXO.pdf"
+   "bytes": 887348,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2024/Portaria 1052_24 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025 E ANEXO.pdf",
+   "sha": "f84de360c0cc7cdba2af8d2d02aaf41400789058722a72066d7db30d36412a63",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2024/Portaria 575-24 Anexo - Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025.pdf"
+   "bytes": 871814,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2024/Portaria 575-24 Anexo - Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025.pdf",
+   "sha": "15019fe632907d048ecb3fa1395f6eaf5ad08010c9de4e76eb8e5dcc13c86be8",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/1012-25 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 9239.pdf"
+   "bytes": 633568,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/1012-25 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 9239.pdf",
+   "sha": "888afe6b09c286f39f3db10c8677776730bdcda2789fc9814fbbe03217235db3",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
@@ -6672,6 +7519,10 @@
    "path": "16 - DVA IVA/2025/Portaria 1171-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf"
   },
   {
+   "added": "2026-12-16",
+   "path": "16 - DVA IVA/2026/Portaria 1287_26 Dispõe sobre o índice de repasse do ICMS aos Municípios para o exercício de 2026 + ANEXO.pdf"
+  },
+  {
    "added": "2026-12-12",
    "path": "16 - DVA IVA/leis/Lei Complementar n 303_2021 - Revogada pela Lei Complementar n 311_2022.pdf"
   },
@@ -6727,7 +7578,7 @@
    "path": "21 - OUTROS/17 - CHAMAMENTO PUBLICO/CHAMAMENTO PUBLICO.pdf"
   }
  ],
- "folders": 813,
- "pending": 337,
+ "folders": 814,
+ "pending": 218,
  "version": 1
 }
