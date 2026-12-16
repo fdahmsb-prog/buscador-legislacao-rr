@@ -7,6 +7,7 @@
   "04",
   "05",
   "06",
+  "07",
   "08",
   "09",
   "0a",
@@ -18,11 +19,13 @@
   "10",
   "11",
   "12",
+  "14",
   "15",
   "17",
   "18",
   "19",
   "1a",
+  "1b",
   "1c",
   "1d",
   "1e",
@@ -41,15 +44,19 @@
   "2d",
   "2e",
   "2f",
+  "30",
   "31",
+  "32",
   "34",
   "35",
   "36",
   "39",
+  "3a",
   "3b",
   "3d",
   "3e",
   "3f",
+  "40",
   "41",
   "42",
   "44",
@@ -59,6 +66,7 @@
   "48",
   "49",
   "4a",
+  "4b",
   "4c",
   "4d",
   "4e",
@@ -67,6 +75,7 @@
   "53",
   "54",
   "55",
+  "56",
   "57",
   "59",
   "5a",
@@ -81,6 +90,7 @@
   "63",
   "64",
   "65",
+  "67",
   "68",
   "69",
   "6a",
@@ -94,10 +104,13 @@
   "72",
   "73",
   "74",
+  "75",
   "76",
   "77",
+  "78",
   "79",
   "7a",
+  "7b",
   "7c",
   "7d",
   "7e",
@@ -107,6 +120,7 @@
   "82",
   "83",
   "84",
+  "85",
   "86",
   "88",
   "89",
@@ -114,11 +128,15 @@
   "8c",
   "8d",
   "8e",
+  "8f",
   "90",
   "93",
   "94",
   "96",
+  "97",
+  "99",
   "9a",
+  "9c",
   "a0",
   "a2",
   "a3",
@@ -148,10 +166,15 @@
   "c1",
   "c2",
   "c3",
+  "c4",
+  "c5",
   "c6",
+  "c8",
   "c9",
+  "ca",
   "cb",
   "cc",
+  "cd",
   "ce",
   "d0",
   "d1",
@@ -165,15 +188,19 @@
   "dc",
   "dd",
   "de",
+  "df",
   "e0",
   "e2",
   "e5",
   "e6",
   "e8",
+  "e9",
   "eb",
   "ec",
   "f0",
   "f1",
+  "f2",
+  "f4",
   "f5",
   "f6",
   "f7",
@@ -185,8 +212,8 @@
   "fe",
   "ff"
  ],
- "date": "2026-12-15",
- "errors": 17,
+ "date": "2026-12-16",
+ "errors": 16,
  "files": [
   {
    "added": "2026-12-12",
@@ -2757,483 +2784,1323 @@
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1077_de_22.07.16_Crdito_Suplementar_SEINF.pdf"
+   "bytes": 867680,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1077_de_22.07.16_Crdito_Suplementar_SEINF.pdf",
+   "sha": "99c1c1346982ed2129f2d8bc772040385fc7f57b07c8bbcf47829c1af19383cb",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1078_de_22.07.16_Crdito_Suplementar_Secretaria_de_Segurana_Pblica.pdf"
+   "bytes": 398297,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1078_de_22.07.16_Crdito_Suplementar_Secretaria_de_Segurana_Pblica.pdf",
+   "sha": "dda658ed84064c97a520356fbb46df4d6035b645f755e3bb4cd6ef07f6fad679",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1079_de_22.07.16_Crdito_Suplementar_SEINF.pdf"
+   "bytes": 393495,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1079_de_22.07.16_Crdito_Suplementar_SEINF.pdf",
+   "sha": "db31a232299e2a514b9ddb70b44ebda93fdcef9c897423c6c6d6effa16acf7f0",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1080_de_02.08.16_Crdito_Suplementar_SEINF.pdf"
+   "bytes": 290520,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1080_de_02.08.16_Crdito_Suplementar_SEINF.pdf",
+   "sha": "85f8adb02c89dafaf3c67dca6bd993976e542a4dde5f92d88f1873153264c0ae",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1081_de_02.08.16_Crdito_Suplementar_IACT.pdf"
+   "bytes": 399837,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1081_de_02.08.16_Crdito_Suplementar_IACT.pdf",
+   "sha": "1b349e2a4cb591769731aa671e231cb04c73af3b449fedc93d4f5a4053eae6c2",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1082_de_02.08.16_Crdito_Suplementar_Fundo_Penitencirio.pdf"
+   "bytes": 303614,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1082_de_02.08.16_Crdito_Suplementar_Fundo_Penitencirio.pdf",
+   "sha": "08457cf4bf3bf151743dd9fb75215eca561468f4040efbe76b479c1d55aed9ec",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1083_de_02.08.16_Crdito_Suplementar_SEINF.pdf"
+   "bytes": 300380,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1083_de_02.08.16_Crdito_Suplementar_SEINF.pdf",
+   "sha": "75363f3b88dbc86e5d7e94a47bea6f84309072c846188215bb2a2164e3adbe19",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1084_de_02.08.16_Crdito_Suplementar_SEFAZ.pdf"
+   "bytes": 466042,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1084_de_02.08.16_Crdito_Suplementar_SEFAZ.pdf",
+   "sha": "b47429cd8845b9226dd2ad4e192e403b324787cf7ef7e5485ea1210dde89b7f3",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1085_de_02.08.16_Crdito_Suplementar_Polcia_Civil.pdf"
+   "bytes": 415603,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1085_de_02.08.16_Crdito_Suplementar_Polcia_Civil.pdf",
+   "sha": "c67d5417a3fbbfbcab8a68c9bd1500a27cfbee0067d7fc07891a80f6e8f48cac",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1086_de_02.08.16_Crdito_Suplementar_Codesaima.pdf"
+   "bytes": 444978,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1086_de_02.08.16_Crdito_Suplementar_Codesaima.pdf",
+   "sha": "83fbde41fb5ef8903b9d2273ee4af63cd51b26339bf509f8bf39e822d8eeac3e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1087_de_02.08.16_Crdito_Suplementar_Radiororaima.pdf"
+   "bytes": 396055,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1087_de_02.08.16_Crdito_Suplementar_Radiororaima.pdf",
+   "sha": "bea6594853849a21b2534490d7a6c4856486d01c33a188303473e835f4cfe20a",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1088_de_02.08.16.pdf"
+   "bytes": 498033,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1088_de_02.08.16.pdf",
+   "sha": "93d635026a0507d7251669791cb492069640af4af93c1ca2e851fc66c1b6e828",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1089_de_02.08.16_Crdito_Suplementar_Corpo_de_Bombeiras.pdf"
+   "bytes": 286505,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1089_de_02.08.16_Crdito_Suplementar_Corpo_de_Bombeiras.pdf",
+   "sha": "6798f00948f889f6f02276235510db15c5e2b229e23f222e0ecb70f2bad988ac",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1090_de_02.08.16_Crdito_Suplementar_UERR0.pdf"
+   "bytes": 294084,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1090_de_02.08.16_Crdito_Suplementar_UERR0.pdf",
+   "sha": "1eaccbfc1368373e7339df5605320a2fdddcfa95b4d4cfa6f27dec6cb9516aa3",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1091_de_02.08.16_Crdito_Suplementar_SEAPA.pdf"
+   "bytes": 435820,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1091_de_02.08.16_Crdito_Suplementar_SEAPA.pdf",
+   "sha": "ac04b5dbeb914358af37743f4791c908791f6f0195af326b6dc29c20a2e157d6",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1092_de_02.08.16_Crdito_Suplementar_AFERR.pdf"
+   "bytes": 290290,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1092_de_02.08.16_Crdito_Suplementar_AFERR.pdf",
+   "sha": "1a783b06553c2ad9f059a605b54e13e610d82b64c07314bea83d4939f6cf9c13",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1093_de_02.08.16_Crdito_Suplementar_FEAS.pdf"
+   "bytes": 414202,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1093_de_02.08.16_Crdito_Suplementar_FEAS.pdf",
+   "sha": "9cbf2ba927449f71463df3882d92a14fd676d70573d68b55d6c721739ce19219",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1094_de_02.08.16_Crdito_Suplementar_Casa_Civil.pdf"
+   "bytes": 1076455,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1094_de_02.08.16_Crdito_Suplementar_Casa_Civil.pdf",
+   "sha": "dc83e7d2a200c455e8b0b6aed9c8e9493d80d8e850b7de18939ed10f1bd3d344",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1095_de_11.08.16_Diretrizes_Oramentrias_para_o_Exerccio_2017.pdf"
+   "bytes": 14385909,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1095_de_11.08.16_Diretrizes_Oramentrias_para_o_Exerccio_2017.pdf",
+   "sha": "eb353cfeb4639a18233d0ad630cb951a5585d739b17ae5e439ab85c66a68598f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1096_de_15.08.16_Cria_o_Cargo_de_Secretrio_Adjunto_do_Tesouro_Estadual.pdf"
+   "bytes": 273260,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1096_de_15.08.16_Cria_o_Cargo_de_Secretrio_Adjunto_do_Tesouro_Estadual.pdf",
+   "sha": "69c67dd94fed4f3b61311118b56f58f2b85abe0dc0b0da0ebaedd0143c8cef5b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1097_de_26.08.16.pdf"
+   "bytes": 397481,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1097_de_26.08.16.pdf",
+   "sha": "f2e7638aa8abc990f8e5c02fae64c365c22caaefdfd2c1ea913f3c30de054895",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1098_de_08.09.16.pdf"
+   "bytes": 424487,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1098_de_08.09.16.pdf",
+   "sha": "3e6506154a47efa44c43666d58763e55d4ebbaa9499264bac8c196d7c9b2d16c",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1099_de_13.09.16.pdf"
+   "bytes": 213828,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1099_de_13.09.16.pdf",
+   "sha": "14d6fd7f2555b571375456112dff476630d4fae49c507df79f1e331c4349bda9",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1100_de_13.09.16.pdf"
+   "bytes": 453564,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1100_de_13.09.16.pdf",
+   "sha": "c57f78a446642111859ea8622b9856afac8f36d5bdcb767d18d63cf8026174dd",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1101_de_13.09.16.pdf"
+   "bytes": 189746,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1101_de_13.09.16.pdf",
+   "sha": "0d8cb5335ae87b30538a744c26ad6c14d831611aba27489f878a809bd80d96e4",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1102_de_16.09.16.pdf"
+   "bytes": 556639,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1102_de_16.09.16.pdf",
+   "sha": "dd93c4cffb5ac2fbe2ff019dd91e163297d437b71538b7691ff6cc1522636daa",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1103_de_16.09.16.pdf"
+   "bytes": 377637,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1103_de_16.09.16.pdf",
+   "sha": "bb61436d6ffe357222027bc575ab86ada221bdc5029cea51c37908df28beb7e0",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1104_de_16.09.16.pdf"
+   "bytes": 233114,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1104_de_16.09.16.pdf",
+   "sha": "96416882b9b95047e5342a5073609924ed3b663f59d9b01ef2474c0bae3049b4",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1105_de_16.09.16.pdf"
+   "bytes": 234904,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1105_de_16.09.16.pdf",
+   "sha": "25c38197a7e50fe0c634bb8e21d03058ef4c3a1e8bdef60557dd76192ec40cdb",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1106_de_23.09.16 1.pdf"
+   "bytes": 820883,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1106_de_23.09.16 1.pdf",
+   "sha": "0fd7d57c731c42c73e3256517009ea57fa52393e7b841fd747321c1494de32d9",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1106_de_23.09.16.pdf"
+   "bytes": 820883,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1106_de_23.09.16.pdf",
+   "sha": "0fd7d57c731c42c73e3256517009ea57fa52393e7b841fd747321c1494de32d9",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1107_de_03.10.16.pdf"
+   "bytes": 254265,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1107_de_03.10.16.pdf",
+   "sha": "2af682ab6ea9bb923ef3114bc58cd552e27c5b5f2f759c05b103c700c6b040b7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1110_de_24.10.16.pdf"
+   "bytes": 719032,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1110_de_24.10.16.pdf",
+   "sha": "1a19ac9afdb9c7c3e9fd75155ae82833f399e7db5b08bec63f574ea90bbf44d0",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1111_de_24.10.16.pdf"
+   "bytes": 724090,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1111_de_24.10.16.pdf",
+   "sha": "8d8883f570bfcafc9c5413709f01281c4b7200bc65751d32abdc516b45a0116c",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1112_de_27.10.16.pdf"
+   "bytes": 604874,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1112_de_27.10.16.pdf",
+   "sha": "08340325097c666c5e4f1ba35768bf1446782d41559a91ccce9aae3c50fda015",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1113_de_27.10.16.pdf"
+   "bytes": 615082,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1113_de_27.10.16.pdf",
+   "sha": "9704e4502cd909af91130c23f70031848c3e021ab3284bd522b1ae59971bbd30",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1114_de_27.10.16.pdf"
+   "bytes": 627781,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1114_de_27.10.16.pdf",
+   "sha": "8a819f7a4fbb5848fecd47bdae9cbaf41f6c4df197d4807f839509167dab6ac1",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1115_de_27.10.16.pdf"
+   "bytes": 624352,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1115_de_27.10.16.pdf",
+   "sha": "07a70e1805a00594dea03cf3f2ccb8c69727a5b903513e00bde0b814d8af43e1",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1116_de_27.10.16.pdf"
+   "bytes": 608404,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1116_de_27.10.16.pdf",
+   "sha": "df4392247093abb0edc34449c0f91dcde2b384414d45f891f057c5091eb54a29",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1117_de_27.10.16.pdf"
+   "bytes": 604130,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1117_de_27.10.16.pdf",
+   "sha": "7045553d3edcef1e9d32d5dd5dc373d4b6767d0c2e0fba16c97c750af9a4dedf",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1118_de_07.11.16.pdf"
+   "bytes": 154908,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1118_de_07.11.16.pdf",
+   "sha": "7bd615718cec2fa6f8e0f88321f13d8221e0b853a89360f61bb42a34951f4496",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1119_de_11.11.16.pdf"
+   "bytes": 92037,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1119_de_11.11.16.pdf",
+   "sha": "4da206fc8464d8a3ba6d51511c5dfa956ea99498eac7d75987449bb04834a102",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1120_de_17.11.16.pdf"
+   "bytes": 123066,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1120_de_17.11.16.pdf",
+   "sha": "487ab81efb9f1be1fbfe8dbb8bf4244a34c7e239c4d72859fe5c4bc73718c6d3",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1121_de_17.11.16.pdf"
+   "bytes": 83049,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1121_de_17.11.16.pdf",
+   "sha": "548c13d8ccd2268f3e267f15c026a97c1f07299d2850200b061ef91cb50a1b58",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1122_de_17.11.16.pdf"
+   "bytes": 83625,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1122_de_17.11.16.pdf",
+   "sha": "358ec314c9ffe9081dd66dc1fdc55211d9e39a1f2b9f2194dea6057473f373af",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1123_de_17.11.16.pdf"
+   "bytes": 120772,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1123_de_17.11.16.pdf",
+   "sha": "5c1263e1dcd79ee1662fb7038ebe419625141458207c8814ff38d63f6e597c6d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1124_de_17.11.16.pdf"
+   "bytes": 86564,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1124_de_17.11.16.pdf",
+   "sha": "f401180e008c8e222a3dd4d77b078abb7e96a6d28e1733e1bf029fce280c58a5",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1125_de_17.11.16.pdf"
+   "bytes": 143275,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1125_de_17.11.16.pdf",
+   "sha": "9a35c4ccfda1d911fdd469ada42178b7716944c47fc6d6d9b778c4dc581287c1",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1126_de_10.01.17.pdf"
+   "bytes": 67292,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1126_de_10.01.17.pdf",
+   "sha": "4c035100e6ee0398d5c2bf008a34c25339768902cfc8031b1c7ab54d4f61f70f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1127_de_28.11.16.pdf"
+   "bytes": 127495,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1127_de_28.11.16.pdf",
+   "sha": "783a59f918d4ce79c7431b0d07946836cef45f7616b1ab91e1348bc2dc19c005",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1128_de_28.11.16.pdf"
+   "bytes": 85841,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1128_de_28.11.16.pdf",
+   "sha": "9605d308e5726c1577dcc012133357a71ff661ab0783e14077d8e1a85f509ed7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1129_de_28.11.16.pdf"
+   "bytes": 85531,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1129_de_28.11.16.pdf",
+   "sha": "c4533e0a5abce510dd1e49d55bd275faed630fc8853d318096e80501c5ebe94f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1130_de_28.11.16.pdf"
+   "bytes": 108754,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1130_de_28.11.16.pdf",
+   "sha": "ba7dc57e9097d4175bb66b7afd60d3afaa3816b243d9c0767e0abace8912a301",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1131_de_30.11.16.pdf"
+   "bytes": 165352,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1131_de_30.11.16.pdf",
+   "sha": "5972105d297825d2d34777e89dd1580e4a7fc7fbbc9d585ada5b91391573d398",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1132_de_06.12.16.pdf"
+   "bytes": 109453,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1132_de_06.12.16.pdf",
+   "sha": "2f8d4a4d72f206bbacf0fccae2b131535f86197a6a356dd5d07336a7837d7eb5",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1133_de_06.12.16.pdf"
+   "bytes": 76743,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1133_de_06.12.16.pdf",
+   "sha": "d1c7917de9a901420305a1026e3918317e78268be2cccf855ca0e5191663eb5b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1134_de_13.12.16.pdf"
+   "bytes": 118818,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1134_de_13.12.16.pdf",
+   "sha": "563c42e37ec173bc92e10d23e9465b63fcb5604e6376170f2ab5d85e94c6c9a6",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1135_de_14.12.16.pdf"
+   "bytes": 144728,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1135_de_14.12.16.pdf",
+   "sha": "2e9940b633d0d30d299997cfec210d2f3a478f9f4d0f46cff24cb8eaddc618cc",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1136_de_16.12.16.pdf"
+   "bytes": 148417,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1136_de_16.12.16.pdf",
+   "sha": "57ffb340f2f21ce82acfd0ec9e4e649518e633580ebf34b8240e163e0177c6fe",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1137_de_16.12.16.pdf"
+   "bytes": 489764,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1137_de_16.12.16.pdf",
+   "sha": "31e199ee92670f05d04b53a7c9f02f22b601e190fc863347a8e77cfc52d52eae",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1138_de_19.12.16.pdf"
+   "bytes": 832021,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1138_de_19.12.16.pdf",
+   "sha": "b8b3ea2ace13669285d5a50c4c9bb4e5fd5b6f51cfb6db277d255832727ed379",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1139de_21.12.16.pdf"
+   "bytes": 46566,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1139de_21.12.16.pdf",
+   "sha": "81565a1e7b78a0abf6b8ed35d61b79448c4d8c41cd45902de8e20bddaf761a3e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1140_de_22.12.16.pdf"
+   "bytes": 50035,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1140_de_22.12.16.pdf",
+   "sha": "c8fb6781e3623578c70a8ba0bbd3b483fcac76a9cba790210064644ebae2e3d5",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1141_de_22.12.16.pdf"
+   "bytes": 49512,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1141_de_22.12.16.pdf",
+   "sha": "b684d19e6bd69032daab4c285362d869d65672634680e0f951b9f8984c6b22ff",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1142_de_26.12.16.pdf"
+   "bytes": 40099,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1142_de_26.12.16.pdf",
+   "sha": "6e60ac9f9f197fe495096b3dab9b89547074b7dc57bda1227249e4fece183f50",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1143_de_27.12.16.pdf"
+   "bytes": 164141,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1143_de_27.12.16.pdf",
+   "sha": "1893c2aad117666dbbd5f0e1d9009847f4874eae2eace4a0023e4d549818b766",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1144_de_27.12.16.pdf"
+   "bytes": 137055,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1144_de_27.12.16.pdf",
+   "sha": "4b1af68b675bd903a2aac260727043eda9988f6402b93e3a7fc47d62ee93c91d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1145_de_27.12.16.pdf"
+   "bytes": 160434,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1145_de_27.12.16.pdf",
+   "sha": "6ae6e37a500935d970c12625c33272c5502e63a08d874e46d2b139e3037643bf",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1146_de_27.12.16.pdf"
+   "bytes": 137621,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1146_de_27.12.16.pdf",
+   "sha": "72aca57d40564932b4d43181f033dc51b2c412b7e362ae8865fe0c051e4714e0",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1147_de_27.12.16.pdf"
+   "bytes": 175659,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1147_de_27.12.16.pdf",
+   "sha": "3240c8db09af2be9a1a0e32c6c953684891b285798653bebafa22580081cdb7a",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1148_de_27.12.16.pdf"
+   "bytes": 59552,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1148_de_27.12.16.pdf",
+   "sha": "f07027068d8f34bd4b06bf06f71d93c791cb08beea0ac5d523595406b4d8a20b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1149_de_27.12.16.pdf"
+   "bytes": 159712,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1149_de_27.12.16.pdf",
+   "sha": "73d316ac02a7cc81edc97ee4c557d08988eccc30d0091dece843ec8ab1a3eca7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1150_de_27.12.16.pdf"
+   "bytes": 106111,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1150_de_27.12.16.pdf",
+   "sha": "89727bee4648749abd1da4176976ae2fd237732f6d044ecb6bffa5673ba9cf86",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1151_de_27.12.16.pdf"
+   "bytes": 166959,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1151_de_27.12.16.pdf",
+   "sha": "f1cd16ae524f49083f3f83bccaba9f34d2f176942f4ffeb393d19443193be377",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1152_de_27.12.16.pdf"
+   "bytes": 152876,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1152_de_27.12.16.pdf",
+   "sha": "32af5a92255f6b5819965d983e981c13e21d496de4130b0eaf5b28f30bc9e6a7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1153_de_28.12.16.pdf"
+   "bytes": 107788,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1153_de_28.12.16.pdf",
+   "sha": "142a244718f2985d6c6d13d7b059baf386a6daa9d820f081a479cc5ac04faecc",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1154_de_28.12.16.pdf"
+   "bytes": 132057,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1154_de_28.12.16.pdf",
+   "sha": "3a2fa2417b31fbb1c6ea2855935384d2455941af30ca31b701241ac052b78f51",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1155_de_28.12.16.pdf"
+   "bytes": 276648,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1155_de_28.12.16.pdf",
+   "sha": "6ddaf7b14a2557568d7405f7a43404f0cd059fab2a2c9d9748fe8a1c47d12e52",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1156_de_28.12.16.pdf"
+   "bytes": 901633,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1156_de_28.12.16.pdf",
+   "sha": "40dd40cdc2084824faac3f1b97a2241e0985e12f41bac4b95f2d30dd44e5e6d0",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1157_de_29.12.16.pdf"
+   "bytes": 2999422,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1157_de_29.12.16.pdf",
+   "sha": "531f41167a33ab2a7c56b3c17a1bf7de6d47223e263b86e8586fcfd36eb537b0",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1158_de_29.12.16.pdf"
+   "bytes": 125266,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1158_de_29.12.16.pdf",
+   "sha": "624e33490c5e38a1fb4deed2aba35e00f904c7093d920c208f0eed66813a3140",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1159_de_29.12.16.pdf"
+   "bytes": 154527,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1159_de_29.12.16.pdf",
+   "sha": "2a5ab3f2b6fd19d33c40c7e66248d12fce67c968af6d1db3d04ee6cfc3d1255e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1160_de_29.12.16.pdf"
+   "bytes": 3055134,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1160_de_29.12.16.pdf",
+   "sha": "7d39683c037689508a65c3649d0df72353916d6444407606e94efb43e388536d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1161_de_04.01.17.pdf"
+   "bytes": 60099,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1161_de_04.01.17.pdf",
+   "sha": "aee52c7229597feccfc36f198c426edaf4c60e9f5d7fd41c4e9567905e5b6f0b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1162_de_04.01.17.pdf"
+   "bytes": 61565,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1162_de_04.01.17.pdf",
+   "sha": "cd14ae5756bd5c9d05dac94de05ce31abf34ce408763dd3738cf53471fe8e96b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1163_de_04.01.17.pdf"
+   "bytes": 109263,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1163_de_04.01.17.pdf",
+   "sha": "4c29eb602919d396d97202dcb1160c561b5f17ff973f5aee96fa8237f6948d15",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1164_de_04.01.17.pdf"
+   "bytes": 298729,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1164_de_04.01.17.pdf",
+   "sha": "3069d47b268211705e881057e8f0eed886c0c989fb80bd58ba35f9463ff12da7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1165_de_16.01.17.pdf"
+   "bytes": 225969,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1165_de_16.01.17.pdf",
+   "sha": "e9c4b38f8f190a94e9c1b799233aa1c2a700d52f2b37bc0a8d5caeb1da3f5949",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1166_de_16.01.17.pdf"
+   "bytes": 43750,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1166_de_16.01.17.pdf",
+   "sha": "93b10a4c3434f2264793e83938aaf01477e19877bed242dab3724c2f58601753",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1167_de_16.01.17.pdf"
+   "bytes": 47695,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1167_de_16.01.17.pdf",
+   "sha": "ce67f33266550912abe4934a528f1c3c278212e00097128a4737a26119325eb7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1168_de_16.01.17.pdf"
+   "bytes": 7907529,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1168_de_16.01.17.pdf",
+   "sha": "b0527e3bb08124afe5bb06ffbebae09051fd069ef2d124328cf031527e8c59fe",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1178-17 Disp e redu o base c lculo ICMS opera es internas querosene de avia o - QAV Conv nio CONFAZ ICMS n 73-16.pdf"
+   "bytes": 146992,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1178-17 Disp e redu o base c lculo ICMS opera es internas querosene de avia o - QAV Conv nio CONFAZ ICMS n 73-16.pdf",
+   "sha": "0490a7fda6a3995d982dd6f936a2bd85a7136a5dc44de27a40fec4cec4a2e696",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1187-17 Disp e sobre parcelamento de Tributos Estaduais. Revogada pela Lei 2.192_2025.pdf"
+   "bytes": 92431,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2017/Lei n 1187-17 Disp e sobre parcelamento de Tributos Estaduais. Revogada pela Lei 2.192_2025.pdf",
+   "sha": "5efe742d8e0dcb733d3df97d06d5e950bfc58434fe0f4d12ca5ba3573701cca1",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2020/LEI 1446-2020 Institui Programa de Recupera o de Cr ditos Tribut rios REFIS.pdf"
+   "bytes": 524409,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2020/LEI 1446-2020 Institui Programa de Recupera o de Cr ditos Tribut rios REFIS.pdf",
+   "sha": "bc87be37bd254e77809aae38279050a09fcbfc73da091b889a3e24c4a59b43a7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei 1.498-21 altera a Lei 059-93 - Art. 5 XIX.pdf"
+   "bytes": 223408,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei 1.498-21 altera a Lei 059-93 - Art. 5 XIX.pdf",
+   "sha": "c1f3de052a767e9006d2dd688c4ec4662e8ede329850b930a43a8f35a7570595",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei 1.513-21 altera a Lei 059-93 - Art. 32 b 20 - g s liquefeito de petr leo.pdf"
+   "bytes": 339550,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei 1.513-21 altera a Lei 059-93 - Art. 32 b 20 - g s liquefeito de petr leo.pdf",
+   "sha": "2f85a5b997c7da8b585b0fb9fa8b0991f0889497d044264dcabac8ddece180fe",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei 1608-21 Altera a Lei 059-93 - DIFAL.pdf"
+   "bytes": 607979,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei 1608-21 Altera a Lei 059-93 - DIFAL.pdf",
+   "sha": "054c74b028ba487453db90de1551d01aa38c7d2f8ea4eebdf2ef2fa1628163cd",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.456-21 Disp e sobre a dispensa dos d bitos fiscais referentes a multas e juros de mora decorrentes do atraso no IPVA.pdf"
+   "bytes": 602068,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.456-21 Disp e sobre a dispensa dos d bitos fiscais referentes a multas e juros de mora decorrentes do atraso no IPVA.pdf",
+   "sha": "4177c3a6f104064734f3d5ed5176f5f2a374681730a3a8a4c5500cf7d420457f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.457-21 Revigora e altera a Lei n 1.178-2017 que disp e sobre a redu o de base de c lculo do ICMS nas opera es internas QAV.pdf"
+   "bytes": 592689,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.457-21 Revigora e altera a Lei n 1.178-2017 que disp e sobre a redu o de base de c lculo do ICMS nas opera es internas QAV.pdf",
+   "sha": "3ac560e50a28f71b2ccb6de17202fad66809e7a4fb374def965ce3d083ff0bf1",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.458-21 Disp e sobre a cria o de incentivo tribut rio a estabelecimentos industriais localizados no Estado de Roraima.pdf"
+   "bytes": 607045,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.458-21 Disp e sobre a cria o de incentivo tribut rio a estabelecimentos industriais localizados no Estado de Roraima.pdf",
+   "sha": "a27aec9893f09f4d5bdd3c33e96190646e2569aa1c43163bdbf9ab72a1e62471",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.459-21 ANEXO Concede isen o do ICMS incidente nas opera es e correspondentes presta es de servi o de transporte Coronavirus.pdf"
+   "bytes": 590325,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.459-21 ANEXO Concede isen o do ICMS incidente nas opera es e correspondentes presta es de servi o de transporte Coronavirus.pdf",
+   "sha": "8f67d03b46f832ff14a5a1069a901eb4d915e6d0eac4fce0266538ef5683b281",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.459-21 Concede isen o do ICMS incidente nas opera es e correspondentes presta es de servi o de transporte Coronavirus.pdf"
+   "bytes": 599280,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.459-21 Concede isen o do ICMS incidente nas opera es e correspondentes presta es de servi o de transporte Coronavirus.pdf",
+   "sha": "ca496328994d23c3dfbc1ed8fdb3a4e6b6a66b233130c3a4b63d0ee9569dc9ad",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.489-21 Altera a Lei n 072-1994 - Contecioso.pdf"
+   "bytes": 592938,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.489-21 Altera a Lei n 072-1994 - Contecioso.pdf",
+   "sha": "ad2d76a385dfa537a23de97793c622647f92da865a4682ebc27c9965430539fe",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.545-21 INCENTIVOS FISCAIS DE PROJETOS CULTURAIS NO ESTADO DE RORAIMA.pdf"
+   "bytes": 691233,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2021/Lei n 1.545-21 INCENTIVOS FISCAIS DE PROJETOS CULTURAIS NO ESTADO DE RORAIMA.pdf",
+   "sha": "c502168f07c6d6b0c7c04575762adbccb22921a683375f44270d9f3073dbd608",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei 1.640_22 - Altera a Lei n 059-_93 - Arts. 34 e 76.pdf"
+   "bytes": 256451,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei 1.640_22 - Altera a Lei n 059-_93 - Arts. 34 e 76.pdf",
+   "sha": "5cf26bcff6ecfa399c19606c4ec596c656c0b2ae654865dbf9f09305301a9258",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei 1.653_22 - Altera a Lei n 059-93 - Art. 32 c combust vel1111.pdf"
+   "bytes": 451191,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei 1.653_22 - Altera a Lei n 059-93 - Art. 32 c combust vel1111.pdf",
+   "sha": "718ecf8f5e2dcc4a90e5c613a8346cb4ae2bf99c58571451ebb1d50287dfa578",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei 1.767_22 - Altera a Lei n 059-93 - Art. 32 I d 20 aliquota modal.pdf"
+   "bytes": 663033,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei 1.767_22 - Altera a Lei n 059-93 - Art. 32 I d 20 aliquota modal.pdf",
+   "sha": "7db7daadcbd9e1cca538a232b5a69d50e33d6e4d776648e9b2902a76900c0afe",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei 1.769-22 Incorpora o Convenio ICMS 199_22 e Altera a Lei 059-93 - Art. 32-A.pdf"
+   "bytes": 665113,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei 1.769-22 Incorpora o Convenio ICMS 199_22 e Altera a Lei 059-93 - Art. 32-A.pdf",
+   "sha": "6cef15c7219ee76728886bbb56c6bce574bcbf3d394c0e90e3a9c30bc800f1cf",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei n 1.630-2022 Altera a Lei 215_98.pdf"
+   "bytes": 272365,
+   "checked": "2026-12-16",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei n 1.630-2022 Altera a Lei 215_98.pdf",
+   "sha": "d31451e16094ca62612c5107e7235868f2c160df8015a177c75811eb5d47f219",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei n 1.685-22 Incorpora o Convenio ICMS 26_21.pdf"
+   "bytes": 606868,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei n 1.685-22 Incorpora o Convenio ICMS 26_21.pdf",
+   "sha": "b25b3a57f49c3c64f034b768a250bcdbb7d76869771502e17f5c041323fdaf7f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei n 1.688_22 Incorpora legisla o tribut ria estadual o Conv nio ICMS 178_21 que prorroga as disposi es de conv nios ICMS.pdf"
+   "bytes": 689033,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2022/Lei n 1.688_22 Incorpora legisla o tribut ria estadual o Conv nio ICMS 178_21 que prorroga as disposi es de conv nios ICMS.pdf",
+   "sha": "2260debe303c969d7e6f0293997e033c69098fa13cc02fff458c67bab8975807",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.835_23 - Altera a Lei n 059-93 - acrescenta 3 no art. 103 desconto at 10 no IPVA.pdf"
+   "bytes": 208732,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.835_23 - Altera a Lei n 059-93 - acrescenta 3 no art. 103 desconto at 10 no IPVA.pdf",
+   "sha": "08130f4e4eba26c5706bde26ed394e3991c854e6251f000fc76f3c0c1dda0593",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.860_23 - Altera a Lei n 059-93 - acrescenta o art. 132-C 2 via da RG.pdf"
+   "bytes": 286499,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.860_23 - Altera a Lei n 059-93 - acrescenta o art. 132-C 2 via da RG.pdf",
+   "sha": "49248622e137a5b92ed91b347d3a567edd87fa9f465abf44c6a15784b1c8df5d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.864_23 - Altera a Lei n 059-93 - art. 163.pdf"
+   "bytes": 86919,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.864_23 - Altera a Lei n 059-93 - art. 163.pdf",
+   "sha": "b8e54d95abab24a43bf5d31ae6a8578ffe2c6cf77eac56420204c138fd0b9667",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.866_23 - Altera a Lei n 1.446_2020 - REFIS.pdf"
+   "bytes": 111491,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.866_23 - Altera a Lei n 1.446_2020 - REFIS.pdf",
+   "sha": "f564edd9bb2a9f4c2eb8d0364a18e9567b9ed26ab081d0f7cde6f6322a239729",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.869_23 - Altera a Lei n 059-93 - IV do art. 132.pdf"
+   "bytes": 97566,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.869_23 - Altera a Lei n 059-93 - IV do art. 132.pdf",
+   "sha": "4656c1546334e8f47c15b1ed4dc8d03c3fedb96631aab26d68983838f6935b24",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.904_23 Incorpora legisla o tribut ria estadual o Conv nio ICMS n 15 de 31.03.23 do CONFAZ.pdf"
+   "bytes": 113885,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2023/Lei 1.904_23 Incorpora legisla o tribut ria estadual o Conv nio ICMS n 15 de 31.03.23 do CONFAZ.pdf",
+   "sha": "cb2f50c5232c15a0b9e184ac2f2c8f9c1effd0f5c8536383b41e4d92bb7b7452",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 1.953_24 Altera a Lei 059-93 - Multas.pdf"
+   "bytes": 174033,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 1.953_24 Altera a Lei 059-93 - Multas.pdf",
+   "sha": "1d7ae285ce9847c6226e4e7302cb2bfd1a3440009b7a8b578116eaf047cafe81",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 1.956_24 Institui isen o do ITCD para Programa Federal Minha Casa Minha Vida.pdf"
+   "bytes": 112775,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 1.956_24 Institui isen o do ITCD para Programa Federal Minha Casa Minha Vida.pdf",
+   "sha": "10a24815becb4a874404804aa7dded8ee616a0be98dc807fcad4420626f4c7a1",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 1.965_24 Altera o 4 do Art. 96 da Lei 059_93.pdf"
+   "bytes": 78032,
+   "checked": "2026-12-16",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2024/Lei 1.965_24 Altera o 4 do Art. 96 da Lei 059_93.pdf",
+   "sha": "a6e15fa57e1a07d44371095582ac4961d88fb91039829fd865acdbf3ab69745d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
@@ -5861,6 +6728,6 @@
   }
  ],
  "folders": 813,
- "pending": 457,
+ "pending": 337,
  "version": 1
 }

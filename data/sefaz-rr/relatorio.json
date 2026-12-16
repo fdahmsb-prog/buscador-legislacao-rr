@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "failures": [
   [
    "12 - PMPF - CIMENTO/2023",
@@ -64,10 +64,6 @@
   [
    "03 - NORMAS CONFAZ/NORMAS CONFAZ VERSAO 69/Indices/Protocolo/Assunto",
    "Listagem vazia ou não reconhecida"
-  ],
-  [
-   "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1027_de_15.01.16_Dispe_sobre_o_Plano_Plurianual_-_PPA_para_o_quadrinio_2016-2019.pdf",
-   "Arquivo acima do limite"
   ]
  ]
 }
