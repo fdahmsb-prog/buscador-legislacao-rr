@@ -51,6 +51,7 @@
   "34",
   "35",
   "36",
+  "38",
   "39",
   "3a",
   "3b",
@@ -92,6 +93,7 @@
   "63",
   "64",
   "65",
+  "66",
   "67",
   "68",
   "69",
@@ -132,9 +134,11 @@
   "8e",
   "8f",
   "90",
+  "91",
   "92",
   "93",
   "94",
+  "95",
   "96",
   "97",
   "98",
@@ -142,12 +146,15 @@
   "9a",
   "9b",
   "9c",
+  "9f",
   "a0",
+  "a1",
   "a2",
   "a3",
   "a5",
   "a6",
   "a7",
+  "a8",
   "a9",
   "aa",
   "ab",
@@ -161,11 +168,13 @@
   "b4",
   "b5",
   "b6",
+  "b7",
   "b8",
   "b9",
   "ba",
   "bb",
   "bc",
+  "bd",
   "be",
   "bf",
   "c1",
@@ -181,6 +190,7 @@
   "cc",
   "cd",
   "ce",
+  "cf",
   "d0",
   "d1",
   "d2",
@@ -188,6 +198,7 @@
   "d4",
   "d5",
   "d6",
+  "d7",
   "d9",
   "da",
   "db",
@@ -198,6 +209,7 @@
   "e0",
   "e1",
   "e2",
+  "e4",
   "e5",
   "e6",
   "e8",
@@ -214,12 +226,13 @@
   "f8",
   "f9",
   "fa",
+  "fb",
   "fc",
   "fd",
   "fe",
   "ff"
  ],
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "errors": 16,
  "files": [
   {
@@ -5431,175 +5444,476 @@
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/1027-25 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 27 ST REMETENTE.pdf"
+   "bytes": 632983,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/1027-25 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 27 ST REMETENTE.pdf",
+   "sha": "200fec74efcc6e274c9cb8b11190bc9acf6561001424ade09c05af61533653c6",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/559-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO.pdf"
+   "bytes": 652265,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/559-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO.pdf",
+   "sha": "e094c7ed76b7c86cea399e8822182b7cf9c5318697c548a43740ff0378111ee0",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/604-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO GARROTE e NOVILHA.pdf"
+   "bytes": 639507,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/604-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO GARROTE e NOVILHA.pdf",
+   "sha": "ad11674a32a22e05e51d8f49caa00330c1972e6977be4ca4e04621b36c89267b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/708-25 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 9423.pdf"
+   "bytes": 635663,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/708-25 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 9423.pdf",
+   "sha": "8ac564503df088843e912eae7e269ee3bf132d449ae0b80dba3a33c5cfb404ba",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/708-25 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 94230.pdf"
+   "bytes": 635663,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/708-25 Altera o Anexo III da SEFAZGABPORTARIA N 153-99 o codigo 94230.pdf",
+   "sha": "8ac564503df088843e912eae7e269ee3bf132d449ae0b80dba3a33c5cfb404ba",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/PORTARIA 1225-25 PMPF CERVEJA E CHOPE.pdf"
+   "bytes": 712178,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/PORTARIA 1225-25 PMPF CERVEJA E CHOPE.pdf",
+   "sha": "709fcd3dcb47b266e70be4f1838de8348c0125ed5a00c6ebba87aad2362475cc",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/PORTARIA 979-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf"
+   "bytes": 997975,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/PORTARIA 979-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf",
+   "sha": "7456a418c5c45d55134305199634d8bee0d64a160533d7492e09e85c7c08f205",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/Portaria 1171-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf"
+   "bytes": 998894,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/Portaria 1171-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf",
+   "sha": "bbf914989a46a29efb25fdfd6cb0f664865ef784c4f1af1e41ddc4fd5099eb4a",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/Portaria 1224-25 UFERR 2026 - VALOR 540 57.pdf"
+   "bytes": 632646,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/Portaria 1224-25 UFERR 2026 - VALOR 540 57.pdf",
+   "sha": "b6d1e28f8f036ec1f5c6d5173cc34f734b946e87bf9c4c35c22f3d8b724f58de",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/Portaria n 1224-25 UFERR 2026 - VALOR 540 57.pdf"
+   "bytes": 632960,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/08 - PORTARIAS/2025/Portaria n 1224-25 UFERR 2026 - VALOR 540 57.pdf",
+   "sha": "2fe7b70fc16dc7d057bd9d4b12c57528df158159500848acfa1b22289a3bacab",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2018/001-18 INSTRUÇÃO NORMATIVA - PROCEDIMENTOS - REQUERIMENTO NÃO-INCIDENCIA ISENÇÃO DE IPVA ATUALIZADO IN 14-26.pdf"
+   "bytes": 656379,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2018/001-18 INSTRUÇÃO NORMATIVA - PROCEDIMENTOS - REQUERIMENTO NÃO-INCIDENCIA ISENÇÃO DE IPVA ATUALIZADO IN 14-26.pdf",
+   "sha": "6b5418d0401ea750dc736cd250efe7512b712f5ec6e44091b81b7cf9d148ea56",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2019/003-19 INSTRU O NORMATIVA - PROCEDIMENTOS NA ENTRADA DE MERCADORIAS DESTINADAS EXPORTA O 2019.PDF"
+   "bytes": 262768,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2019/003-19 INSTRU O NORMATIVA - PROCEDIMENTOS NA ENTRADA DE MERCADORIAS DESTINADAS EXPORTA O 2019.PDF",
+   "sha": "f0a94303d50b26cb8c8a0a6ef28240f9c9d83f9b04b851a3365ec1643de506df",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2020/INSTRU O NORMATIVA 001-2020 - REVOGA A INSTRU O NORMATIVA 001-2017.pdf"
+   "bytes": 373898,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2020/INSTRU O NORMATIVA 001-2020 - REVOGA A INSTRU O NORMATIVA 001-2017.pdf",
+   "sha": "f084144defbc24bb5288372a031a4ab1c33d83321b98c8d630d1cb9c00c877d4",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2020/INSTRU O NORMATIVA 002-2020 - PROCEDIMENTOS NA ENTRADA DE MERCADORIAS - EC 87-15 - DIFRENCIAL DE ALIQUOTAS.pdf"
+   "bytes": 628533,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2020/INSTRU O NORMATIVA 002-2020 - PROCEDIMENTOS NA ENTRADA DE MERCADORIAS - EC 87-15 - DIFRENCIAL DE ALIQUOTAS.pdf",
+   "sha": "5d273001867897a96359516b43f8c90659053e1cbd1716997f5477e1c181e103",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2021/INSTRU O NORMATIVA 008-2021 - Disp e obrigatoriedade emiss o NF-e opera es com gado bovino su no caprino ovino - Revogada pela Instru o n 009-21.pdf"
+   "bytes": 628260,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2021/INSTRU O NORMATIVA 008-2021 - Disp e obrigatoriedade emiss o NF-e opera es com gado bovino su no caprino ovino - Revogada pela Instru o n 009-21.pdf",
+   "sha": "5eb8626905a0809119dc55647d4193f1586de651cd37c6d1a915b0d9986169fe",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2021/INSTRU O NORMATIVA 009-2021 - REVOGA A INSTRU O NORMATIVA 008-2021.pdf"
+   "bytes": 597060,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2021/INSTRU O NORMATIVA 009-2021 - REVOGA A INSTRU O NORMATIVA 008-2021.pdf",
+   "sha": "6da4c32ea0835e2d9a1b5b0e77b07e0d8400928ac1cfae4a8f3afe66400ac950",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2022/INSTRU O NORMATIVA 001_22 - VALOR RENAL ART 77 DA LEI 059_93 - COTACAO DO ITCD.pdf"
+   "bytes": 619518,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2022/INSTRU O NORMATIVA 001_22 - VALOR RENAL ART 77 DA LEI 059_93 - COTACAO DO ITCD.pdf",
+   "sha": "a99197897f031a38715b60756749738867a7c84d1cc9f609fb75f94d468a12fc",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2022/INSTRU O NORMATIVA 002_22 - REGOGA O A INSTRU O NORMTATIVA 001_2022.pdf"
+   "bytes": 608710,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2022/INSTRU O NORMATIVA 002_22 - REGOGA O A INSTRU O NORMTATIVA 001_2022.pdf",
+   "sha": "cb005e9a72b7f85fce98bfb13b87201d8307be50ff17a40d38875f5aef2e957c",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2023/002-23 INSTRU O NORMATIVA - PROCEDIMENTOS NA ENTRADA DE MERCADORIAS DESTINADAS EXPORTA O - REVOGA A INSTRU O 003-19.pdf"
+   "bytes": 617008,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2023/002-23 INSTRU O NORMATIVA - PROCEDIMENTOS NA ENTRADA DE MERCADORIAS DESTINADAS EXPORTA O - REVOGA A INSTRU O 003-19.pdf",
+   "sha": "fbb1fc45f8d9977b7e6df7221b0969fb7ab6618eb9e10de7058632fd633858de",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2023/007-23 INSTRU O NORMATIVA - produtor rural pessoa f sica que optar pela unifica o cadastral de unidades produtoras rurais nos termos do Decreto n 34.880-23 1.pdf"
+   "bytes": 672506,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2023/007-23 INSTRU O NORMATIVA - produtor rural pessoa f sica que optar pela unifica o cadastral de unidades produtoras rurais nos termos do Decreto n 34.880-23 1.pdf",
+   "sha": "6faba1988d3cf276bd784947e639c01c24f387e3c935d4fdb1b28e2ddcdc5504",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2024/001-24 ALTERA A INSTRU O NORMATIVA 007-23 unifica o cadastral de unidades produtoras rurais nos termos do Decreto n 34.880-23 1.pdf"
+   "bytes": 617866,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2024/001-24 ALTERA A INSTRU O NORMATIVA 007-23 unifica o cadastral de unidades produtoras rurais nos termos do Decreto n 34.880-23 1.pdf",
+   "sha": "a1f0581d2cd9f5ed65100d64a934f786981e9c6d2f8b486697cc6a751070a03e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2024/002-24 Disp e sobre os requisitos a serem cumpridos para a exclus o de d bitos de Exporta o 1.pdf"
+   "bytes": 626498,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2024/002-24 Disp e sobre os requisitos a serem cumpridos para a exclus o de d bitos de Exporta o 1.pdf",
+   "sha": "254b086d84cd9091549a275f7753d8cd6461fec31b8017c3bd0bc9b7367773ee",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2024/003-24 ALTERA A INSTRU O NORMATIVA 001-18 Disp e sobre a normatiza o de proc aos pedidos de n o incid ncia isen o e redu o de al quota de IPVA.pdf"
+   "bytes": 611521,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2024/003-24 ALTERA A INSTRU O NORMATIVA 001-18 Disp e sobre a normatiza o de proc aos pedidos de n o incid ncia isen o e redu o de al quota de IPVA.pdf",
+   "sha": "c5a7580d6494422c3aaa01a91ac85ba1b7049e602a5c7cab88ef4192b67c894f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2024/005_24 Altera a Instru o Normativa n 001_2018.pdf"
+   "bytes": 615905,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2024/005_24 Altera a Instru o Normativa n 001_2018.pdf",
+   "sha": "190cfcb8d1c211107b89bf26bdcb6ecb3626c887c34c999703066015328752e7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/001-25 Estabele diretrizes e procedimentos para credenciamento do credito presumido de energia eletrica 1.pdf"
+   "bytes": 309384,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/001-25 Estabele diretrizes e procedimentos para credenciamento do credito presumido de energia eletrica 1.pdf",
+   "sha": "e2038dfcf3c1cb95f2d2d178586f8a425e8e9e30ebb6427d478d00d4f7c0a4e2",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/002_25 Altera a Instru o Normativa n 001_2018 - Procedimentos aos pedidos de n o incid ncia isen o e redu o de al quota de IPVA.pdf"
+   "bytes": 847141,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/002_25 Altera a Instru o Normativa n 001_2018 - Procedimentos aos pedidos de n o incid ncia isen o e redu o de al quota de IPVA.pdf",
+   "sha": "1beae52793b20f0dc1dc046e133bd04e944c15fb959b1af746d44e986862f991",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/003-25 Disciplina os procedimento para a concess o de incentivo fiscal dos projetos culturais e esportivos - Alterada pela IN 011_2025.pdf"
+   "bytes": 245622,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/003-25 Disciplina os procedimento para a concess o de incentivo fiscal dos projetos culturais e esportivos - Alterada pela IN 011_2025.pdf",
+   "sha": "35366f411a32050877a9a1487f556e88a909be96976cc5979d7881f4e7c05c68",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/004_25 Altera a Instru o Normativa n 001_2018 - Procedimentos aos pedidos de n o incid ncia isen o e redu o de al quota de IPVA.pdf"
+   "bytes": 637665,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/004_25 Altera a Instru o Normativa n 001_2018 - Procedimentos aos pedidos de n o incid ncia isen o e redu o de al quota de IPVA.pdf",
+   "sha": "a78f80854d837aa45c70d620fc40ae08ffcfcadd39efeb03f2253df0bf950f78",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/009_25 Altera a Instru o Normativa n 001_2025 - Estabele diretrizes e procedimentos para credenciamento do credito presumido de energia eletrica.pdf"
+   "bytes": 640564,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/009_25 Altera a Instru o Normativa n 001_2025 - Estabele diretrizes e procedimentos para credenciamento do credito presumido de energia eletrica.pdf",
+   "sha": "1d939740c5c7d8387ff50d8ae3d45dc7c9b2c78b1c9776a3825ee5fcbc7cf762",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/011_25 Altera a Instru o Normativa n 003_2025 - Disciplina os procedimentos para a concess o de incentivo fiscal dos projetos culturais e esportivos.pdf"
+   "bytes": 665551,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2025/011_25 Altera a Instru o Normativa n 003_2025 - Disciplina os procedimentos para a concess o de incentivo fiscal dos projetos culturais e esportivos.pdf",
+   "sha": "625727f70a4f73ae710a5e7cd331a77a58f2baac4631326958a80b52b3847518",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/005-26 Institui a Central de Serviços da Secretaria de Estado da Fazenda, disciplinando o acesso, as comunicações eletrônicas - CPM-e..pdf"
+   "bytes": 641368,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/005-26 Institui a Central de Serviços da Secretaria de Estado da Fazenda, disciplinando o acesso, as comunicações eletrônicas - CPM-e..pdf",
+   "sha": "ecb08e1a6a4bd5e54ee6f933356a929b9ba2ef9126b76645411be262463f3bef",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/006-26 Atestado de Liderança - Anexo I (1).pdf"
+   "bytes": 64592,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/006-26 Atestado de Liderança - Anexo I (1).pdf",
+   "sha": "1f9c9c534db961330cff829bac215744a7ca1254d6d6f3c38e7bdbbba638f48a",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/006-26 Declaração Única para Inscrição Simplificada no Cadastro Produtor Rural - Anexo I (1).pdf"
+   "bytes": 65851,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/006-26 Declaração Única para Inscrição Simplificada no Cadastro Produtor Rural - Anexo I (1).pdf",
+   "sha": "cb512d903068d3786e24445f52e647f18473f5f9f28528b0f82b6ae82d681172",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/006-26 Dispõe procedimento simplificado para inscricao no Cadastro de Produtor Rural para indígena, para agricultor familiar e a demais produtores. (1).pdf"
+   "bytes": 632463,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/006-26 Dispõe procedimento simplificado para inscricao no Cadastro de Produtor Rural para indígena, para agricultor familiar e a demais produtores. (1).pdf",
+   "sha": "b7afdc57d38081cacc5293ab788232d3f5281a6d8ed3576137c45ace1c9cac17",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/006-26 Modelo de Procuração - Anexo II (1).pdf"
+   "bytes": 65172,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/006-26 Modelo de Procuração - Anexo II (1).pdf",
+   "sha": "738eab3cc8137589ec41d866bb51606878cebfdde28d409030cf683ffff9f1aa",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/008-26 Estabelece o modelo do Requerimento de Parcelamento e do Termo de Confissão de Dívida e Compromisso de Pagamento relativos ao Imposto sobre o ITCD.pdf"
+   "bytes": 642923,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/008-26 Estabelece o modelo do Requerimento de Parcelamento e do Termo de Confissão de Dívida e Compromisso de Pagamento relativos ao Imposto sobre o ITCD.pdf",
+   "sha": "4ed74c2df2903e8e3590df4e8d766b98c670b3a518f0039f4c92a0f9df263dea",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/008-26 Requerimento de Parcelamento ITCD.pdf"
+   "bytes": 97396,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/008-26 Requerimento de Parcelamento ITCD.pdf",
+   "sha": "9576bf525e655b26f3c3e71617025ec6a89fb19adb8d034ec5c0fbc6a653191f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/013-26 Dispoe os requisitos e procedimentos de concessão de CGF para trabalho de COWORKING.pdf"
+   "bytes": 681970,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/013-26 Dispoe os requisitos e procedimentos de concessão de CGF para trabalho de COWORKING.pdf",
+   "sha": "fabc4ede22046dc7bf023c075330ca657ff3d03a9e3c81a19d802d8b73c0337a",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/014-26 Altera a Instrução Normativa 001-18 - Procedimentos - Requerimento Não-Incidência, Isenção, Redução de Alíquota, Imunidade.pdf"
+   "bytes": 660365,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/014-26 Altera a Instrução Normativa 001-18 - Procedimentos - Requerimento Não-Incidência, Isenção, Redução de Alíquota, Imunidade.pdf",
+   "sha": "fb4ec26f8cf602867e931424c2dfd534e60e33406e7569d45d732b1427cbcb57",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/Instrução Normativa n 002-26 Retifica o extempor nea da Escritura o Fiscal Digital do ICMSIPI EFD-ICMSIPI e da Guia de Informa o Mensal do ICMS GIM.pdf"
+   "bytes": 664970,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/10 - INSTRUÇÃO NORMATIVA/2026/Instrução Normativa n 002-26 Retifica o extempor nea da Escritura o Fiscal Digital do ICMSIPI EFD-ICMSIPI e da Guia de Informa o Mensal do ICMS GIM.pdf",
+   "sha": "5dc17581ab90bf487cf9f26bb93aaa5f5fff6f6662746ff8647c15df311536ed",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "02 - LEGISLACAO ESTADUAL/11 - PORTARIA CONJUNTA/PORTARIA CONJUNTA 001_23 PROCEDIMENTOS DE FISCALIZA O ENTRE SEFAZ E ADERR.pdf"
+   "bytes": 633831,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "02 - LEGISLACAO ESTADUAL/11 - PORTARIA CONJUNTA/PORTARIA CONJUNTA 001_23 PROCEDIMENTOS DE FISCALIZA O ENTRE SEFAZ E ADERR.pdf",
+   "sha": "68f6cf6a902735c9f7f379d591575144d631a6c28f1be2dc81edac33b2d997ab",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "03 - NORMAS CONFAZ/NORMAS CONFAZ VERSAO 69/Convenios/ICMS/2006/Modelo_CV082/Etiqueta_de_Controle_de_Credito - ECC.pdf"
+   "bytes": 65387,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS CONFAZ/NORMAS CONFAZ VERSAO 69/Convenios/ICMS/2006/Modelo_CV082/Etiqueta_de_Controle_de_Credito - ECC.pdf",
+   "sha": "dda79e2499ed141332d7ed071413a85bec29bf14deeb1c17b636e49109828cf7",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "03 - NORMAS CONFAZ/NORMAS CONFAZ VERSAO 69/Convenios/ICMS/2006/Modelo_CV082/Ficha_de_Autorizacao_de_Controle_de_Credito.pdf"
+   "bytes": 95803,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "03 - NORMAS CONFAZ/NORMAS CONFAZ VERSAO 69/Convenios/ICMS/2006/Modelo_CV082/Ficha_de_Autorizacao_de_Controle_de_Credito.pdf",
+   "sha": "deffb4da57f09c0c9e641c99f8271e08395ca919b881809522874aa3e31eabd6",
+   "status": "texto"
   },
   {
    "bytes": 309384,
@@ -6895,314 +7209,853 @@
   },
   {
    "added": "2026-12-12",
-   "path": "05 - AREAS DE LIVRE COMERCIO/2 - LEGISLA O ESTADUAL/Lei n 025 de 21.12.92 - concess o de incentivos fiscais nas reas de livre com rcio de Bonfim e Boa Vista Atualizado Dezembro 2025.pdf"
+   "bytes": 235810,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "05 - AREAS DE LIVRE COMERCIO/2 - LEGISLA O ESTADUAL/Lei n 025 de 21.12.92 - concess o de incentivos fiscais nas reas de livre com rcio de Bonfim e Boa Vista Atualizado Dezembro 2025.pdf",
+   "sha": "77f11e4e6cb1bd39e55e8a5ca8db450030477cbadec79aad6e32905b5678d841",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "05 - AREAS DE LIVRE COMERCIO/2 - LEGISLA O ESTADUAL/Lei n 2.306 de 31.12.25 Altera a Lei n 025-92 Area de Livre Comercio Boa vista e Bonfim.pdf"
+   "bytes": 141008,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "05 - AREAS DE LIVRE COMERCIO/2 - LEGISLA O ESTADUAL/Lei n 2.306 de 31.12.25 Altera a Lei n 025-92 Area de Livre Comercio Boa vista e Bonfim.pdf",
+   "sha": "d3e3bccdbcf4fef47227e74a2cf1c7bf6cf9263c488761789f1e87b97826c9c1",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/PORTARIA 630-19 FIXA O VALORES PRE OS MINIMOS - ATUALIZADA ATE JULHO 2025.pdf"
+   "bytes": 980170,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/PORTARIA 630-19 FIXA O VALORES PRE OS MINIMOS - ATUALIZADA ATE JULHO 2025.pdf",
+   "sha": "ad8b8551524b0d3761d0081c6ff355d29f297ed5f2477ab2cbd5912bd5ac02f9",
+   "status": "texto"
   },
   {
    "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/PORTARIA 630-19 FIXAÇÃO VALORES PREÇOS MINIMOS - ATUALIZADA ATE JULHO 2025.pdf"
   },
   {
    "added": "2026-12-12",
-   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2014/PORTARIA 753-14 Altera o Anexos II da Portaria n 170-12 - CANINHA 86.pdf"
+   "bytes": 353434,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2014/PORTARIA 753-14 Altera o Anexos II da Portaria n 170-12 - CANINHA 86.pdf",
+   "sha": "ecc4caf29de399482cdba6cf047a286872a22fb3402a574d6c1762d386d9e08d",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2019/PORTARIA 1002-19 ALTERA O ANEXO II DA PORTARIA 630-19 REFIRGERANTES E AGUA DYDYO.pdf"
+   "bytes": 1115827,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2019/PORTARIA 1002-19 ALTERA O ANEXO II DA PORTARIA 630-19 REFIRGERANTES E AGUA DYDYO.pdf",
+   "sha": "140fe7b5b79757f10ceec90c847c43e9be6521b8d5a376f1e3f6f001a8eff341",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2019/PORTARIA 962-19 ALTERA O ANEXO I DA PORTARIA 630-19 - BOI E VACA GARROTE E NOVILHA 2019.pdf"
+   "bytes": 707976,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2019/PORTARIA 962-19 ALTERA O ANEXO I DA PORTARIA 630-19 - BOI E VACA GARROTE E NOVILHA 2019.pdf",
+   "sha": "35f2b476c5096d68d2d7bd809c8fe36fdf873ca35dacff220b10296ce9f883e7",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2020/PORTARIA 138-2020 ALTERA O DA PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf"
+   "bytes": 601033,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2020/PORTARIA 138-2020 ALTERA O DA PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf",
+   "sha": "d5af97bd3f96e889ffb2700dc6eef29a0cf29a9a8b97fa7eb7f195be8b5d67bd",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2020/PORTARIA 533-2020 ALTERA O DA PAUTA OS ITENS DO ANEXO I - BOI E VACA - OPERA ES INTERESTADUAIS.pdf"
+   "bytes": 603593,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2020/PORTARIA 533-2020 ALTERA O DA PAUTA OS ITENS DO ANEXO I - BOI E VACA - OPERA ES INTERESTADUAIS.pdf",
+   "sha": "9a5f28ec798a661addcfaeb1e8567b65550698b762fdf32a5e8109db8e875ae4",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2022/365-22 ALTERA A PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf"
+   "bytes": 611170,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2022/365-22 ALTERA A PAUTA OS ITENS DO ANEXO I - BOI E VACA.pdf",
+   "sha": "baeba297b464cadc597930a232560ce2436e79aa8db0f3d25c69252e550f8359",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2022/629_22 ALTERA O ANEXO II DA PORTARIA 630-19 Fixa o do Pre o M nimo.pdf"
+   "bytes": 676371,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2022/629_22 ALTERA O ANEXO II DA PORTARIA 630-19 Fixa o do Pre o M nimo.pdf",
+   "sha": "0806917587666684b30e3e9a9764cbd4c3b4dfde85e94bb65c01a54f16873b78",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2022/797_22 REVOGA O ANEXO II DA PORTARIA 630-19.pdf"
+   "bytes": 608923,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2022/797_22 REVOGA O ANEXO II DA PORTARIA 630-19.pdf",
+   "sha": "7c17a6943fa797a2808308411f97f68f28fc56722767680937f5f86b38358ee7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2025/559-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO.pdf"
+   "bytes": 651902,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2025/559-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO.pdf",
+   "sha": "3e9d8272cc5a903cc99877bf1ab9ffeb93dc5f569b86f45e51b0187fe7f39196",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2025/604-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO GARROTE e NOVILHA.pdf"
+   "bytes": 639507,
+   "checked": "2026-12-17",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2025/604-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO GARROTE e NOVILHA.pdf",
+   "sha": "ad11674a32a22e05e51d8f49caa00330c1972e6977be4ca4e04621b36c89267b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2025/728-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO LEIT O PARA ABATE.pdf"
+   "bytes": 638267,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "06 - FIXA O DE VALORES SOBRE PRE OS MINIMOS/SUAS ALTERA ES/2025/728-25 ALTERA O ANEXO I DA PORTARIA 630-19 PAUTA DO GADO LEIT O PARA ABATE.pdf",
+   "sha": "0b7b4299372cee0acfc77969c00e0f00fcead67232d4f3adb6f02c4c3910c022",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2023.pdf"
+   "bytes": 647992,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2023.pdf",
+   "sha": "0ce14b2da8e421af77db0094aac62d1e90253a410e47c57ac2045af44dc5f4e2",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2022.pdf"
+   "bytes": 645737,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2022.pdf",
+   "sha": "5a96ef68b97fb1af63d5b9a1a80adfaa0706d017788464e21085c2431cfb4fb6",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2020/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2020.pdf"
+   "bytes": 615709,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2020/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2020.pdf",
+   "sha": "6bf8a46a538fc91ca030c05e42340e41c5e948a2bf1e1733f9f23e6fb9f4aa51",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2020/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2020.pdf"
+   "bytes": 636675,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2020/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2020.pdf",
+   "sha": "5f3dfec09602f1f7c598e5b58bb45bc6bc7b2b73d4b33e27f38684755dbc7cd1",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2020/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2020.pdf"
+   "bytes": 616232,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2020/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2020.pdf",
+   "sha": "9ac026540c5c1dca4bd1ef7c4d946da978d0c801aec4a48fe7245926823d3585",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2021.pdf"
+   "bytes": 616121,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2021.pdf",
+   "sha": "bdf11928beeaef84b7b79e1676722d96b78d740ad6dabf08f1f10a61211d7723",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2021.pdf"
+   "bytes": 616397,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2021.pdf",
+   "sha": "b7dfd045f5e5d2d5211d7aa723899ce6a8275aa61eb2598b80bd4abbbf350045",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/02 - ERRATA DO CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2021111.pdf"
+   "bytes": 593307,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/02 - ERRATA DO CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2021111.pdf",
+   "sha": "4ad065fb222ec9490f84f8ed061c6c181d5141a65747aceb33d4a642b7845083",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2021.pdf"
+   "bytes": 616167,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2021.pdf",
+   "sha": "cf3391596f2186111067403983dc1be0336e0ee440c4e1b37360e6619dbcf07f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2021.pdf"
+   "bytes": 616068,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2021.pdf",
+   "sha": "8194b7404858a320fdda43ef1d6a0c1d03e5ec26a62adde54518d9aae077bf5b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2021.pdf"
+   "bytes": 615864,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2021.pdf",
+   "sha": "685160cebe84f6e5f5de8b592640f0272855cf05139090ffc5b188d95c5bce09",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2021.pdf"
+   "bytes": 637740,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2021.pdf",
+   "sha": "80d7701f94deea291a5a05e8ec11c811f778603a2122d6d884a1265848bde659",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2021.pdf"
+   "bytes": 616704,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2021.pdf",
+   "sha": "61731b80822082b527d3521212f74d43c12b98d5ff82ada1157849cd24da34b7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/08 - CALEND RIO E A TABELA PRATICA MES AGOSTO 2021.pdf"
+   "bytes": 645977,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/08 - CALEND RIO E A TABELA PRATICA MES AGOSTO 2021.pdf",
+   "sha": "4fdab9bb794e7fc4bd59bdf60d809d1977e9afeab86725e6f236e9d0dc960ab5",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/09 - CALEND RIO E A TABELA PRATICA MES SETEMBRO 2021.pdf"
+   "bytes": 616525,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/09 - CALEND RIO E A TABELA PRATICA MES SETEMBRO 2021.pdf",
+   "sha": "251d70b9a3567dec03f9e082b971e9970871d804bc475f0916caf58150bc3b0b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2021.pdf"
+   "bytes": 637539,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2021.pdf",
+   "sha": "7140c02701273774db8f8a3117a7eb7551c33a72c2c3b00a3bd3931828b25051",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2021.pdf"
+   "bytes": 636892,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2021.pdf",
+   "sha": "9f29e8acbe04214f36ed947ca68a6f3e3df76d3aff26be940154129055ea1fc4",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2021.pdf"
+   "bytes": 646510,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2021/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2021.pdf",
+   "sha": "39f900b9ff75136598b289db138e6061c068b1ead8c6edf990a812607fd360f2",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2022.pdf"
+   "bytes": 646505,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2022.pdf",
+   "sha": "0c43b44237e8d8b2c7516d91b8b9eb9252e5708d37bdf0356d623d15bec37aa9",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2022.pdf"
+   "bytes": 624196,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2022.pdf",
+   "sha": "36d67cd71a2bc84db45851afdf8f16fe0715bce9b4a921ceb01170f11612d28b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2022.pdf"
+   "bytes": 624610,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2022.pdf",
+   "sha": "177600e7fc91d9148e45e566671e7abf2e00c7dd36277bc418b53c154bb7644d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2022.pdf"
+   "bytes": 646478,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2022.pdf",
+   "sha": "93b17737ddea5fa1f954fe75919e0715cc970cdb3bb5a070bd1e9e8e2ea75637",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2022.pdf"
+   "bytes": 645622,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2022.pdf",
+   "sha": "f0651f825843e6c450f10a3f02882743a0234fcb8a2a2e343444e127273e12ac",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2022.pdf"
+   "bytes": 644937,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2022.pdf",
+   "sha": "a7fcbc95c138db5e09f395ac5a958462e5bf73a211a88f7e57ea608ec2cab45d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2022.pdf"
+   "bytes": 645561,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2022.pdf",
+   "sha": "f4c1458ab620bb61640a89d5acbfb9231869ded060674420f95014d91cb6851c",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/08 - CALEND RIO E A TABELA PRATICA MES AGOSTO 2022.pdf"
+   "bytes": 645867,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/08 - CALEND RIO E A TABELA PRATICA MES AGOSTO 2022.pdf",
+   "sha": "f1ed51e15000866f3f0c66ca35ba218a53cc678eef9d6e8d9ab41e5c016972c4",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/09 - CALEND RIO E A TABELA PRATICA MES SETEMBRO 2022.pdf"
+   "bytes": 647628,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/09 - CALEND RIO E A TABELA PRATICA MES SETEMBRO 2022.pdf",
+   "sha": "7dfc49be7c75e9ddbde61512101bb4d91fd1bfeff3f544a556d9080a89295c75",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2022.pdf"
+   "bytes": 645381,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2022.pdf",
+   "sha": "14de447a0df24d6bfa39bc64ea5f562e43677dac0ba56af8c34ceded4ba9577f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2022.pdf"
+   "bytes": 645087,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2022.pdf",
+   "sha": "53e923ebbccb020810b9ac2a1c1368b1faaa2c5b3272a11101033b67fb847e51",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2022.pdf"
+   "bytes": 645737,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2022/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2022.pdf",
+   "sha": "5a96ef68b97fb1af63d5b9a1a80adfaa0706d017788464e21085c2431cfb4fb6",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2023.pdf"
+   "bytes": 646050,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2023.pdf",
+   "sha": "447b4f3f193fbc78c1530a36209bcfff4dd907d4bd25543bcc29eca686a44a74",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2023.pdf"
+   "bytes": 647380,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2023.pdf",
+   "sha": "91afe9f70291cdf1db506e72cb51266d586ec71e1d1a32a63dca53d691eb72be",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2023.pdf"
+   "bytes": 645894,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2023.pdf",
+   "sha": "0432d8bf3060b5d79cb902b2bcb761c3d135fd0fa3594d48a4295d9410bcd27c",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2023.pdf"
+   "bytes": 645420,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2023.pdf",
+   "sha": "a08cfdbc4151a41485fcaa99c89d0f8d4d5a843b1e29f6c3fab7fd02107e7367",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2023.pdf"
+   "bytes": 645886,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2023.pdf",
+   "sha": "a8a21554464396cd6711b43c1406cc0de04cc5bbc8ce05525a4fae459612b9d2",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2023.pdf"
+   "bytes": 646450,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2023.pdf",
+   "sha": "9567a48b3a3cce3b0aef37aa4955c38507857b8f2142ca5b9eee066f9e36a6b1",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/08 - CALEND RIO E A TABELA PRATICA MES AGOSTO 2023.pdf"
+   "bytes": 647118,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/08 - CALEND RIO E A TABELA PRATICA MES AGOSTO 2023.pdf",
+   "sha": "f2bce0d99302692167466c43d3dd1f94c360b19ccc4e94b9e8da9d750e1f69e0",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/09 - CALEND RIO E A TABELA PRATICA MES SETEMBRO 2023.pdf"
+   "bytes": 648183,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/09 - CALEND RIO E A TABELA PRATICA MES SETEMBRO 2023.pdf",
+   "sha": "09ef235e59009ad055f4af229e41f8a98cfae160556fc4bb1014f12031400b0d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2023.pdf"
+   "bytes": 648563,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2023.pdf",
+   "sha": "e4d4c708264b50631059a087b52f04491f53fc81ff109e5a78b2bbd61f7f6318",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2023.pdf"
+   "bytes": 647522,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2023.pdf",
+   "sha": "cdc13249cae9606815fe58cac3edcf34e1cf17ffaecbd3741a64d20b5a9a6724",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2023.pdf"
+   "bytes": 653456,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2023/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2023.pdf",
+   "sha": "4af462cc8fca64a418f10604a6a29bb93679f428eff9cfa4fc1790d9efc99427",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2024.pdf"
+   "bytes": 654053,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2024.pdf",
+   "sha": "0d3facee701cf27c8e579e4940a1142d3653cc69060b327f8656496336008cb9",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2024.pdf"
+   "bytes": 652937,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2024.pdf",
+   "sha": "4b1e3b8b7285f439585085e26996d343285eaf480d961134859fc1d39d7695db",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2024.pdf"
+   "bytes": 652813,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2024.pdf",
+   "sha": "caa7326fffadde26de99161ddc9b73d881f1b82c1f6aa1ad9df44f05d7ea5b03",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2024.pdf"
+   "bytes": 657181,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2024.pdf",
+   "sha": "dc611eb2c238c40627ed70bb829071c7bacf8816132184331372d264abd26c21",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2024.pdf"
+   "bytes": 657167,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2024.pdf",
+   "sha": "f8e88268dbf7672e70228a6cbd985f7ab037800c3a00dd849ab5293e2ddebc57",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2024.pdf"
+   "bytes": 657477,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2024.pdf",
+   "sha": "4a2bca476acfec47532457a133c68e6ebe0ecac2d4b90336f1c3728f7ec462b9",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2024.pdf"
+   "bytes": 656957,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2024.pdf",
+   "sha": "82c3952b45011d4899b18989a8700bbf4591cc64a80d3d02e384b5bdec48536e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/08 - CALEND RIO E A TABELA PRATICA MES AGOSTO 2024 1.pdf"
+   "bytes": 656939,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/08 - CALEND RIO E A TABELA PRATICA MES AGOSTO 2024 1.pdf",
+   "sha": "03f862dafd1c410f0e3eac1dafa4283dd344f56d947ddb5bac552721de89f9e5",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/09 - CALEND RIO E A TABELA PRATICA MES SETEMBRO 2024.pdf"
+   "bytes": 685135,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/09 - CALEND RIO E A TABELA PRATICA MES SETEMBRO 2024.pdf",
+   "sha": "0684971b7f9e437bf14d44eada6225b6a075098d7d66dbc888c6d26f587fb8ca",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2024.pdf"
+   "bytes": 669574,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2024.pdf",
+   "sha": "0e2a1c42ec2d8af10a1c48757514e9c95ec0760e963b1f8dc5ccd7bf7a45d975",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2024.pdf"
+   "bytes": 657158,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2024.pdf",
+   "sha": "fba24b3571663602387db366adcdeaedadba860c09be5475a081a249c910b51d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2024.pdf"
+   "bytes": 706272,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2024/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2024.pdf",
+   "sha": "0a68cdccaa569c65a22bb355db352a1ecd85d82c9445c58f37766f3a15180629",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2025.pdf"
+   "bytes": 705353,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2025.pdf",
+   "sha": "d775454f3879bffa84787a106f8901b1fa11f1b46be48d505b1d9a4b208d8e0d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2025.pdf"
+   "bytes": 728902,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2025.pdf",
+   "sha": "1a7af4c7d9a77dae86a27c128753b482c71875ae99bd447519e38ac0feecf10f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2025.pdf"
+   "bytes": 707090,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2025.pdf",
+   "sha": "17c4d22641d02c434dd35eda99f260cf62eea682c1c0fa7f1102e58f1eb2efec",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2025.pdf"
+   "bytes": 707060,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2025.pdf",
+   "sha": "20946dc80f7cc9621fb1956a908cb37e169021f125eb7561a7ad4b3b38460061",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2025.pdf"
+   "bytes": 705802,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2025.pdf",
+   "sha": "66b326ab7b3bd4f5633eee77679b00c202b85eaba2fea8e0c2af101f350f443e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2025.pdf"
+   "bytes": 705627,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2025.pdf",
+   "sha": "e2ea8a6dfeafc44892256ec09790f66e813380e4304850ae3903cb8564c6ed6a",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2025.pdf"
+   "bytes": 730608,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2025.pdf",
+   "sha": "02ab0e3905ad949ae31007276ab053f5478011966ad27ccc3c390a6734fc822b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/08 - CALEND RIO E A TABELA PRATICA MES AGOSTO 2025.pdf"
+   "bytes": 705964,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/08 - CALEND RIO E A TABELA PRATICA MES AGOSTO 2025.pdf",
+   "sha": "dfb4817069bac48d2ae72cf08b3a0b780f18dd03bf37fe818a49899a2d6c7e4d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/09 - CALEND RIO E A TABELA PRATICA MES SETEMBRO 2025.pdf"
+   "bytes": 705979,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/09 - CALEND RIO E A TABELA PRATICA MES SETEMBRO 2025.pdf",
+   "sha": "38e7ea58a819cb8a08e0095b06e30ef38f057c4a4fd9c3e6777ee10312662f44",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2025.pdf"
+   "bytes": 706981,
+   "checked": "2026-12-17",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/10 - CALEND RIO E A TABELA PRATICA MES OUTUBRO 2025.pdf",
+   "sha": "7bd721ba4b5df14a96f05dc15dfdf521eb742e6789e0494d29d79c509dad384b",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
@@ -7579,6 +8432,6 @@
   }
  ],
  "folders": 814,
- "pending": 218,
+ "pending": 98,
  "version": 1
 }
