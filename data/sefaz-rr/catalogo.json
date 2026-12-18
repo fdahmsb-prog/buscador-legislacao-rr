@@ -21,6 +21,7 @@
   "12",
   "14",
   "15",
+  "16",
   "17",
   "18",
   "19",
@@ -216,6 +217,7 @@
   "e9",
   "eb",
   "ec",
+  "ed",
   "f0",
   "f1",
   "f2",
@@ -232,8 +234,8 @@
   "fe",
   "ff"
  ],
- "date": "2026-12-17",
- "errors": 16,
+ "date": "2026-12-18",
+ "errors": 19,
  "files": [
   {
    "added": "2026-12-12",
@@ -457,7 +459,7 @@
   },
   {
    "added": "2026-12-12",
-   "attempt": "2026-12-13",
+   "attempt": "2026-12-18",
    "path": "02 - LEGISLACAO ESTADUAL/02 - CODIGO TRIBUTARIO ESTADUAL - ATUALIZADO - LEI N 59-93/SUAS ALTERA ES/2024/Lei 1.983_24 Altera a Lei 059_93 isen o de IPVA para autom veis el tricos h bridos h bridos plug-in e a hidrog nio..pdf"
   },
   {
@@ -495,7 +497,7 @@
   },
   {
    "added": "2026-12-12",
-   "attempt": "2026-12-13",
+   "attempt": "2026-12-18",
    "path": "02 - LEGISLACAO ESTADUAL/03 - REGULAMENTO DE ICMS - ATUALIZADO - DECRETO 4.335 2001/SUAS ALTERA ES/2021/DECRETO N 30.363-21 Prorroga o prazo de beneficios fiscais e altera o anexo I do RICMS. SEI_22101.002678_2021.64.pdf"
   },
   {
@@ -2326,7 +2328,7 @@
   },
   {
    "added": "2026-12-12",
-   "attempt": "2026-12-15",
+   "attempt": "2026-12-18",
    "path": "02 - LEGISLACAO ESTADUAL/06 - LEIS/LEIS ORDIN RIAS/2016/Lei_n_1027_de_15.01.16_Dispe_sobre_o_Plano_Plurianual_-_PPA_para_o_quadrinio_2016-2019.pdf"
   },
   {
@@ -8059,379 +8061,1044 @@
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2025.pdf"
+   "bytes": 702755,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/11 - CALEND RIO E A TABELA PRATICA MES NOVEMBRO 2025.pdf",
+   "sha": "6bea3ecdd3cb1f4ab87ae8230be5e02e57b17ed5b2214b3c56c7160cf723d5a6",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2025.pdf"
+   "bytes": 706246,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2025/12 - CALEND RIO E A TABELA PRATICA MES DEZEMBRO 2025.pdf",
+   "sha": "d3a59cd7fcbd831ce1849b1e51b9a88266686c3f3609bb21a0514d8867e212da",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2026.pdf"
+   "bytes": 707717,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/01 - CALEND RIO E A TABELA PRATICA MES JANEIRO 2026.pdf",
+   "sha": "8e84038912b26d15c56b3c3bbe75c8271f736243a38ad56f525e21663a297c05",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2026.pdf"
+   "bytes": 650630,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/02 - CALEND RIO E A TABELA PRATICA MES FEVEREIRO 2026.pdf",
+   "sha": "8498e2642f434df5c204bc9959bc737575ad018ba7aee2a36669e6012169d717",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2026.pdf"
+   "bytes": 650750,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/03 - CALEND RIO E A TABELA PRATICA MES MAR O 2026.pdf",
+   "sha": "8cf01a34ebaf037bfbc27c04b82518a034714e14b861cedea02d69ba0f37cbdc",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2026.pdf"
+   "bytes": 665023,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/04 - CALEND RIO E A TABELA PRATICA MES ABRIL 2026.pdf",
+   "sha": "e598228781b2371b048c92b4ee38ab6892c65d35a85f6293d2e03a916763e9b4",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2026.pdf"
+   "bytes": 664276,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/05 - CALEND RIO E A TABELA PRATICA MES MAIO 2026.pdf",
+   "sha": "edc0a946e8ebaaedc854895c1223105e1e87fcd8d97589ca3e87d23f143d2f18",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2026.pdf"
+   "bytes": 664711,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/06 - CALEND RIO E A TABELA PRATICA MES JUNHO 2026.pdf",
+   "sha": "a9448e0a95a3fea7563987fc6ef7f4b4e83b410591cd0491b6511ad7583d8b34",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2026.pdf"
+   "bytes": 664890,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/07 - CALEND RIO E A TABELA PRATICA MES JULHO 2026.pdf",
+   "sha": "c1d29abccf7a9293ba24119370aae24949f92fd5259c9c7cb238d8fabcdeacd2",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/08 - CALENDÁRIO E A TABELA PRATICA MES AGOSTO 2026.pdf"
+   "bytes": 662985,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/08 - CALENDÁRIO E A TABELA PRATICA MES AGOSTO 2026.pdf",
+   "sha": "8dba5b3b9348848f07f18954f66df7bd86334df8229a4c30d6fd90e4bb7f4c92",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/09 - CALENDÁRIO E A TABELA PRATICA MES SETEMBRO 2026.pdf"
+   "bytes": 663398,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/09 - CALENDÁRIO E A TABELA PRATICA MES SETEMBRO 2026.pdf",
+   "sha": "a7611a0d1690f9e1eed4444c55036289719dc1f2ec29ecd3950cec486ecb25b6",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/10 - CALENDÁRIO E A TABELA PRATICA MES OUTUBRO 2026.pdf"
+   "bytes": 650187,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/10 - CALENDÁRIO E A TABELA PRATICA MES OUTUBRO 2026.pdf",
+   "sha": "30e1037c4504743d40fc5b5afb4e13fbdb9f31ca8f38d08416997928385c8538",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/11 - CALENDÁRIO E A TABELA PRATICA MES NOVEMBRO 2026.pdf"
+   "bytes": 649684,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/11 - CALENDÁRIO E A TABELA PRATICA MES NOVEMBRO 2026.pdf",
+   "sha": "201dcca0fd56b58f38249dfea59992a5944ac46df2208cde40ca447a77d3734e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/12 - CALENDÁRIO E A TABELA PRATICA MES DEZEMBRO 2026.pdf"
+   "bytes": 650178,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/01 - CALEND RIO DE OBRIGA ES FISCAIS/2026/12 - CALENDÁRIO E A TABELA PRATICA MES DEZEMBRO 2026.pdf",
+   "sha": "f742c208ff73798b60b56e179bce3c2257262c62fd60980ae2423f38c7c3d55d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/02 - RELACAO DOS PRODUTORES RURAIS BENEFIC RIOS DA LEI 215-98/Lei n 215-98 ATUALIZADA AT A 1.630 DE 18.01.2022 - atualizada.pdf"
+   "bytes": 454402,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/02 - RELACAO DOS PRODUTORES RURAIS BENEFIC RIOS DA LEI 215-98/Lei n 215-98 ATUALIZADA AT A 1.630 DE 18.01.2022 - atualizada.pdf",
+   "sha": "4dcee34c8140ba25b25babf0b94a267e1e3288b5e8e38670f6c92d756f68ad67",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "07 - OUTROS DOCUMENTOS/02 - RELACAO DOS PRODUTORES RURAIS BENEFIC RIOS DA LEI 215-98/RELACAO DOS PRODUTORES BENEFICIARIOS DA LEI 215-98 - ATUALIZADO ATE MAR O 2026.pdf"
+   "bytes": 514227,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "07 - OUTROS DOCUMENTOS/02 - RELACAO DOS PRODUTORES RURAIS BENEFIC RIOS DA LEI 215-98/RELACAO DOS PRODUTORES BENEFICIARIOS DA LEI 215-98 - ATUALIZADO ATE MAR O 2026.pdf",
+   "sha": "f6820bd029cb4ce496f23d45225d8aa6da76c6d2633af76af57d6b2939562838",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "09 - IPVA/DECRETO/DECRETO 1083-95 REGULAMENTO DO IPVA - atualizado at dezembro 2025.pdf"
+   "bytes": 272933,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "09 - IPVA/DECRETO/DECRETO 1083-95 REGULAMENTO DO IPVA - atualizado at dezembro 2025.pdf",
+   "sha": "3514b1729b16fe2d95498663801d3dc41d9398bf461f2e954d5064b53769c9fd",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "09 - IPVA/DECRETO/DECRETO 34.941-23 DISPOE DESCONTO DE IPVA NO PERCENTUAL DE 10 - REVOGADO PELO DECRETO 37.132-2024.pdf"
+   "bytes": 217401,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "09 - IPVA/DECRETO/DECRETO 34.941-23 DISPOE DESCONTO DE IPVA NO PERCENTUAL DE 10 - REVOGADO PELO DECRETO 37.132-2024.pdf",
+   "sha": "9acc289004f24af048c2bf92a4a802d4ff6277c6acd6c7ce189785ce0bc6c9a8",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "09 - IPVA/DECRETO/DECRETO 37.132_24 - Altera o anexo do Decreto do IPVA 1.083_95 - revoga os Decretos 29.347_20 e 34.941_2023.pdf"
+   "bytes": 336383,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "09 - IPVA/DECRETO/DECRETO 37.132_24 - Altera o anexo do Decreto do IPVA 1.083_95 - revoga os Decretos 29.347_20 e 34.941_2023.pdf",
+   "sha": "2c036ca8deae9c5ef40f781f13f7329957789a1fd163af3edbb2c4899f3c0eee",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "09 - IPVA/DECRETO/Decreto n 39.700-25 Altera o Decreto n 1.083-95 Regulamentando IPVA - Instituido pela Lei n 059-93.pdf"
+   "bytes": 188141,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "09 - IPVA/DECRETO/Decreto n 39.700-25 Altera o Decreto n 1.083-95 Regulamentando IPVA - Instituido pela Lei n 059-93.pdf",
+   "sha": "1e4a61e79446eafc33fa6d4524380b15528ab27a0afb2ebc20c3f7ef35fac662",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "09 - IPVA/TABELA DO IPVA 2019/PORTARIA CONJUNTA IPVA 2019.pdf"
+   "bytes": 1744099,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "09 - IPVA/TABELA DO IPVA 2019/PORTARIA CONJUNTA IPVA 2019.pdf",
+   "sha": "29db41d81a4963eef34f8a5fad1511d8d1f43923242bee5eada9c722e55b58d0",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "09 - IPVA/TABELA DO IPVA 2021/PORTARIA CONJUNTA 006-2020 CALENDARIO DO IPVA 2021.pdf"
+   "bytes": 624615,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "09 - IPVA/TABELA DO IPVA 2021/PORTARIA CONJUNTA 006-2020 CALENDARIO DO IPVA 2021.pdf",
+   "sha": "fce2505173171a28550575d45e4af41ce19de3151c6e5abe3ce47be2e403a065",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "09 - IPVA/TABELA DO IPVA 2022/PORTARIA CONJUNTA N 2_2021 CALENDARIO DO IPVA 2022.pdf"
+   "bytes": 633433,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "09 - IPVA/TABELA DO IPVA 2022/PORTARIA CONJUNTA N 2_2021 CALENDARIO DO IPVA 2022.pdf",
+   "sha": "be134985ca3398446cfed51dfba0560e5cfacb04441e2a153dfe9dd3f7df8faa",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "09 - IPVA/TABELA DO IPVA 2023/ERRATA DA PORTARIA CONJUNTA N 2_2022 - IPVA 2023.pdf"
+   "bytes": 604701,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "09 - IPVA/TABELA DO IPVA 2023/ERRATA DA PORTARIA CONJUNTA N 2_2022 - IPVA 2023.pdf",
+   "sha": "b2e5ff8ac0f4613c100816bd9259a2bb96bfabad0d73988c736c445568c14913",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "09 - IPVA/TABELA DO IPVA 2023/PORTARIA CONJUNTA N 2_2022 CALENDARIO DO IPVA 2023.pdf"
+   "bytes": 633990,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "09 - IPVA/TABELA DO IPVA 2023/PORTARIA CONJUNTA N 2_2022 CALENDARIO DO IPVA 2023.pdf",
+   "sha": "57ad39e504a17f92c311ce9e335d75d1fa3acbc525c4242c58cb3dbad1a11052",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "09 - IPVA/TABELA DO IPVA 2024/PORTARIA CONJUNTA N 3_2023 CALENDARIO DO IPVA 2024 1.pdf"
+   "bytes": 637029,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "09 - IPVA/TABELA DO IPVA 2024/PORTARIA CONJUNTA N 3_2023 CALENDARIO DO IPVA 2024 1.pdf",
+   "sha": "44d1993d47a7ce882d9043dd8de3a64d1188fc7c8d508e4a09c8eeee226f545d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "09 - IPVA/TABELA DO IPVA 2025/PORTARIA CONJUNTA N 7_2024 CALENDARIO DO IPVA 2025 alterado pela Portaria Conjunta 01-25.pdf"
+   "bytes": 378662,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "09 - IPVA/TABELA DO IPVA 2025/PORTARIA CONJUNTA N 7_2024 CALENDARIO DO IPVA 2025 alterado pela Portaria Conjunta 01-25.pdf",
+   "sha": "3662e7f37cd1d99c45202e6d082cabf08609b1f7b86ba20c102a03424ff5b12c",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "09 - IPVA/TABELA DO IPVA 2025/Portaria Conjunta 1-25 Altera a Portaria Conjunta n 7_2024 CALENDARIO DO IPVA 2025.pdf"
+   "bytes": 646165,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "09 - IPVA/TABELA DO IPVA 2025/Portaria Conjunta 1-25 Altera a Portaria Conjunta n 7_2024 CALENDARIO DO IPVA 2025.pdf",
+   "sha": "4974800c9b1e996b66298ec2ccbaf39627ca2dec087f0d971a8f047ab4eae76f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "09 - IPVA/TABELA DO IPVA 2026/PORTARIA CONJUNTA N 3_2025 CALENDARIO DO IPVA 2026.pdf"
+   "bytes": 199024,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "09 - IPVA/TABELA DO IPVA 2026/PORTARIA CONJUNTA N 3_2025 CALENDARIO DO IPVA 2026.pdf",
+   "sha": "6f906cb9f96fb1b17b8ffd5527976e86b915277111326d213413e32ce50fa5b9",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "10 - CALENDARIO E A TABELA DO IPVA/2021/PORTARIA CONJUNTA 006-2020 CALENDARIO DO IPVA 2021.pdf"
+   "bytes": 624615,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2021/PORTARIA CONJUNTA 006-2020 CALENDARIO DO IPVA 2021.pdf",
+   "sha": "fce2505173171a28550575d45e4af41ce19de3151c6e5abe3ce47be2e403a065",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "10 - CALENDARIO E A TABELA DO IPVA/2022/PORTARIA CONJUNTA N 2_2021 CALENDARIO DO IPVA 2022.pdf"
+   "bytes": 633433,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2022/PORTARIA CONJUNTA N 2_2021 CALENDARIO DO IPVA 2022.pdf",
+   "sha": "be134985ca3398446cfed51dfba0560e5cfacb04441e2a153dfe9dd3f7df8faa",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "10 - CALENDARIO E A TABELA DO IPVA/2023/ERRATA DA PORTARIA CONJUNTA N 2_2022 - IPVA 2023.pdf"
+   "bytes": 604701,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2023/ERRATA DA PORTARIA CONJUNTA N 2_2022 - IPVA 2023.pdf",
+   "sha": "b2e5ff8ac0f4613c100816bd9259a2bb96bfabad0d73988c736c445568c14913",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "10 - CALENDARIO E A TABELA DO IPVA/2023/PORTARIA CONJUNTA N 2_2022 CALENDARIO DO IPVA 2023.pdf"
+   "bytes": 633990,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2023/PORTARIA CONJUNTA N 2_2022 CALENDARIO DO IPVA 2023.pdf",
+   "sha": "57ad39e504a17f92c311ce9e335d75d1fa3acbc525c4242c58cb3dbad1a11052",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "10 - CALENDARIO E A TABELA DO IPVA/2024/PORTARIA CONJUNTA N 3_2023 CALENDARIO DO IPVA 2024 1.pdf"
+   "bytes": 637029,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2024/PORTARIA CONJUNTA N 3_2023 CALENDARIO DO IPVA 2024 1.pdf",
+   "sha": "44d1993d47a7ce882d9043dd8de3a64d1188fc7c8d508e4a09c8eeee226f545d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "10 - CALENDARIO E A TABELA DO IPVA/2025/PORTARIA CONJUNTA N 7_2024 CALENDARIO DO IPVA 2025 alterado pela Portaria Conjunta 01-25.pdf"
+   "bytes": 378662,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2025/PORTARIA CONJUNTA N 7_2024 CALENDARIO DO IPVA 2025 alterado pela Portaria Conjunta 01-25.pdf",
+   "sha": "3662e7f37cd1d99c45202e6d082cabf08609b1f7b86ba20c102a03424ff5b12c",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "10 - CALENDARIO E A TABELA DO IPVA/2025/Portaria Conjunta 1-25 Altera a Portaria Conjunta n 7_2024 CALENDARIO DO IPVA 2025.pdf"
+   "bytes": 646165,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2025/Portaria Conjunta 1-25 Altera a Portaria Conjunta n 7_2024 CALENDARIO DO IPVA 2025.pdf",
+   "sha": "4974800c9b1e996b66298ec2ccbaf39627ca2dec087f0d971a8f047ab4eae76f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "10 - CALENDARIO E A TABELA DO IPVA/2026/PORTARIA CONJUNTA N 3_2025 CALENDARIO DO IPVA 2026.pdf"
+   "bytes": 199024,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "10 - CALENDARIO E A TABELA DO IPVA/2026/PORTARIA CONJUNTA N 3_2025 CALENDARIO DO IPVA 2026.pdf",
+   "sha": "6f906cb9f96fb1b17b8ffd5527976e86b915277111326d213413e32ce50fa5b9",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "11 - PMPF - CERVEJA E CHOPE/PMPF - CERVEJA E CHOPE/2014/PORTARIA 490-14 PMPF CERVEJA E CHOPE - REVOGADA PELA PORTARIA 1225-2025.pdf"
+   "bytes": 559705,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "11 - PMPF - CERVEJA E CHOPE/PMPF - CERVEJA E CHOPE/2014/PORTARIA 490-14 PMPF CERVEJA E CHOPE - REVOGADA PELA PORTARIA 1225-2025.pdf",
+   "sha": "acf76fdeea860710fc38ddc3e83076e9a79efe134a19f1bd02773c80aa65f476",
+   "status": "texto"
   },
   {
-   "path": "11 - PMPF - CERVEJA E CHOPE/PMPF - CERVEJA E CHOPE/2025/PORTARIA 1225-25 PMPF CERVEJA E CHOPE.pdf"
+   "bytes": 712178,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "11 - PMPF - CERVEJA E CHOPE/PMPF - CERVEJA E CHOPE/2025/PORTARIA 1225-25 PMPF CERVEJA E CHOPE.pdf",
+   "sha": "709fcd3dcb47b266e70be4f1838de8348c0125ed5a00c6ebba87aad2362475cc",
+   "status": "texto"
   },
   {
-   "path": "11 - PMPF - CERVEJA E CHOPE/PMPF - CERVEJA E CHOPE/2025/PORTARIA 490-14 PMPF CERVEJA E CHOPE - REVOGADA PELA PORTARIA 1225-2025.pdf"
+   "bytes": 559705,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "11 - PMPF - CERVEJA E CHOPE/PMPF - CERVEJA E CHOPE/2025/PORTARIA 490-14 PMPF CERVEJA E CHOPE - REVOGADA PELA PORTARIA 1225-2025.pdf",
+   "sha": "acf76fdeea860710fc38ddc3e83076e9a79efe134a19f1bd02773c80aa65f476",
+   "status": "texto"
   },
   {
-   "path": "11 - PMPF - CERVEJA E CHOPE/PMPF - CERVEJA E CHOPE/2025/PORTARIA 521_25 ALTERA A PORTARIA 490-14 - PMPF CERVEJAS E CHOPE.pdf"
+   "bytes": 636134,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "11 - PMPF - CERVEJA E CHOPE/PMPF - CERVEJA E CHOPE/2025/PORTARIA 521_25 ALTERA A PORTARIA 490-14 - PMPF CERVEJAS E CHOPE.pdf",
+   "sha": "b34b6abbff6bf45c96abdcce4028946808017d327f4cf187541a465f28161e15",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "12 - PMPF - CIMENTO/PMPF - CIMENTO/2014/PORTARIA 492-14 - PMPF CIMENTO - DIGITALIZADO - REVOGADA PELA PORTARIA 366-17.pdf"
+   "bytes": 1159842,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "12 - PMPF - CIMENTO/PMPF - CIMENTO/2014/PORTARIA 492-14 - PMPF CIMENTO - DIGITALIZADO - REVOGADA PELA PORTARIA 366-17.pdf",
+   "sha": "9f1fae4122590576039994d7c46e49b389fa2b59d4310380f38f4cce6d312486",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "12 - PMPF - CIMENTO/PMPF - CIMENTO/2014/PORTARIA 566-14 ALTERA O ANEXO UNICO DA PORTARIA 492-14 - DIGITALIZADO - CIMENTO.pdf"
+   "bytes": 295286,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "12 - PMPF - CIMENTO/PMPF - CIMENTO/2014/PORTARIA 566-14 ALTERA O ANEXO UNICO DA PORTARIA 492-14 - DIGITALIZADO - CIMENTO.pdf",
+   "sha": "24f1ea9c36dda48de856d3a730dfdfcd8815233c00fe2d16e7b565ef02892b75",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "12 - PMPF - CIMENTO/PMPF - CIMENTO/2014/PORTARIA 615-14 ALTERA O ANEXO UNICO DA PORTARIA 492-14 - CIMENTO - DIGITALIZADO.pdf"
+   "bytes": 347663,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "12 - PMPF - CIMENTO/PMPF - CIMENTO/2014/PORTARIA 615-14 ALTERA O ANEXO UNICO DA PORTARIA 492-14 - CIMENTO - DIGITALIZADO.pdf",
+   "sha": "db22f30913b36266332aaed566d11fe4036356e1ac1472f7fad9f2a626545270",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "12 - PMPF - CIMENTO/PMPF - CIMENTO/2014/PORTARIA 904-14 ALTERA O ANEXO UNICO DA PORTARIA 492-14 - DIGITALIZADO - CIMENTO.pdf"
+   "bytes": 381593,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "12 - PMPF - CIMENTO/PMPF - CIMENTO/2014/PORTARIA 904-14 ALTERA O ANEXO UNICO DA PORTARIA 492-14 - DIGITALIZADO - CIMENTO.pdf",
+   "sha": "47e52530664b2446d3e4054b1310b4795342b1b7131e9f98b468894b2b31d773",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "12 - PMPF - CIMENTO/PMPF - CIMENTO/2021/PORTARIA 039-21 DIVULGA PMPF DE CIMENTO - EFEITOS A PARTIR 21.01.21 - Revogada pela portaria Sei 686_23.pdf"
+   "bytes": 647961,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "12 - PMPF - CIMENTO/PMPF - CIMENTO/2021/PORTARIA 039-21 DIVULGA PMPF DE CIMENTO - EFEITOS A PARTIR 21.01.21 - Revogada pela portaria Sei 686_23.pdf",
+   "sha": "68c69e56b76e51b218135aa97a8c1e945677395713dedfec48ae52d5fbba8ee8",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "12 - PMPF - CIMENTO/PORTARIA 686-23 DIVULGA PMPF DE CIMENTO - EFEITOS A PARTIR 16.08.23.pdf"
+   "bytes": 623840,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "12 - PMPF - CIMENTO/PORTARIA 686-23 DIVULGA PMPF DE CIMENTO - EFEITOS A PARTIR 16.08.23.pdf",
+   "sha": "bab36d6dceda7d0ea15126320b8c1072f37b2cfe30a1f448e032b99c9ee98621",
+   "status": "texto"
   },
   {
-   "path": "12.1 - PMPF - CARNE BOVINA/PORTARIA 826-23 DIVULGA PMPF OPERA ES INTERESTADUAIS COM CARNE BOVINA.pdf"
+   "bytes": 624361,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "12.1 - PMPF - CARNE BOVINA/PORTARIA 826-23 DIVULGA PMPF OPERA ES INTERESTADUAIS COM CARNE BOVINA.pdf",
+   "sha": "4a4459100b859a8ea64f4a2e33fce0b134b226473c2ba8059eacd369bd657987",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "12.2 - PMPF - REFRIGERANTES ISOT NICOS e ENERG TICOS/PORTARIA 337-24 DIVULGA PMPF DE REFRIGERANTES ISOT NICOS e ENERG TICOS - EFEITOS A PARTIR 01.05.24.pdf"
+   "bytes": 657313,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "12.2 - PMPF - REFRIGERANTES ISOT NICOS e ENERG TICOS/PORTARIA 337-24 DIVULGA PMPF DE REFRIGERANTES ISOT NICOS e ENERG TICOS - EFEITOS A PARTIR 01.05.24.pdf",
+   "sha": "d1ec2566bfee3813909c6b093239f77d56a96acfa2477bfec8906e56926fec0c",
+   "status": "texto"
   },
   {
    "path": "12.2 - PMPF - REFRIGERANTES ISOT NICOS e ENERG TICOS/PORTARIA 337-24 DIVULGA PMPF DE REFRIGERANTES ISOTÔNICOS e ENERGÉTICOS - EFEITOS A PARTIR 01.05.24.pdf"
   },
   {
-   "path": "15 - UFERR/TABELA DA UFERR0.pdf"
+   "bytes": 200900,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "15 - UFERR/TABELA DA UFERR0.pdf",
+   "sha": "b9f3b8bf6d5ee1bd078fd86192d1f101899807cef5bcf4280fcdba8607c6f7a0",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2017/IVA 2018/02 ANEXO DA PORTARIA 1499-17 ALTERA O IVA 2017.pdf"
+   "bytes": 83253,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2017/IVA 2018/02 ANEXO DA PORTARIA 1499-17 ALTERA O IVA 2017.pdf",
+   "sha": "3bb79e565b96853ee3b55e440df47c81d5c3ca8824839828b23b58ceb3e07fee",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2018/PORTARIA 1127-18 INDICE IVA 2018.pdf"
+   "bytes": 38253,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2018/PORTARIA 1127-18 INDICE IVA 2018.pdf",
+   "sha": "4cf953afd99ce880c5541eb50496c639477db635ca6678cff4d925730615e529",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2018/Relatorio_IPARepasse 1 2019.pdf"
+   "bytes": 38240,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2018/Relatorio_IPARepasse 1 2019.pdf",
+   "sha": "7f5465ba5c1e12e908452089a473a46fcce9e7f73818830ff255dbc528b031eb",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2019/PORTARIA 963-19 ALTERA A PORTARIA N 516-19 INDICE DE 2020 - ANEXO 1.pdf"
+   "bytes": 62942,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2019/PORTARIA 963-19 ALTERA A PORTARIA N 516-19 INDICE DE 2020 - ANEXO 1.pdf",
+   "sha": "094eff819349ee62ade9bfcb85244c5b57766f1d2ba7139468f0405e0129b032",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2019/PORTARIA 963-19 ALTERA O INDICE DE REPASSE DO ICMS APROVADO PELA PORTARIA 516-19 E O ANEXO.pdf"
+   "bytes": 1305750,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2019/PORTARIA 963-19 ALTERA O INDICE DE REPASSE DO ICMS APROVADO PELA PORTARIA 516-19 E O ANEXO.pdf",
+   "sha": "9bfa6d1b48ce20efb0a823d22077d1bcc0790297fc67f81f6d4734c66a8b62d2",
+   "status": "sem_texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2020/PORTARIA 018-2020 COMISS O DO IVA - PUBLICADO NO DOE 29.05.2020.pdf"
+   "bytes": 599450,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2020/PORTARIA 018-2020 COMISS O DO IVA - PUBLICADO NO DOE 29.05.2020.pdf",
+   "sha": "c6d5619e132d7af0849102df6e100f4c74e55ea9d4107db0942c0d4d895a3e2d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2020/PORTARIA 043-2020 ALTERA A PORTARIA 18-2020 PUBLICADO NO DOE 29.05.2020 - revogado pela portaria 048-2020.pdf"
+   "bytes": 574522,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2020/PORTARIA 043-2020 ALTERA A PORTARIA 18-2020 PUBLICADO NO DOE 29.05.2020 - revogado pela portaria 048-2020.pdf",
+   "sha": "f5c056216225c5b37dd5eb64ab68d65d9fbb0e8078cfd7f97251e3eda5fafcba",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2020/PORTARIA 048-2020 ALTERA A PORTARIA 18-2020 PUB NO DOE 10.06.20 - revoga a portaria 043-2020.pdf"
+   "bytes": 597037,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2020/PORTARIA 048-2020 ALTERA A PORTARIA 18-2020 PUB NO DOE 10.06.20 - revoga a portaria 043-2020.pdf",
+   "sha": "9a7359011b05b63d4ac7b3de80fbfd40a9d36ca8f98aef9b98a513b7a3f59e7c",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2020/PORTARIA 096-2020 TABELA PROVISORIA DO IVA 2020.pdf"
+   "bytes": 624172,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2020/PORTARIA 096-2020 TABELA PROVISORIA DO IVA 2020.pdf",
+   "sha": "8e0c9f16fb3ce41194186b0774ac06c61708e9ee33c865dd8217e315d717e47a",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2020/PORTARIA 246-2020 Altera o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2021 Portaria n 096-2020.pdf"
+   "bytes": 597078,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2020/PORTARIA 246-2020 Altera o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2021 Portaria n 096-2020.pdf",
+   "sha": "f558167009ca778fe4886e4afce685084967b4c586fa7a3dc49110a2dbe49114",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2020/PORTARIA 568-2020 Disp e o c lculo relativo distribui o produto arrecada o do ICMS aos munic pios Lei Comp 293-20 - Revogada pela Portaria 096-23.pdf"
+   "bytes": 643018,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2020/PORTARIA 568-2020 Disp e o c lculo relativo distribui o produto arrecada o do ICMS aos munic pios Lei Comp 293-20 - Revogada pela Portaria 096-23.pdf",
+   "sha": "09b89ef93c22c2370766866b1eb0394881b4a4aadecbf533deaeca9088ab0cd0",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2021/PORTARIA 295-21 Cria a Comiss o DVA IVA - REVOGADA PELA PORTARIA SEI 367-21.pdf"
+   "bytes": 620310,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2021/PORTARIA 295-21 Cria a Comiss o DVA IVA - REVOGADA PELA PORTARIA SEI 367-21.pdf",
+   "sha": "a7621d700b5da8955332809bb7608662dd064dd137367fa21b824983094e8ba4",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2021/PORTARIA 367-21 Cria Comiss o proceder levantamento da DVA IVA - REVOGADA PELA PORTARIA SEI 476-21.pdf"
+   "bytes": 623992,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2021/PORTARIA 367-21 Cria Comiss o proceder levantamento da DVA IVA - REVOGADA PELA PORTARIA SEI 476-21.pdf",
+   "sha": "abea6e1508d5837a35aa88f98b684b3918785b37c9e67fb12b6aa84f996ebc7d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2021/PORTARIA 476-21 Cria Comiss o proceder levantamento da DVA IVA - REVOGA A PORTARIA SEI 367-21.pdf"
+   "bytes": 602144,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2021/PORTARIA 476-21 Cria Comiss o proceder levantamento da DVA IVA - REVOGA A PORTARIA SEI 367-21.pdf",
+   "sha": "3fcd4a1c326a1daef02d66ea3fd609e74ca3ae5e73c9e74b1fec896d30489065",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2021/PORTARIA 573-21 ALTERA A PORTARIA 476-21 Cria Comiss o proceder levantamento da DVA IVA.pdf"
+   "bytes": 632055,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2021/PORTARIA 573-21 ALTERA A PORTARIA 476-21 Cria Comiss o proceder levantamento da DVA IVA.pdf",
+   "sha": "19fbc6f0cfb6cc052f1b891d5608e8d405a5ea56b0a3687d41f428071ff63fc4",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2021/PORTARIA 711-21 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2022.pdf"
+   "bytes": 1854439,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2021/PORTARIA 711-21 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2022.pdf",
+   "sha": "f1d18dedeb3aa1d23bc5bb1b6502ae4d545d2750ea097ad997ea97a2361a7c1e",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2022/ANEXO DA PORTARIA 1021-22 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2023.pdf"
+   "bytes": 259599,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2022/ANEXO DA PORTARIA 1021-22 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2023.pdf",
+   "sha": "8f03976aac7d203e1dd3341c16282e0fc6d34117efb63cff34106f46f5b8462d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2022/PORTARIA 1021-22 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2023.pdf"
+   "bytes": 608055,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2022/PORTARIA 1021-22 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2023.pdf",
+   "sha": "75f10a870bdd3a618303d09ee312fb02c08f13dd8fbaa585522466cfe8d99a27",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2022/PORTARIA 313_22 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf"
+   "bytes": 611992,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2022/PORTARIA 313_22 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf",
+   "sha": "3dfdd5dd0b8c0dd18da14e497dd53164879070dc3806e10e4cacea7f4c43af77",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2023/PORTARIA 096_23 Disp e o c lculo relativo distribui o produto arrecada o do ICMS pertencente aos munic pios da Lei Comp n 311_22.pdf"
+   "bytes": 659110,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2023/PORTARIA 096_23 Disp e o c lculo relativo distribui o produto arrecada o do ICMS pertencente aos munic pios da Lei Comp n 311_22.pdf",
+   "sha": "2a779fe6974a737cee8e193367921b0e13af9f82a5f46e965e09aa160018ab91",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2023/PORTARIA 108_23 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf"
+   "bytes": 619144,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2023/PORTARIA 108_23 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf",
+   "sha": "93baf1a334c87b5b938fa5889e34e677646227b561b7d19b16d98f11af6016ad",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2023/PORTARIA ANEXO 546-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024.pdf"
+   "bytes": 1601771,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2023/PORTARIA ANEXO 546-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024.pdf",
+   "sha": "29a1d92e363faad485ebc9c37df2402c7ec78dedd0b4bc206099ba570c886e69",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2023/Portaria 852-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024 Anexo.pdf"
+   "bytes": 861138,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2023/Portaria 852-23 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2024 Anexo.pdf",
+   "sha": "4ced542b5afd4c7b33d5136486bbfe50873353d306c38f1bbaa56ccb68189566",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2024/Anexo da Portaria 575-24 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025.pdf"
+   "bytes": 264464,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2024/Anexo da Portaria 575-24 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025.pdf",
+   "sha": "1662bd7e9b73394809c044e2763a2fda46226330523b8d67ef5fa7dba1a42f97",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2024/Portaria 1052_24 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025 E ANEXO.pdf"
+   "bytes": 887348,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2024/Portaria 1052_24 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025 E ANEXO.pdf",
+   "sha": "f84de360c0cc7cdba2af8d2d02aaf41400789058722a72066d7db30d36412a63",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2024/Portaria 575-24 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025.pdf"
+   "bytes": 616848,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2024/Portaria 575-24 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2025.pdf",
+   "sha": "4b26e5afa91497c5ffa1e0698c6ce3798144eea0d247e129ec9e17d667c060f7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2025/PORTARIA 160_25 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf"
+   "bytes": 645695,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2025/PORTARIA 160_25 Cria a Grupo de Trabalho GT - Indice de Participa o dos Municipios.pdf",
+   "sha": "fedf5c96ef678962364a714f5b05210f6eaa0dc1a1ce5dd601b4b650bf462588",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2025/PORTARIA 979-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf"
+   "bytes": 997975,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2025/PORTARIA 979-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf",
+   "sha": "7456a418c5c45d55134305199634d8bee0d64a160533d7492e09e85c7c08f205",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/2025/Portaria 1171-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf"
+   "bytes": 998894,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2025/Portaria 1171-25 Disp e sobre o ndice de repasse do ICMS aos Munic pios para o exerc cio de 2026 ANEXO.pdf",
+   "sha": "bbf914989a46a29efb25fdfd6cb0f664865ef784c4f1af1e41ddc4fd5099eb4a",
+   "status": "texto"
   },
   {
    "added": "2026-12-16",
-   "path": "16 - DVA IVA/2026/Portaria 1287_26 Dispõe sobre o índice de repasse do ICMS aos Municípios para o exercício de 2026 + ANEXO.pdf"
+   "bytes": 727794,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/2026/Portaria 1287_26 Dispõe sobre o índice de repasse do ICMS aos Municípios para o exercício de 2026 + ANEXO.pdf",
+   "sha": "a5f5a8746cf05381640ff23d15eecb90da6fab0f90b5bd8cd0387b7f6d2a193a",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/leis/Lei Complementar n 303_2021 - Revogada pela Lei Complementar n 311_2022.pdf"
+   "bytes": 634034,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/leis/Lei Complementar n 303_2021 - Revogada pela Lei Complementar n 311_2022.pdf",
+   "sha": "85639099ffcbc5b8d1443d9bef8479df391a1cb66dce0ec2a805ced216996427",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/leis/Lei Complementar n 311_2022 - REPASSE DOS MUNICIPIOS - Revoga a LC 303_2021.pdf"
+   "bytes": 673474,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/leis/Lei Complementar n 311_2022 - REPASSE DOS MUNICIPIOS - Revoga a LC 303_2021.pdf",
+   "sha": "fc5b971ab80046bf3be8bda3e88a05139f5ce5916e47bd8740a9aea7e6075856",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "16 - DVA IVA/leis/Lei Complementar n 63 de 11.01.90 Disp e sobre crit rios e prazos de cr dito das parcelas do produto da arrecada o de impostos.pdf"
+   "bytes": 160149,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "16 - DVA IVA/leis/Lei Complementar n 63 de 11.01.90 Disp e sobre crit rios e prazos de cr dito das parcelas do produto da arrecada o de impostos.pdf",
+   "sha": "f19073297ad3df953135a1333827922f09cf67352581a3852600152006cbf2ad",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "18 - REFIS ICMS 2021/DECRETO 29.821-2021 REULAMENTA LEI 1446-20 INSTITUI PROGRAMA RECUPERA O DE CR DITOS TRIBUT RIOS.pdf"
+   "bytes": 190769,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "18 - REFIS ICMS 2021/DECRETO 29.821-2021 REULAMENTA LEI 1446-20 INSTITUI PROGRAMA RECUPERA O DE CR DITOS TRIBUT RIOS.pdf",
+   "sha": "dc4fffa19226d08ff6ed762e12e82b28781ec33a69a8f9e93c1e24c907625a78",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "18 - REFIS ICMS 2021/DECRETO 30.103-21 PRORROGA O DO DECRETO 29.821-21 REFIS ICMS.pdf"
+   "bytes": 675069,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "18 - REFIS ICMS 2021/DECRETO 30.103-21 PRORROGA O DO DECRETO 29.821-21 REFIS ICMS.pdf",
+   "sha": "6c07d483629141691b82091c1fa805f4231f66c01c74b73f3469c2ed544b955f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "18 - REFIS ICMS 2021/Decreto 35.070_2023 Altera dispositovs do Decreto n 29.821_21 que regulamentou a Lei n 1.446_20 - Refis.pdf"
+   "bytes": 73626,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "18 - REFIS ICMS 2021/Decreto 35.070_2023 Altera dispositovs do Decreto n 29.821_21 que regulamentou a Lei n 1.446_20 - Refis.pdf",
+   "sha": "ffeea901fcdb9382db99fc402b1cb65fe1f5af563e1b3ced100110098d83189c",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "18 - REFIS ICMS 2021/LEI 1446-2020 Institui Programa de Recupera o de Cr ditos Tribut rios REFIS.pdf"
+   "bytes": 524409,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "18 - REFIS ICMS 2021/LEI 1446-2020 Institui Programa de Recupera o de Cr ditos Tribut rios REFIS.pdf",
+   "sha": "bc87be37bd254e77809aae38279050a09fcbfc73da091b889a3e24c4a59b43a7",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "18 - REFIS ICMS 2021/Lei 1.866_23 - Altera a Lei n 1.446_2020 - REFIS.pdf"
+   "bytes": 111491,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "18 - REFIS ICMS 2021/Lei 1.866_23 - Altera a Lei n 1.446_2020 - REFIS.pdf",
+   "sha": "f564edd9bb2a9f4c2eb8d0364a18e9567b9ed26ab081d0f7cde6f6322a239729",
+   "status": "texto"
   },
   {
-   "path": "18.1 - REFIS ICMS 2025/DECRETO 39.323-25 Regulamenta a Lei n 2.217-25 - REFIS.pdf"
+   "bytes": 419971,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "18.1 - REFIS ICMS 2025/DECRETO 39.323-25 Regulamenta a Lei n 2.217-25 - REFIS.pdf",
+   "sha": "6bf0939b43ebb5f56075a470c980f0e99f899c3362bd3e4cd0a53a560792ff25",
+   "status": "texto"
   },
   {
-   "path": "18.1 - REFIS ICMS 2025/Lei n 2.217_25 - REFIS CONVENIO ICMS 59-2025.pdf"
+   "bytes": 704765,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "18.1 - REFIS ICMS 2025/Lei n 2.217_25 - REFIS CONVENIO ICMS 59-2025.pdf",
+   "sha": "1a1fc6937af2c5b3141856f1fa93324c96c58f35181ae892b1517e707f6e06a4",
+   "status": "texto"
   },
   {
-   "path": "19 - REFIS IPVA 2021/DECRETO 30.102-21 REGULAMENTA A LEI 1.456-21 REFIS DO IPVA.pdf"
+   "bytes": 685042,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "19 - REFIS IPVA 2021/DECRETO 30.102-21 REGULAMENTA A LEI 1.456-21 REFIS DO IPVA.pdf",
+   "sha": "eb2c3944fb99c74b9a86ba1a78b4183453c1bc55b834d683a0b7b1f75d9f32de",
+   "status": "texto"
   },
   {
-   "path": "19 - REFIS IPVA 2021/DECRETO 30.613-21 PRORROGA O DO DECRETO 30.102-21 - REFIS IPVA 2021.pdf"
+   "bytes": 182191,
+   "checked": "2026-12-18",
+   "copy": true,
+   "etag": null,
+   "modified": null,
+   "path": "19 - REFIS IPVA 2021/DECRETO 30.613-21 PRORROGA O DO DECRETO 30.102-21 - REFIS IPVA 2021.pdf",
+   "sha": "bcdf0120a1b62e939f080c199b2450663fb07a4672fa6e24cf23882f97c64cdd",
+   "status": "texto"
   },
   {
-   "path": "19 - REFIS IPVA 2021/Lei n 1.456-21 Disp e sobre a dispensa dos d bitos fiscais referentes a multas e juros de mora decorrentes do atraso no IPVA.pdf"
+   "bytes": 602068,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "19 - REFIS IPVA 2021/Lei n 1.456-21 Disp e sobre a dispensa dos d bitos fiscais referentes a multas e juros de mora decorrentes do atraso no IPVA.pdf",
+   "sha": "4177c3a6f104064734f3d5ed5176f5f2a374681730a3a8a4c5500cf7d420457f",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "20 - GUIA DE TRANSPORTE DE PESCADO _IN NATURA_/PORTARIA 552-20 APROVA MODELO GUIA DE TRANSPORTE DE PESCADO REGIONAL IN NATURA.pdf"
+   "bytes": 601751,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "20 - GUIA DE TRANSPORTE DE PESCADO _IN NATURA_/PORTARIA 552-20 APROVA MODELO GUIA DE TRANSPORTE DE PESCADO REGIONAL IN NATURA.pdf",
+   "sha": "ebe6b1d08c5912373c8c31bddb754adc695863be3713b297f0660f1d3e94562d",
+   "status": "texto"
   },
   {
    "added": "2026-12-12",
-   "path": "21 - OUTROS/17 - CHAMAMENTO PUBLICO/CHAMAMENTO PUBLICO.pdf"
+   "bytes": 483971,
+   "checked": "2026-12-18",
+   "copy": false,
+   "etag": null,
+   "modified": null,
+   "path": "21 - OUTROS/17 - CHAMAMENTO PUBLICO/CHAMAMENTO PUBLICO.pdf",
+   "sha": "98e52d477bf3054d23aa9668ffb4f1c6d8f7d513027761c8121697c4bad358a8",
+   "status": "sem_texto"
   }
  ],
  "folders": 814,
- "pending": 98,
+ "pending": 3,
  "version": 1
 }
