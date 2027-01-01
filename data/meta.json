@@ -1,11 +1,11 @@
 {
- "tabelas_atualizadas_em": "2026-11-18",
- "verificado_em": "2026-12-01",
+ "tabelas_atualizadas_em": "2027-01-01",
+ "verificado_em": "2027-01-01",
  "fonte": "OCA l10n-brazil (l10n_br_fiscal/data) + tabela CEST CONFAZ (thiagovalim/sis-referencias)",
- "fonte_commit": "01ce6dabd701c79b3e1d5084c07e018ed5f9ef7a",
- "fonte_commit_data": "2026-11-30T15:10:37Z",
+ "fonte_commit": "f3c390044b8d202d1df1087b5f29aa67d6274bcf",
+ "fonte_commit_data": "2026-12-21T14:12:10Z",
  "sha256": {
-  "tabelas.json": "edc2628360b7efd4759eb1481fc5ddee15c3b4c5c23998d5013f8780f4ac01d5",
+  "tabelas.json": "1e5d3b545ea68543f8115cf4000533856969ef0d71ce493ac9773c50b631b34a",
   "ncm.json": "2848983b6d3104a57094e1416b06d1d48a700d84d64f5a557117030d39371eaf"
  },
  "contagens": {
@@ -17,8 +17,8 @@
   "cst_ibscbs": 18,
   "cclasstrib": 173,
   "cest": 1050,
-  "modelos": 41,
-  "lc116": 233,
+  "modelos": 43,
+  "lc116": 240,
   "nbs": 920,
   "ncm": 11019
  },
